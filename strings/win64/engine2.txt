@@ -146,7 +146,6 @@
  %4u Delta Frames  = %12s bytes\n
  %4u Hltv Frames   = %12s bytes\n
  %4u stashed frames = %12s bytes
- %c
  %d
  %f
  %i refs\n
@@ -168,13 +167,17 @@
  -component "%s"
  -noscreenshot
  -product "%s"
- 0b
- 0l
+ 0c
+ 0d
+ 1b
  1d
- 2c
- 4b
- 4l
+ 2b
  5c
+ 7b
+ 7l
+ 8l
+ 9b
+ 9l
  : Extraneous input - expected %s ...\n
  : Extraneous input - expected <EOF>\n
  : Extraneous input...
@@ -191,10 +194,10 @@
  : unexpected input...\n  expected one of : 
  = { <proto text format> }". To set fields within it, use syntax like "
  Ab
- Aj
  Base Class Array'
  Base Class Descriptor at (
  Bb
+ Bl
  CBaseClient::ProcessCreateStringTable(%s)-done
  CPU %s Threads %d\n
  CServerSideClientBase::ProcessClassInfo
@@ -202,56 +205,53 @@
  CServerSideClientBase::ProcessCreateStringTable(%s)
  CServerSideClientBase::ProcessServerInfo
  CServerSideClientBase::SendSignonData
- Cb
- Cd
  Class Hierarchy Descriptor'
  Complete Object Locator'
  Db
  Dc
+ Dd
  Driver %s (vendorid %x, deviceid %x DXSupport Level %d)\n
- Ed
+ El
  Gc
  Hz, num render channels: 
- IC
  Jc
  Jd
- Kb
- Kd
  Kj
+ Kl
  Lb
  LinePos:
- Ll
+ Nl
  Not all fragments ready [+%d][tick+%d]. %d, %d.\n
  OVERFLOW range [%5d->%5d = %5d cmds]
  Oc
  Od
  Outdent() without matching Indent().
+ Pl
+ Qd
+ Qj
  Rb
- Rd
- Sd
+ Rl
  String table memory      : %12s bytes\n
  Tc
  Tokenizer::ParseFloat() passed text that could not have been tokenized as a float: 
  Tokenizer::ParseStringAppend() passed text that could not have been tokenized as a string: 
  Type Descriptor'
- Ub
  Ul
- Xb
- Xj
- Yl
+ Vl
+ Wl
+ Yb
+ Yc
  [%s] %d:%s 
  [%s] %d:%s(%s) 
  [%s] %d:%s(%s) compressed from %u down to %u
  [default = $0
  [max spawn group creation sequence to (%u)]
  a protocol buffer. Use the 'bytes' type if you intend to send raw bytes. 
- ab
  adr
- aj
  args were given.  Full format string was: "
  at block 
  avi = .avi video and audio\n
- bd
+ bl
  blocks
  blocks.
  by IP
@@ -259,6 +259,7 @@
  bytes).  To increase the limit (or to disable these warnings), see CodedInputStream::SetTotalBytesLimit() in third_party/protobuf/io/coded_stream.h.
  bytes.
  cannot be required.
+ cd
  changing AEC3 parameter value from 
  conflicts with an existing enum type.
  conflicts with an existing field.
@@ -271,50 +272,59 @@
  delete
  delete[]
  exceeded maximum protobuf size of 2GB: 
- fc
+ fd
  for the first time
  frame snapshot pool      : %12s allocated     -> %12s bytes\n
  framerate mmm = sets fixed framerate for recording, default %d\n
+ gc
  has the same name as 
  hb
- ic
+ hd
  if you ignore case and strip out the enum name prefix (if any). This is error-prone and can lead to undefined behavior. Please avoid doing this. If you are using allow_alias, please assign the same numeric value to both enums.
  is not evenly divisible by 
  is unused.
+ jh
  jpeg_quality nnn = sets jpeq quality to nnn (range 1 to 100), default %d\n
  jpg/jpeg = outputs .jpg files\n
- kh
- lc
- lh
+ lb
+ ld
+ ll
+ mb
  message of type "
+ mh
+ mj
  mp4 = .mp4 video and audio\n
  name\n
  never used\n
  new
+ nh
+ nl
  noexcept
  not found
+ oc
  path(%u = '%s/')
- pc
+ ph
  png = outputs .png files\n
- qb
+ qc
+ ql
  quit = quit when movie recording stops\n
  raw = outputs .tga + .wav file (same as default)\n
  rb
+ rd
+ rh
+ s8
  sb
- sl
  tga = outputs .tga files\n
  type does not match\n
- uh
- ul
- vc
+ uc
+ vb
+ vd
  volatile
  wav = write .wav file\n
  webm = .webm video and audio\n
  with bitrate=%dMbps
- xb
- xh
  yd
- zB
+ zc
  | gain_db: 
  | headroom_db: 
  | identity: 
@@ -334,6 +344,9 @@
  }}}, gain_controller2: { enabled: 
 !!!FIXME:  SOSGetOpvarFloat API not ported\n
 !!!FIXME:  SOSSetOpvarFloat API not ported\n
+!G1
+!I1
+!UB
 !engine_frametime_warnings_enable
 !m_bNeedsSort
 " because it is missing required fields: 
@@ -404,18 +417,17 @@
 ". Value: "
 "/*" inside block comment.  Block comments cannot be nested.
 "0x" must be followed by hex digits.
-"Cj
+"Dj
 "GetMapData"
 "GetRawRepeatedField"
 "LookupMapValue"
 "MapBegin"
 "MapEnd"
 "MutableRawRepeatedField"
-"Oj
-"Rj
+"Tj
 "\nis running without a known mod!\n\nSet the VMOD environment variable or run with -game to set the mod name.\n
+"cj
 "e" must be followed by exponent.
-"yj
 # of seconds to wait after final client leaves before hibernating.
 # userid name uniqueid connected ping loss state rate
 #AppFramework_InvalidLocalFiles
@@ -510,14 +522,12 @@ $0enum $1 {\n
 $0message $1
 $0oneof $1 {
 $0option $1;\n
-$Sj
+$Gj
 $Wj
-$hh
-$lj
-$qh
+$nj
+$oj
 $qj
 $tI(knN
-$zh
 % 4d : %s matched to %s\n
 % 5d: % 5d\n
 % above the screen size percentage where we will start fading out (==0 will disable fading).
@@ -877,11 +887,10 @@ $zh
 %u:%u:%u
 %u[%d items changed]
 %u\n
-&Jj
-&Vj
+&Sj
 &final
-&fj
-&zj
+&sj
+&uj
 ' (found in trial: "
 ' in trial: "
 '%s' already awaiting full update\n
@@ -890,17 +899,16 @@ $zh
 (%d,%d)
 (*MARK) must have an argument
 (*VERB) not recognized
-(2b
 (3d
+(4j
+(5b
 (5d
 (64-bit process)
-(7b
 (7c
-(9b
 (?R or (?[+-]digits must be followed by )
 (Ac
-(Bd
-(Cl
+(Aj
+(Cb
 (Direct Routing)
 (Eb
 (Ec
@@ -911,60 +919,62 @@ $zh
 (Hb
 (Hc
 (Ib
-(Il
 (Jb
+(Kb
+(Kc
 (Lc
 (Ld
+(Nb
 (None)
-(Ob
+(Pb
 (Qb
 (Qc
 (Relay)
-(Tl
 (Untested Direct Routing)
 (Vc
+(Vj
 (Wb
-(Yd
+(Xb
+(Zd
+(ab
 (ac
+(bb
+(bc
 (cannot determine missing fields for lite message)
 (cc
 (channel = 
+(dh
 (dump took %.1fms)\n
+(ec
 (end of input).\n\t This indicates a poorly specified lexer RULE\n\t or unterminated input element such as: "STRING["]\n
-(gc
-(gl
-(hd
+(gh
+(hc
+(hh
 (ib
 (id
 (jb
-(jc
 (kb
-(kc
-(ld
-(mb
+(mc
+(md
 (merge 
-(nd
-(nh
 (no landmark)
 (no reason given)
 (no server running)
 (none)
 (null)
 (nullptr)
-(oc
 (od
-(pb
-(qc
+(pd
 (root)
+(sc
 (secure mode enabled, connected to Steam3) 
 (secure mode enabled, disconnected from Steam3) 
-(uc
+(ub
 (unknown)
-(wh
-(xc
-(yb
-(zb
-(zc
+(vh
+(wc
+(xb
+(xh
 ) failed.
 )", which is not defined. The innermost scope is searched first in name resolution. Consider using a leading '.'(i.e., "(.
 )VG
@@ -981,18 +991,16 @@ $zh
 ***PROTECTED***
 *.sav
 *.vpk
+*2j
 *3j
-*8j
-*Fj
+*9j
 *LANGUAGE*
 *MOVE=>
-*Qj
+*Oj
 *\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f
 *` histogram stats.
-*mj
-*nj
-*tj
-*xj
+*kj
+*wj
 ++CBaseSpawnGroup
 ++CNetworkGameClientBase
 ++CNetworkGameServerBase
@@ -1048,14 +1056,14 @@ $zh
 , use_predicted_step: 
 , window_length: 
 ,%d
+,0j
 ,<ellipsis>
-,Dj
-,Gj
-,Hj
-,Mj
-,Pj
-,kj
-,rh
+,Ij
+,Rj
+,Tj
+,wh
+,zh
+,zj
 - plays a demo file\n
 -%d
 -%s %d\n
@@ -1079,6 +1087,7 @@ $zh
 --startmovie
 -> Reservation cookie %llx:  reason %s\n
 -DT
+-HP
 -Stop: 
 -all
 -applaunch %d
@@ -1091,7 +1100,6 @@ $zh
 -consolelog
 -diff
 -dx11
--e7
 -empty
 -end of input-(
 -inf
@@ -1113,6 +1121,9 @@ $zh
 ../src/shaders
 ..\content
 .00cfg
+.1j
+.5j
+.7j
 .CRT$XCA
 .CRT$XCC
 .CRT$XCL
@@ -1142,7 +1153,6 @@ $zh
 .arc
 .arj
 .bak
-.bj
 .bsp
 .bss
 .cfg
@@ -1151,7 +1161,6 @@ $zh
 .data$r
 .data$rs
 .dem
-.dj
 .dll
 .dummy
 .eB
@@ -1195,7 +1204,6 @@ $zh
 .tls$
 .tls$ZZZ
 .vcfg
-.vj
 .vpk
 .wav
 .webm
@@ -1209,8 +1217,8 @@ $zh
 /%d/full?tick=%d
 /%d/start
 /%d/start?tick=%d&tps=%.1f&map=%s&keyframe_interval=%g&protocol=%d
-/BP
 /TF<)VGy#WH
+/a7
 /content/
 /game/
 /src/
@@ -1220,114 +1228,116 @@ $zh
 0 0 0
 0 0 0 0
 0 0 0 255
-0 d
+0 c
 0!d
-0"c
-0"d
 0#Q
-0#l
 0$b
-0$j
-0&c
+0$d
+0%b
+0&b
 0&l
-0'd
-0+d
+0(d
+0)c
+0*b
+0*c
+0+c
 0,C
-0,l
-0-b
+0,d
+0-c
 0.f < noise
-0.l
 00000000-0000-0000-0000-000000000000
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
 00d
 0123456789abcdef
 0123456789abcdefghijklmnopqrstuvwxyz
-01b
 01c
+01l
+02c
+03b
+03l
 04c
-05b
+06d
+07d
+08b
 09:25:33
 09c
 0: run all send jobs on main thread; 1: send jobs run asynchronously (except on dedicated server); 2: send jobs asynchronously; 3: send jobs run in parallel but block to not overlap the next tick; 4: main server clients' send jobs run in parallel, then HLTV server jobs; this approximately matches pre-async profile for a single HLTV server configuration
-0;P
-0;b
-0;d
+0:1
+0:b
+0<P
 0=Off, 1=Surface Wireframe, 2=Transparent Wireframe
 0=Off, 1=Visualize trace from camera, 2=Visualize occlusion, 3=Visualize far field trace from camera
+0=P
+0=l
+0>b
 0>c
 0?PU5?
-0?d
+0Bd
 0Cc
-0Dd
+0Cd
+0Cj
+0Dl
+0Ej
 0Fc
+0Fd
 0Fl
 0Gl
 0Go
 0Hl
 0Ic
 0Id
-0Ij
-0Kl
-0Mb
-0Nb
+0Ll
+0Ml
 0Nc
-0Pb
+0Nd
+0Ob
+0Sb
 0Sc
-0Td
+0Sd
+0Tl
+0Ub
+0Ud
 0Vb
-0Vl
-0Wd
 0X.
 0Xc
+0Xj
+0Yc
 0Zc
-0\c
-0\l
-0\nd
-0\nl
-0\td
-0\vc
-0\vd
+0\nc
 0]b
 0]j
-0]l
-0ad
-0al
-0bb
-0bc
+0^b
+0`l
+0bd
 0cb
 0db
-0dd
-0dh
-0ec
-0gd
-0gh
-0hc
-0jd
+0dc
+0eb
+0hj
+0jc
+0jl
 0kE
-0kd
-0kh
-0lj
-0nb
+0kc
+0kl
+0nc
 0ob
-0pl
-0qd
-0sc
-0sj
-0tl
+0oh
+0pb
+0pc
+0qh
+0sl
+0tb
+0tc
+0td
 0tr
-0uj
-0v@
-0vd
-0vh
+0vj
 0wG
-0wb
-0wl
+0wd
 0x%x,
-0xd
+0yc
+0yj
+0zb
 0zd
-0{c
-0|c
-0|d
 0~d
 1 = Pause the game when pressing ~ to open the console. CTRL+~ opens the console without pause.
 1 = Unpause the game when pressing ~ to close the console. 0 = Leave the game paused.
@@ -1338,144 +1348,135 @@ $zh
 1.2.11
 127.0.0.1
 1:1: Tokens : ( T__40 | T__41 | T__42 | T__43 | T__44 | T__45 | T__46 | T__47 | T__48 | T__49 | T__50 | T__51 | T__52 | TOK_COLON | OPEN_BRACE | CLOSE_BRACE | OPEN_PAREN | CLOSE_PAREN | OPEN_BRACKET | CLOSE_BRACKET | SEMICOLON | OP_EQUAL | COMMA | DOUBLE_AND | NEGATIVE_TOK | DOUBLE_OR | LITERAL_TRUE | LITERAL_FALSE | POS_INTLITERAL | POS_FLOATLITERAL | SCOPE_QUALIFIER | ID | DOUBLE_QUOTED_STRING | SINGLE_QUOTED_STRING | SINGLE_LINE_COMMENT | ML_COMMENT | WS | UNRECOGNIZED );
-1R 
-1p!
 2 8
-2-j
 200000
-24j
-2[j
 2]V
-2|j
+2^j
+2m!
 3$EE\f
 30000
-3GP
-3[7
 488:1: POS_FLOATLITERAL : ( ( DIGIT )+ '.' ( DIGIT )* ( EXPONENT )? | '.' ( DIGIT )+ ( EXPONENT )? | ( DIGIT )+ EXPONENT );
 48T
-4@j
+4T\r
 4\V
 4\vy
-4oj
-5)C
+4dj
+4gj
+4lj
+4wj
 5-A
 5Cl
-5R 
-5]1
-5v1
-6/j
 64-bit
-66j
-68=
-6Bj
-6F1
 6Uj
-6cj
-6pj
-6rj
-6zj
-6{j
+6[j
+6aj
+6ej
+6nj
+6oj
+6|j
 7SE
 7z>
-8!j
-8!l
+8"l
 8#Q
-8%c
+8#d
+8$c
 8%d
 8'c
-8)b
-8)c
-8*c
 8*j
-8,d
-8-c
-8.b
-8.d
+8.j
 80b
-80c
+82b
 82d
-83b
 84d
-85l
+86b
 86c
-88b
-8:b
-8:d
+88=
+89d
 8;c
-8>b
+8;l
+8<b
+8=d
+8>d
+8>j
 8@c
 8@l
-8Ad
-8Bl
-8Cd
 8Dc
+8Dd
+8Dj
 8Gc
-8Gd
 8Jc
-8Kc
 8Kd
 8Pc
+8Rb
 8Rd
-8Tb
-8Ub
 8Uc
-8Xb
+8Vd
 8Xd
-8Zd
+8Yb
+8Yd
+8Zb
 8[b
-8\b
-8\rc
-8]d
-8^b
+8[d
+8\c
+8\l
+8\vc
 8^d
+8_b
+8_d
+8`c
 8b  16-May-2010
-8cd
-8eb
-8eh
-8fc
-8lb
-8md
-8nc
-8pc
+8fb
+8gc
+8gd
+8hd
+8lc
+8lh
+8mj
+8nd
+8ph
+8qb
 8rb
-8sb
+8rc
+8rl
 8ub
+8uh
+8uj
 8vb
-8wc
+8vc
+8xd
 8yh
+8{c
+8{d
+8}c
+8}d
 8~b
-8~c
-9"D
-9:1
-9zB
+9i$
 :    processpacketentities: server executed through command %d\n
 : Tried to copy from a message with a different type. to: 
 : failed to parse contents
 : lexer error %d :\n\t%s at offset %d, 
 : start: 
 :%d
+:0j
 ::ExecGameTypeCfg
-:ej
-:jj
-:vj
+:Lj
+:sB
 ;?0123456789:;<=>?
+;GP
+;b0
 ;lD
-<0j
-<2j
 <<unknown>>
 <DOWN>
 <EOF>
 <EOR>
-<EP
-<Rj
-<Tj
+<Hj
 <Unknown>
+<Zj
 <array: %u elements>
 <binary blob: %u bytes>
 <ellipsis>
 <empty member name>
 <empty>
-<ij
 <invalid>
 <missing 
 <missing>
@@ -1484,11 +1485,9 @@ $zh
 <no text for the token>
 <none>
 <null>
-<ph
 <pointer>
 <slot:userid:"name">\n
 <table: %u members>
-<uj
 <unbound>
 <undefined>
 <unknown KV3 basic type '%s' (%d)>
@@ -1499,87 +1498,80 @@ $zh
 === FRAME ===  %s\n
 === Total: %s/%s %s entities%s ===\n
 >>> %s: %s\n
->F1
->Gj
->Nj
->T0
->Zj
+>Jj
+>Yj
 >fff?fff?fff?fff?invalid_hitbox
 >fj
->tj
 ?333?
+?5C
 ?UUUUUU
 @ Current  :  %s\n
-@2b
+@%c
+@0l
+@2c
+@2l
 @3c
 @3d
-@5d
-@6b
-@6d
+@4b
 @6l
-@7l
 @8c
-@8l
-@9d
-@9l
+@8d
+@9b
+@Ad
 @Bc
+@Bj
 @Ec
-@Fj
-@HP
+@Ed
 @Hc
+@Kc
+@Ld
+@Mb
 @Mc
 @Md
-@Ob
 @Ol
 @Pd
-@Pl
-@Qd
 @Rc
-@SB
 @Sb
-@Sl
-@UB
+@Sj
+@Tb
+@Td
 @Wb
 @Wc
-@Yb
-@Zb
-@ac
-@dc
-@ed
+@Wd
+@Xb
+@Zd
+@ad
+@dd
+@dl
 @el
-@fb
-@fd
-@fh
-@fl
+@fc
 @gb
-@gc
-@hd
-@hh
+@ic
 @id
+@kh
 @lh
-@mb
-@mc
+@nj
 @od
-@ol
-@p8
 @pd
-@ql
-@rc
-@rd
-@rh
+@qd
+@rj
+@sd
 @tb
-@td
+@tl
 @ud
-@wd
-@yc
+@vh
+@vj
+@wh
+@wl
+@xc
+@yb
 @zD
-@zc
+@zh
 A command with the specified name already exists. Cannot create an alias with the same name.\n
 A dB floor of when to stop transmitting packets, the volume between this and voice_threshold will still transmit packets to allow for volume ramping.
 A file with this name is already in the pool.
 A game file appears to be missing or corrupted.  In the Steam client go to the game's properties.  In the 'Local Files' tab select 'Verify Integrity of Game Cache' to have Steam double-check the game's installation.
 A protocol message was rejected because it was too big (more than 
-A:1
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_
@@ -1776,11 +1768,9 @@ AutoBugProduct
 Automatically broadcasts all games as GOTV demos through Steam.
 Automatically broadcasts all games as GOTV[1] demos through Steam.
 Automatically records all games as SourceTV demos.
-Av1
 Avestan
 AwaitAsyncJobs
-B9j
-B;1
+B#j
 BACKSLASH_CHAR
 BC6H
 BC7
@@ -1792,11 +1782,13 @@ BGRA8888
 BGRA8888_LINEAR
 BGRX8888
 BGRX8888_LINEAR
+BGj
 BOT
+BQj
 BROADCAST
 BSR_ANYCRLF)
 BSR_UNICODE)
-B]1
+B[7
 BackUp() can only be called after a successful Next().
 BackgroundMaterial
 Backing store not supported
@@ -1841,12 +1833,12 @@ Base recognizer function recoverFromMismatchedToken called by unknown parser typ
 Base time scale of Killer Replay.Experimental.
 BaseDomain
 Base_CmdKeyValues
+Bbj
 Before Delta Frames
 BeginServerTick
 Being asked to use steam authentication, but we are running in anonymous testing mode\n
 BenchmarkService001
 Bengali
-Bi$
 BinAdd
 BinDiv
 BinEq
@@ -1868,11 +1860,10 @@ Bind all keys to their default values.
 Bind keys based on keyboard position instead of key name
 BindToggle <key> <cvar>: invalid syntax specified\n
 BitBuf Error
-Bkj
+Bj (demangled)
 Blink specified convar value between two values at the specified duration.
 Blue
 Blue\n
-Bmj
 Bogus DAC index %d
 Bogus DAC value 0x%x
 Bogus DHT index %d
@@ -1950,11 +1941,11 @@ BuildServerInfoMessageAsync_t: Failed to serialize CSVCMsg_ServerInfo_t\n
 BuildSpawnGroupLoadMessage 
 BuildVersion
 Bulgarian
-Bxj
 By default, player must ack delta ticks in order. How to enforce it: 2 = kick all clients, 1 = kick only TV clients, 0 = do not kick.
 By default, player must maintain a reliable connection to Steam servers. When player Steam session drops, enforce it: 2 = instantly kick, 1 = kick at next spawn, 0 = do not kick.
 Bypass secure challenge on TV port
-Bzj
+B|j
+B~j
 C2S_CONNECTION_Message_t::WriteSizeAndBodyToBuffer failed\n
 C:\buildworker\csgo_rel_win64\build\_build_\engine2\_vpc_engine2\default\win64\_msvc_\Retail\engine2.pdb
 C:\buildworker\csgo_rel_win64\build\src\bitmap\floatbitmap.cpp
@@ -1982,19 +1973,19 @@ C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclient.cpp
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclient.cpp:2681
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclient.cpp:3706
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclient.cpp:4550
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclient.cpp:4846
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclient.cpp:4851
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp:2819
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp:4519
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp:4561
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp:2825
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp:4535
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameclientbase.cpp:4577
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserver.cpp
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserver.cpp:1053
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:3086
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5764
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5830
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5919
-C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5925
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:3098
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5776
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5842
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5931
+C:\buildworker\csgo_rel_win64\build\src\engine2\networkgameserverbase.cpp:5937
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkp2pservice.cpp
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkserverservice.cpp
 C:\buildworker\csgo_rel_win64\build\src\engine2\networkstringtable.cpp
@@ -2170,7 +2161,6 @@ CFinalizeConnectionPrerequisite
 CFinalizeConnectionPrerequisite continuing packet processing!\n
 CFrameMemDumpJob
 CFrameSnapshot CUtlMemoryPool
-CGB
 CGameClient::SendHltvReplaySnapshot
 CGameClientConnectPrerequisite
 CGameEventSystem::SendRebroadcastMessage doesn't support more than %llu clients!\n
@@ -2332,7 +2322,6 @@ CInputService::OnClientProcessInput
 CInputService::OnProfileStorageAvailable
 CInputService::ProcessConVar
 CInputService::RegisterInputValue
-CK!
 CKMeansClustering::AssignVectorsToClusters(), C:\buildworker\csgo_rel_win64\build\src\mathlib\kmeansclustering.cpp:159
 CKV3Arena::Root
 CKeyValues3Array::EnsureElementCapacity
@@ -2659,7 +2648,6 @@ CTSQueue<class std::function<void __cdecl(void)> *,0>::Push
 CTSQueue<struct CNetworkClientService::DeferredMessage_t,0>::Push
 CTSQueue<struct CTextConsoleWin::PrintJob_t *,0>::Push
 CTSQueue<struct CThreadedLogger::Buffer_t *,0>::Push
-CT\r
 CTextConsoleWin::GetLine: !GetNumberOfConsoleInputEvents\n
 CTextConsoleWin::GetLine: !ReadConsoleInput\n
 CThreadedFileLogger
@@ -3044,12 +3032,12 @@ Cursor[ ptr:%p | id:%d | graph:%p ]: Register observer:%d\n
 Curtime( %f )\nRealtime( %f )\n
 Custom user info value
 CustomGameServerAppID
-Cy"
 Cycle through specified convar values.
 Cypriot
 Cyrillic
 Czech
-D#j
+D)j
+D/j
 D16
 D16_SHADOW
 D24FS8
@@ -3059,7 +3047,7 @@ D24X8_SHADOW
 D32
 D32FS8
 D7;
-DCP
+D9j
 DCT coefficient out of range
 DCT scaled block size %dx%d not supported
 DEFAULT_WRITE_PATH
@@ -3076,14 +3064,14 @@ DOUBLE_OR
 DOUBLE_QUOTED_STRING
 DOUBLE_QUOTE_CHAR
 DOWNSTREAM (server->client)
-DW\r
-DWj
+DVj
 DXT1
 DXT1_ONEBITALPHA
 DXT3
 DXT5
 DXT5_NM
-D_1
+D\j
+D]j
 Da\">c]$8c^
 Danish
 Data breakpoint [%s]
@@ -3218,6 +3206,7 @@ DisplayMessage
 Displays list of maps.
 Displays perf statistics information
 Divide by zero!
+Dkj
 Do not stop the current yielding node, but do not continue to the next node afterwards.
 Do we invoke PostDataUpdatePreserved callbacks for entities that had no changes but are still in the PVS?
 Domain error
@@ -3247,7 +3236,9 @@ Duplicate loop named "%s" registered!\n
 DuplicateHandle
 Dutch
 Dyj
+Dzj
 E&'bB
+E.B
 ENABLED
 ENTITY_DORMANT
 ENTITY_IO_TARGET_EHANDLE
@@ -3281,6 +3272,7 @@ ETW0
 EXECUTABLE_PATH
 EXPONENT
 EXPORTSYSTEM_INTERFACE_VERSION_001
+EY\v
 Early exit
 EarlyInit_Tier0
 Echo log information to the console.
@@ -3290,7 +3282,7 @@ Echo to the console changes caused by toggling.
 EchoController;
 EconItemToolModel_001
 Egyptian_Hieroglyphs
-Ej (demangled)
+Ei\f
 Empty JPEG image (DNL not supported)
 Empty gameinfo file '%s'
 Empty input file
@@ -3512,6 +3504,7 @@ Extensions to non-lite types can only be declared in non-lite files.  Note that 
 Extra arguments given after name\n
 ExtractModuleMetadata
 Extraneous token
+F<j
 FAIL
 FALSE
 FATAL
@@ -3573,8 +3566,7 @@ FTYPEDESC_NONE
 FTYPEDESC_PROCEDURAL_KEYFIELD
 FTYPEDESC_PTR
 FTYPEDESC_REMOVED_KEYFIELD
-FXj
-FYj
+F`j
 Fail to schedule the chore!
 Failed
 Failed To Load '%s'! VConsole Communication Disabled!\n
@@ -3633,6 +3625,7 @@ Failure
 False
 Feb
 February
+Fgj
 Field "
 Field "$0" uses reserved number $1.
 Field %s has inverted min/max values![%f->%f]\n
@@ -3782,12 +3775,13 @@ Freed XMS handle %u
 French
 Fri
 Friday
-Frj
 Full Frame
 FullFrameSplit tick=%d, chunk=%d of %d\n
 Func( %s )
 Function not implemented
 Functions not supported in this evaluator (%s)
+Fwj
+F}j
 G%llx,
 GAME
 GAMEBIN
@@ -3795,8 +3789,6 @@ GAMEROOT
 GAME_RESOURCE_MANIFEST_HANDLE_INVALID
 GCTL
 GDI32.dll
-GGP
-GHP
 GMS/Advertise
 GMS/RequireLoginForDedicatedServers
 GOTV advertises the match as watchable via game UI, clients watching via UI will not need to type password
@@ -3813,7 +3805,6 @@ GOTV[%d] not active.\n
 GOTV[%u]\n
 GPUTimeAvgMS,GPUTimeRangeMS,GPUTimeMinMS,GPUTimeMaxMS,rendersystemdll,width,height,msaa\n
 GRU1
-GX\v
 Gain change detected at block 
 GainController2;
 Game
@@ -4000,7 +3991,6 @@ GetVariantSaveDataOps
 GetWin32ConsoleCursorColumnIndex
 GetWindowRect
 Ggc
-Gk\n
 Glagolitic
 GlobPool
 GlobalThreadPoolMode
@@ -4012,53 +4002,45 @@ Greek
 Green
 Green 
 Groups are not supported in proto3 syntax.
+Gt!
 Gujarati
 Gurmukhi
-H l
-H!b
+H b
+H!c
 H"b
+H"d
 H#Q
-H#b
 H#c
-H%j
-H'j
-H(c
-H(l
+H&b
+H)l
+H*b
 H+b
-H+c
 H,b
-H,c
-H-d
-H.c
+H-b
 H/c
+H1b
 H1d
-H3l
-H4b
+H3b
+H3j
 H5c
-H9b
+H7b
+H7j
 H:c
-H;b
-H;d
-H<d
-H>d
-H?b
+H=b
 H?c
-H@b
 HAb
 HBb
-HCb
+HCd
 HDb
-HDl
-HEd
 HEj
 HFc
+HGd
 HH:mm:ss
 HIc
+HIl
 HJN
 HJd
 HK$
-HKb
-HKj
 HLTV
 HLTV Broadcast
 HLTV Broadcast cannot send data because steam http is not available. Are you logged into Steam?\n
@@ -4070,27 +4052,32 @@ HLTV:  SetSignonState( %s )\n
 HLTV:maxplayers set to %i\n
 HLTVServerAsync
 HLb
+HOb
 HOc
+HQd
 HQl
-HRb
+HRj
 HSR_GAME_REMOTE_CHANGELEVEL_RECONNECT
 HSd
+HSl
 HTc
-HTd
 HUD
-HVb
-HVd
-HWl
+HUb
+HUd
 HXl
+HYb
 HYc
-HYd
 H[c
-H\fc
 H\rd
-H\tl
+H\td
+H\vd
 H]b
-Hab
-Haj
+H]c
+H^b
+H_c
+H_j
+H`b
+H`d
 HammerMapLoader001
 Han
 Handle Return Values
@@ -4100,26 +4087,22 @@ HardCancel
 HasField
 HasLegacyGameUI
 HasModAppSystems
-Hbd
-Hcj
+Hcd
 Hebrew
 Hello world!
 HelpSystem_001
 Hex and octal numbers must be integers.
-Hgj
+Hfd
 Hhb
 Hibernating
-Hic
 Hide the console.
 Hides the game UI
 Highest unlocked game chapter.
 Highlight expensive physics objects
 Highlight expensive physics objects strength
-Hih
 Hiragana
-Hjc
-Hlc
-Hld
+Hkc
+Hlb
 Hltv Replay Failure: cannot find stash %d\n
 Hltv Replay failure: HLTV frame is not ready\n
 Hltv Replay failure: Hltv replay is not enabled\n
@@ -4127,6 +4110,14 @@ Hltv Replay failure: already in replay\n
 Hltv Replay failure: inconsistent parameters scheduling stashed replay in the future, ignoring\n
 Hltv Replay failure: requests are rate limited to no more than 1 per %g seconds\n
 Hltv replay delay %u cannot match the requested delay %u\n
+Hmb
+Hmc
+HnC
+Hnb
+Hob
+Hoc
+Hoh
+Hol
 Host SourceTV[0] port
 Host SourceTV[1] port
 Host activate: %s\n
@@ -4142,18 +4133,24 @@ Hostname for server.
 How far back before our current playback head in seconds to hold onto fragments.
 How long to show the message about Killer Replay after death. The best setting is a bit shorter than spec_replay_autostart_delay + spec_replay_leadup_time + spec_replay_winddown_time
 How often to flash demo recording/playback overlay (0 - disable overlay, -1 - show always)
-Hqd
+Hpc
+Hqc
+Hrd
 Hsb
-Hsc
+Hsh
+Hsj
+Htj
 HudUpdate
 Huffman code size table overflow
 Huffman table 0x%02x was not defined
 Hungarian
-Hxb
-Hyb
-H{c
-H{h
-H}c
+Hvd
+Hwd
+Hzc
+H{b
+H|c
+H|d
+H~d
 I could not work out what I was expecting, like so many of us these days!\n
 IA88
 ID filter list has %i entries\n
@@ -4209,6 +4206,7 @@ Ignoring unexpected sync, %d bytes, resync %d\n
 Ignoring unknown field steam.inf: '%s'\n
 Ignoring user config file '%s' because host_readconfig_ignore_userconfig is set\n
 Ignoring user configuration because host_readconfig_ignore_userconfig is set.\n
+Ii=
 Illegal byte sequence
 Illegal jstype for int64, uint64, sint64, fixed64 or sfixed64 field: 
 Illegal to wait on a task in a Windows Runtime STA
@@ -4334,29 +4332,28 @@ IsValidLocale
 IsValidLocaleName
 Issue an rcon command.
 Italian
-J+j
+J.j
 J7ms
+J:j
 J?PUU?
-JAj
 JFIF APP0 marker: version %d.%02d, density %dx%d  %d
 JFIF extension marker: JPEG-compressed thumbnail image, length %u
 JFIF extension marker: RGB thumbnail image, length %u
 JFIF extension marker: palette thumbnail image, length %u
 JFIF extension marker: type 0x%02x, length %u
-JK\v
+JMj
 JMk
 JPEG datastream contains no image
 JPEG parameter struct mismatch: library thinks size is %u, caller expects %u
 JPEGMEM
-JSj
-J`j
 Jan
 January
 Japanese
 Javanese
+Jlj
 Job
 Joystick
-Juj
+Jqj
 Jul
 July
 JumpOrLeap( C%d:I%d )
@@ -4365,14 +4362,11 @@ Jun
 June
 JustInTime Resource Spawn Group
 JustInTimeManifest
-Jv!
-Jwj
-J~j
+Jxj
 K32EnumPageFilesA
 K32GetModuleFileNameExA
 KERNEL32.dll
 KNQ\rMO
-KX\v
 Kaithi
 Kannada
 Katakana
@@ -4402,19 +4396,24 @@ Kill Immediately.
 Knm
 Known Peer State "%s"
 Known by handlers: 
+Ko"
 Korean
+Ky"
 L %02i/%02i/%04i - %02i:%02i:%02i: %s
+L"j
+L4j
+L5j
 LATE
 LCIDToLocaleName
 LCMapStringEx
 LCMapStringW
+LEP
 LF)
 LINEAR_D24S8
 LINE_CONTINUATION
 LITERAL_FALSE
 LITERAL_TRUE
 LIVE
-LLj
 LOG_ASSERT
 LOG_CONSOLE
 LOG_DEVELOPER
@@ -4423,6 +4422,10 @@ LOG_DEVELOPER_VERBOSE
 LOG_GENERAL
 LOG_VPROF
 LQ-
+LTB
+LWj
+LXj
+L[j
 Language
 Lao
 Last received command number going in reverse from server!  (Out of order delivery?)  %d -> (%d+%d=%d)
@@ -4435,6 +4438,7 @@ Latest:%6.2f   Excess:%6.2f   Actual:%6.2f..%6.2f (@%d,%d)   Est:%6.2f..%6.2f (@
 Latin
 Launch path: %s\n
 LayeredOnMod
+Lcj
 LeaveCriticalSection
 LeavePVS
 LegacyGameUI001
@@ -4526,6 +4530,7 @@ LoggingSystem_ResetCurrentLoggingState
 LoggingSystem_SetChannelVerbosity
 LoggingSystem_SetMaxLogCaptureLines
 LoggingSystem_UnregisterLoggingListener
+Loj
 Loop "%s" contains a circular dependency with service "%s"!\n
 Loop named "%s" failed to init!\n
 LoopModeConsole
@@ -4540,10 +4545,11 @@ Lost RCON connection, please retry command (%s)\n
 Lost RCON connection, please retry command.\n
 Lost RCON connection, please retry command\n
 Low
-Lqj
-Lvj
+Lpj
+Lth
 Lycian
 Lydian
+L}h
 M0>B
 MARK
 MATCHFRAMEWORK_001
@@ -4597,7 +4603,6 @@ MSAADefaultNonVR
 MVDataNodeType
 MVDataOverlayType
 MYS
-M[7
 Main 3D Window
 Main Game Server is direct demo recording %s\n
 MainLoop
@@ -4670,6 +4675,7 @@ Maximum replay time in seconds
 Maximum supported image dimension is %u pixels
 May
 MbP?
+Me7
 Meetei_Mayek
 MemAlloc_AllocFunc
 MemAlloc_CallocFunc
@@ -4752,10 +4758,7 @@ Multiply specified convar value.
 MutableMessage
 MutableRawRepeatedField
 Myanmar
-N j
-N"j
-N5j
-N6j
+N-j
 NAN
 NAN(IND)
 NAN(SNAN)
@@ -4767,8 +4770,7 @@ NETWORK_DISCONNECT_REJECT_SERVERFULL to %s: Cannot get free client\n
 NETWORK_DISCONNECT_REJECT_SERVERFULL to %s: GetNumClients()[%d] - GetNumFakeClients()[%d] + numSlotsRequested[%d] > m_numGameSlots[%d]\n
 NET_Tick
 NEWLINE
-NG1
-NHP
+NKj
 NO SUNLIGHT/CSMs HERE, SHADOW ATLAS FREE - OPTIMAL SHADOWED DLIGHT PLACEMENT HERE.
 NO VIEWMODEL SUNLIGHT/SHADOWS. SUNLIT AREAS STILL VISIBLE TO/FROM HERE.
 NON-DELTA
@@ -4808,7 +4810,6 @@ New max number api jitter observed at render block
 New outflow: %s\n
 New_Tai_Lue
 Newline in string literal
-Nij
 Nko
 No # necessary\n
 No %s found matching '%s'\n
@@ -4884,7 +4885,6 @@ Nov 11 2026
 November
 Now recording to "%s", immediate mode, recorded length so far is %s.\n
 Now recording to "%s", recorded length so far is %s.\n
-Nsj
 NumCols() <= V_ARRAYSIZE( s_DummyRow )
 Number of fragments we need to have in the buffer before slowing down playback. For use with tv_playcast_slow_playback_when_fragment_requests_fail
 Number of immediate Steam friends: %d (all friends %d)\n
@@ -4896,9 +4896,7 @@ Number of seconds to skip back to instant replay from live
 Number of seconds to track failed rcon authentications
 Number of times a user can fail rcon authentication in sv_rcon_minfailuretime before being banned
 Numbers starting with leading zero must be in octal.
-OBP
 OFFICIAL_ADDONS
-OK!
 OPEN_BRACE
 OPEN_BRACKET
 OPEN_PAREN
@@ -4990,6 +4988,7 @@ Option field "
 Option must have a name.
 Option must not use reserved name "uninterpreted_option".
 Options
+Or!
 Oriya
 Osmanya
 Other
@@ -5013,99 +5012,85 @@ OverrideQuantizedFloatEncoderAlias
 Overrides the SourceTV master root address.
 Overrides the max players reported to prospective clients
 Overriding minidump handler with Engine2MinidumpFunction\n
-P c
 P d
-P!d
-P"d
+P!b
+P#B
 P#d
-P$c
-P$d
-P%b
-P%c
 P%d
-P&c
-P&d
-P(d
-P)b
-P)j
-P)l
-P*b
-P*d
+P%j
+P%l
+P*c
 P+4
-P+l
-P,d
+P,l
 P-l
-P.b
+P.c
+P.l
 P/b
-P1b
-P1l
-P2c
-P2d
-P3b
+P/l
 P4File
-P7b
+P4l
+P5b
+P5d
+P5l
+P6\v
+P6d
 P7c
-P8d
-P;l
-P<P
+P:b
+P:d
+P<b
 P<c
-P=b
-P=l
 P>P
-P>l
+P>d
 P>r
-P?P
 P?PUU?
-P?d
 P?fff?33s?{
-P?l
 PAc
 PBDEMS2
-PBd
+PBl
 PCRE does not support \L, \l, \N{name}, \U, or \u
-PCd
+PCb
 PDT
 PDc
 PEb
+PEl
 PFb
 PGb
 PGc
 PHb
-PHd
+PIC
 PIO
 PIb
 PInstruction_t<43>::Run
 PInstruction_t<44>::Run
 PJb
 PJc
-PJj
+PKb
 PKd
+PKl
 PLACEHOLDER_VALUE
 PLATFORM
 PLAYBACK: At end of data\n
 PLAYBACK: ReadReplayMessage returning deltaFrame clientTick=%d tick=%d delta=%d\n
 PLAYBACK: ReadReplayMessage waiting for next tick at clientTick=%d\n
 PLc
-PLd
 PNG\r\n
+PNb
 POSIX collating elements are not supported
 POSIX named classes are supported only within a class
 POS_FLOATLITERAL
 POS_INTLITERAL
 PO_
-POb
-PPj
+PPb
+PPl
 PQb
 PQc
 PREP
 PRUNE
-PRd
+PRb
 PRl
 PST
 PS_FAILED %s in sequence for %s\n
 PS_SATISFIED %s in sequence for %s [%.3f msec]\n
-PUd
-PUl
 PVAL_ANIM_SEQUENCE
 PVAL_ANY
 PVAL_ARRAY
@@ -5146,23 +5131,23 @@ PVAL_VOID
 PVS cluster %d\n
 PVS origin %s\n
 PVc
-PWd
+PVl
 PXb
-PYl
-PZj
+PZ\r
+PZb
+PZd
 P[b
-P[d
-P\b
-P\fl
+P\c
+P\d
+P\fc
 P\nU
-P]c
-P]d
-P]j
-P^b
+P\nc
+P\tc
 P^d
-P_l
-P`b
-P`d
+P_b
+P_d
+Pab
+Pac
 PackEntities_Normal EnsureInstanceBaseline
 PackEntity: SnagChangeFrameList returned null
 PackEntity: ent(%d) at tick %d Encountered field '%s' %s in incremental change that was not in the diff change. This can lead to slight network inefficiency\n
@@ -5174,6 +5159,7 @@ Packet Entities has a larger spawn group creation sequence (%u) than we received
 Packet Entities has a larger spawn group creation sequence (%u) than we received, forcing to max %u\n
 PacketEntities @%d\n
 PacketEntities tick not set\n
+PacketEntities with baseline=%d\n
 PacketEntities with delta_from=%d, tick=%d??\n
 Packets
 Pagefile: estimated %llumb CPU %llumb GPU needed, %llumb pagefile free\n
@@ -5207,27 +5193,32 @@ Paused: %s
 Pauses demo playback.
 Pauses instant replay.
 Pauses when the 'render time' reaches the specified tick.
+Pbb
+Pbc
+Pdc
 Peak commit charge: %.2f MiB\n
 Peak resident memory:    %s\n
+Pec
+Ped
 Peeked %d demo packets but didn't find a message %d ticks in advance.  CurrentTick=%d, HighestTickPeeked=%d\n
 PerFrameSleepChanged
 PerFrameSleepMS
 Perf stats buffer full, no more data will be collected.\n
 Performs a bind <key> "increment var <cvar> 0 1 1".
 Permission denied
-Pfc
+Pgc
+Pgl
 Ph)
-PhO
 Phags_Pa
-Phl
+Phc
+Phd
 Phoenician
 PhysicsBuilderMgr001
 Pib
-Pih
 Ping
 Pjb
+Pjh
 Pkb
-Pkc
 Plain assert text (has prefix)\n
 Plain general text (no prefix)\n
 Plat_AlertUser
@@ -5366,15 +5357,9 @@ Playing '%s'\n
 Playing Broadcast (%s)
 Playing Demo (%s)
 Playing back demo: '%s' at tick %u\n
-Plh
-Plj
+Pmd
 Pmg
-Pmh
-Pml
-Pnd
 Pnl
-Poc
-Poh
 Pointers cannot be used as numeric values
 Polish
 PollAndProcessInput
@@ -5382,11 +5367,6 @@ Poor man's restart: reload the current map from disk.
 Portuguese
 Post Source2 Client
 PostProcessingSystem_001
-Ppb
-Ppc
-Pqb
-Pqc
-Pqh
 Prb
 Pre Pack Entities Callback
 Pre Source2 Client
@@ -5436,7 +5416,6 @@ Prints server performance variables
 Priority boost already disabled.\n
 Priority boost already enabled.\n
 Private:  %s\n
-Prl
 Proceed Elegantly.
 Proceed Immediately.
 ProcesPacketEntitiesWorkItems_Combined
@@ -5474,11 +5453,11 @@ Protobuf: %s(%d): %s\n
 Protocol Buffer map usage error:\n
 Protocol Buffer reflection usage error:\n  Method      : google::protobuf::Reflection::
 Psapi.dll
-Psd
-Ptc
-Pub
+Psc
+Psh
 Public :  %s\n
-Puc
+Puj
+Pul
 Pulse
 PulseCursorCancelPriority_t
 PulseCursorWakePriority_t
@@ -5491,12 +5470,15 @@ PulseSymbol_t
 PulseValueType_t
 Puts the server into extremely low CPU usage mode when no clients connected
 PvP
-Pxc
-Pzb
-Pzh
+Pvj
+Pwc
+Pxb
+PzB
+P{c
 P{j
-P{l
+P}d
 P~b
+P~c
 Q%llx,
 Q2XXR
 Q\E
@@ -5516,8 +5498,6 @@ Quits game after demo playback.
 Quitting
 Qx?
 R%d%s%s
-R(j
-R-j
 R11G11B10_FLOAT
 R11_EAC
 R16
@@ -5528,16 +5508,13 @@ R32F
 R32G32_UINT
 R32_SINT
 R32_UINT
-R5\n
 R8G8B8A8_ETC2_EAC
 R8G8B8_ETC2
 R8G8_UINT
 R8_UINT
 R8_UNORM
 R9G9B9E5_FLOAT
-R:j
 RCON Cmd: recv error (%s)\n
-RCj
 RCon
 RENDER_SYSTEM_DLL_DX11
 RENDER_SYSTEM_DLL_EMPTY
@@ -5566,16 +5543,14 @@ RGBA8888_LINEAR
 RGBA8888_UINT
 RGBX8888
 RST%d
-RSj
-R\j
 RaiseException
+Raj
 Random Float
 Random Integer
 RandomFloat
 RandomInt
 RandomSeed
 RandomizeBits
-Rbj
 Reached an unintended state: CPPTYPE_MESSAGE
 Reached impossible case in HasBit().
 Reached maximum recursion limit for nested messages.
@@ -5758,6 +5733,8 @@ Retrying sync\n
 Return
 ReturnJobManualEventToPool
 RevisionVersion
+Rjj
+Rnj
 RoInitialize
 RoUninitialize
 Romanian
@@ -5779,6 +5756,7 @@ Running SteamAPI_RunCallbacks for first time\n
 Running [%s]
 Runs the final server tick of the frame in parallel with client work
 Russian
+Rwj
 S3: Client GetSteamIDForAuthSession doesn't match SteamID from auth blob
 S3: Client SteamID %s doesn't match SteamID %s from auth blob\n
 S3: Client connected doesn't match SteamID from auth blob
@@ -5853,6 +5831,7 @@ STEAM_
 STEAM_ID_LAN
 STEAM_ID_PENDING
 STRING_CHAR
+SU"
 SUNLIGHT/SHADOW ATLAS IN FULL USE HERE.
 SV:  % 3d %40.40s not resolved\n
 SV:  %15.15s:  %40.40s marked by %s\n
@@ -5923,6 +5902,7 @@ SV_CreateNetworkStringTables
 SV_InstallHLTVStringTableMirrors! Missing client table "%s".\n 
 SV_SendServerinfo->msg
 SV_SpawnServer -- Finished
+SZ\r
 Samaritan
 Sampling factors too large for interleaved scan
 Sat
@@ -6195,6 +6175,7 @@ SimpleEngineLoopService_001
 Simplified_Chinese
 Sinhala
 Sitting idle in the main menu for longer than 5 seconds with -error_if_idle or -buildcubemaps or -buildsparseshadowtree on the command line\n
+Sj$
 SkipToTick %d
 SkipToTick %d done
 SkipToTick: No replay frames\n
@@ -6458,18 +6439,19 @@ System/network
 SystemLoad %.3f - %.3f, retrieval cost %sns\n
 SystemLoad unavailable\n
 SystemTimeToFileTime
-T.j
 T0d/
-TFj
+T1j
 TGAWriter: Failed to serialize screenshot pixels (%d x %d, %s).\n
 THEN
 TOK_COLON
 TRUE
+TTj
 TUUUU
+TU\r
 TV client has no downstream TV sink\n
 TV: No game server to record demo.\n
 TV[%u]: Only TV Master can record demos instantly.\n
-TVj
+TYj
 Tagalog
 Tagbanwa
 Tags string is too long: %s\n
@@ -6483,7 +6465,7 @@ Take a screenshot: screenshot [filename]
 Takes a snapshot of a particular frame in a time demo.
 Tamil
 TargetSleepMS
-Tch
+Tdj
 Tearing off console log, will continue using suffix '%s'\n
 Telling clients to connect (%d maxclients)\n
 Telugu
@@ -6573,13 +6555,11 @@ Time: %s\n
 Timed out for spawn group: %s\n
 TimestampedEvent
 TimestampedEventMsgV
-Tj (demangled)
 TlsAlloc
 TlsFree
 TlsGetValue
 TlsSetValue
 Tmj
-Tnj
 To alleviate intermittent network connectivity problems, this is the number of seconds to wait before actually re-syncing the stream after failure
 Toggle the server pause state.
 Toggle whether to use sunlight PVS for sunlight views (0 = sky PVS, 1 = sunlight PVS)
@@ -6612,7 +6592,7 @@ Total Shared Memory = %12s bytes\n
 Total Slots %i, Spectators %i, Proxies %i\n
 Total page file: %.2f MiB\n
 Total physical memory: %.2f MiB\n
-Tpj
+Tp!
 Trace rays and check vis from the current camera
 Track individual field offset changes, rather than a single dirty flag for the whole entity.
 Tracy
@@ -6651,13 +6631,11 @@ Tuesday
 Turkish
 Turn on demo debug spew.
 TvDirectDemoRecorder
-Ty"
 Type
 Type appears to be in generated pool but wasn't 
 Type is already registered: 
 Typesafe Int
 Typesafe Int64
-T|h
 U:O
 U:\thirdpartycode\nonredist\protobuf\protobuf-3.21.8\src\google/protobuf/descriptor.h
 U:\thirdpartycode\nonredist\protobuf\protobuf-3.21.8\src\google/protobuf/dynamic_message.h
@@ -6863,18 +6841,20 @@ UtlRBTree_FailedInsertDuplicate
 UtlVectorMemory_Alloc
 UtlVectorMemory_CalcNewAllocationCount
 UtlVectorMemory_FailedAllocation
-V!j
+V4j
+V5j
+V9j
+V<j
 VApplication001
 VAsyncFileSystem2_001
 VAvi001
 VBik001
 VConComm001
 VData Choice
+VDj
 VENGINE_GAMEUIFUNCS_VERSION005
 VEngineCvar007
-VF1
 VFileSystem017
-VG1
 VM snapshot captured at %.2f\n
 VMOD
 VMaterialSystem2_001
@@ -6902,7 +6882,6 @@ VProfService_001
 VProf_AssignNextTimespanId
 VProf_FindOrCreateCounter
 VRenderDeviceSetupV001
-VRj
 VScript
 VScriptDbg
 VScriptManager010
@@ -6980,7 +6959,6 @@ V_ftell
 V_fwrite
 V_isdigit_str
 V_isnand
-V_j
 V_log10f
 V_log2_uint
 V_logf
@@ -7049,8 +7027,7 @@ Void
 VolumeCallbacks returned an invalid level=
 Vrad3_001
 Vrj
-Vtj
-Vzj
+Vsj
 WARNING
 WARNING! TextConsole::Init: Could not attach console hook.\n
 WARNING:  FlushEntityPacket, %s
@@ -7064,9 +7041,7 @@ WARNING: Trying to create a CRenderContextPtr without a valid context.\n
 WARNING: Unable to compile regex '%s', %s\n
 WARNING: You are trying to mount an addon (%s) in tools mode that is different from the addon tools mode was launched with (%s).\n
 WARNING: msg overflowed for %s\n
-WI1
 WINMM.dll
-WK\v
 WS2_32.dll
 WSAEACCES
 WSAEADDRINUSE
@@ -7112,7 +7087,6 @@ WSASYSNOTREADY
 WSATRY_AGAIN
 WSAVERNOTSUPPORTED
 WSWSAECONNABORTEDAEINTR
-W_0
 Wait
 Wait, Resume=%s
 WaitForSingleObject
@@ -7357,101 +7331,101 @@ Wrong JPEG library version: library is %d, caller expects %d
 Wrote vis errors to %s\n
 Wrote vprof lite report to %s\n
 Wrote_Screenshot
+X c
+X!d
+X"c
 X#Q
+X#b
 X$b
-X$j
-X&j
+X$d
+X%b
+X%c
+X&b
+X'b
 X'd
 X(b
-X*c
-X+d
+X(d
+X(l
+X)b
+X*b
+X,d
 X-Origin-Auth
 X-Origin-Auth header of the broadcast POSTs
 X-Origin-Auth header of the broadcast1 POSTs
 X-Origin-Delay
 X-Reason
-X-b
-X-c
 X0c
 X0d
-X2l
+X2b
 X3d
 X3j
+X4b
 X4c
-X4l
-X5b
+X8b
 X9c
-X9d
-X:b
-X<b
+X:j
+X;d
+X=d
+X>b
 X>c
-X@d
-X@j
+XAj
+XBd
 XCc
-XDd
 XEc
 XFd
 XHc
 XId
-XMb
-XNb
+XKc
+XLd
 XNc
-XNl
-XPb
-XSb
+XOb
+XOd
 XSc
-XUj
+XUl
 XVb
 XWb
 XXc
-XYb
-XZb
 XZc
-X[j
-X\c
-X\nd
-X\td
-X\vc
-X\vd
-X_b
-X_c
-X_d
-Xac
-Xad
+X\b
+X\rl
+X\tl
+X]d
+X^l
+Xal
 Xan
-Xbb
+Xbd
 Xcb
 Xdb
-Xec
-Xfh
-Xgd
-Xgh
-Xgl
-Xhc
-Xhd
-Xmb
+Xeb
+Xfj
+Xih
+Xjc
+Xjh
+Xkd
+Xlc
+Xld
+Xmh
+Xnc
 Xod
+Xpb
+Xpd
+Xpj
+Xpl
 Xps
-Xsl
 Xsp
 Xtb
-Xuh
+Xth
 Xvc
-Xvd
-Xwb
 Xwd
-Xwh
-Xwl
-Xzc
-X{b
+Xxj
+Xyc
+Xyh
+X{d
 X|b
-X|c
-X|d
+X|j
 X}b
-X}d
-X}h
-X~d
 Y7M
+Y8=
 YHM
 Yes
 You are trying to mount addon '%s' but SetAllowAddonChanges is false which probably means you shouldn't be calling this directly.\n
@@ -7460,16 +7434,17 @@ You have been kicked and banned %s by the server.\n
 Your current chat group is "%s"\n
 YpU_Z
 Yqq
-Z1j
-Z2j
-Z8j
+Z(j
+Z/j
+Z>j
 ZF?
-ZNj
 ZPKE?81("
 ZW][Rbmxv\fqsuwc;Wo?opP~|}|
-Zjj
+Z[j
+Z_j
 Zpm"U
-Zvj
+Zzj
+Z}j
 [%03lld:%03lld]
 [%d] Changing player name to Steam name '%s'\n
 [%d] Stream buffered fragments falling behind, adjusting target playback rate to %.2f. ( buffered: %fs, %d ticks)\n
@@ -7539,23 +7514,31 @@ Zvj
 [unknown]
 \ at end of pattern
 \%lld.vpk
+\6j
+\Bj
 \C not allowed in lookbehind assertion
-\Hj
+\Ij
 \P{Xan}
 \P{Xps}
 \P{Xsp}
 \P{Xwd}
-\Qj
 \Sj
 \U%08x
+\Uj
 \c at end of pattern
 \c must be followed by an ASCII character
 \cnlauncher.txt
+\dh
 \f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*\f*
-\fRj
-\ffh
-\ffj
+\f1j
+\f3j
+\fSj
+\fUj
+\fjj
+\fqh
+\fvj
 \g is not followed by a braced, angle-bracketed, or quoted name/number or by a plain number
+\hj
 \n    Actual    : 
 \n    Field type: 
 \n    near %s\n    
@@ -7568,7 +7551,6 @@ Zvj
 \n(%d dupes)
 \n--- EVENT PROFILE ---------------------------------------------------\n
 \n----------Benchmark run on %s------\n
-\n2j
 \nBegin mem_test\n
 \nCapture analyzer: 
 \nCapture post processor: 
@@ -7600,12 +7582,14 @@ Zvj
 \ndist data: dyn %ld, stat %ld
 \ndist tree: sent %ld
 \ndyn trees: dyn %ld, stat %ld
+\nfj
 \ngen_codes: max_code %d 
+\nkj
 \nlast_lit %u, last_dist %u, in %ld, out ~%ld(%ld%%) 
 \nlit data: dyn %ld, stat %ld
 \nlit tree: sent %ld
 \nopt %lu(%lu) stat %lu(%lu) stored %lu lit %u dist %u 
-\nsB
+\nwj
 \p{Xan}
 \p{Xps}
 \p{Xsp}
@@ -7618,28 +7602,30 @@ Zvj
 \t%d. playcast: Fragment %d keyframe and delta frames ready\n
 \t%s
 \t%s manifest end\n
+\tG1
 \tQo
 \t[%d]Demo playback max rate capped at %f.\n
 \t\n\v\n\v\n\v\n\v\n\v\n\v\n\v\n\v\f\r\f\r\f\r\f\r\f\r\f\r\f\r\f\r
+\tj
 \tnTargetServerTick:%d\n\tm_streamStartRef.nTick:%d\n\tm_nStartHostTick:%d\n\tg_pNetworkClientService->GetTotalTicks():%d\n
 \u00
 \v%\v%\v%\v%\v%\v%\v%\v%\v%\v%\v%\v%\v%\v%\v%\v%
 \vFrameTime
-\vGP
+\vHP
 \vInterp
 \vSimulationTicks
 \vSource
-\vb0
-\vh
-\yh
-\yj
 ] is an invalid data character in JavaScript compatibility mode
-^0j
-^4j
-^6j
+]e7
+^2j
+^Ej
+^Oj
 ^^^ Duplicate connection allowed\n
+^lj
+^yj
 _%i
 _%s
+_BP
 _MainLoop
 _MakeGlobalSymbol
 _MakeGlobalSymbolCaseSensitive
@@ -7708,71 +7694,67 @@ _y0
 _y1
 _yn
 `0b
+`0j
 `1c
-`2b
-`4b
+`2d
 `4d
-`5d
+`6b
 `6c
-`6d
-`7d
-`8b
+`9d
 `Ab
-`Ad
 `Bb
-`Bj
 `Bt
-`Cb
-`Cl
+`Cd
 `Db
-`Dj
+`Dd
 `EH
-`Ed
 `Ek
 `Fc
-`I1
+`Fl
+`Gd
+`Gj
+`Gl
+`Hd
+`Hl
 `Ic
-`Il
+`Jj
+`Jl
 `KC
-`Kc
-`Ml
 `Pc
 `Pd
 `RTTI
-`Rb
-`Tb
-`Tl
+`Rd
+`Sd
 `Ub
 `Uc
-`Vl
-`Wj
+`Ud
+`Wl
 `Xd
-`Z7
-`Zd
-`ab
+`Xj
+`Yd
+`Yl
 `adjustor{
 `anonymous namespace'
-`bc
-`bl
 `cc
-`ch
-`cl
 `copy constructor closure'
-`dd
+`dc
 `default constructor closure'
 `dynamic atexit destructor for '
 `dynamic initializer for '
-`eb
 `eh vector constructor iterator'
 `eh vector copy constructor iterator'
 `eh vector destructor iterator'
 `eh vector vbase constructor iterator'
 `eh vector vbase copy constructor iterator'
+`fb
+`fh
+`gd
 `generic-class-parameter-
 `generic-method-parameter-
 `generic-type-
-`gj
+`jd
 `lb
+`lh
 `local static destructor helper'
 `local static guard'
 `local static thread guard'
@@ -7781,19 +7763,22 @@ _yn
 `managed vector constructor iterator'
 `managed vector copy constructor iterator'
 `managed vector destructor iterator'
-`md
-`nb
-`nc
-`nh
+`mb
+`mc
+`ml
+`nd
 `non-type-template-parameter
-`ob
+`oj
 `omni callsig'
-`ph
-`pl
+`pc
 `placement delete closure'
 `placement delete[] closure'
-`r8
-`sc
+`qb
+`ql
+`rc
+`rj
+`rl
+`sb
 `scalar deleting destructor'
 `string'
 `template static data member constructor helper'
@@ -7803,9 +7788,9 @@ _yn
 `template-type-parameter-
 `typeof'
 `ub
+`uc
 `udt returning'
 `uj
-`ul
 `unknown ecsu'
 `vb
 `vbase destructor'
@@ -7821,13 +7806,15 @@ _yn
 `virtual displacement map'
 `vtordispex{
 `vtordisp{
-`wc
-`xj
+`wb
+`wd
+`xd
 `z8
+`zc
 a numbered reference must not be zero
 a+t
-a:1
-aZ\r
+a7 (demangled)
+aR 
 abcdefghijklmnopqrstuvwxyz
 abortflag
 acos
@@ -7867,6 +7854,7 @@ angle
 angles
 angles[player %d]: %.3f,%.3f,%.3f\n
 animationsystem
+ap!
 application
 application/octet-stream
 args
@@ -7899,9 +7887,11 @@ autosavedangerous
 avi
 avi 
 avisound 
-bAj
-bS1
-b]j
+b$j
+b8j
+b=j
+bVj
+b^j
 backColorBuffer
 backDepthBuffer
 backbuffer,
@@ -7941,7 +7931,6 @@ benchframe <demoname> <frame> <tgafilename>: takes a snapshot of a particular fr
 benchmark time,
 beta
 bg_BG
-bi=
 bin
 bin/built_from_cl.txt
 bin\
@@ -7995,10 +7984,8 @@ bot
 both
 branch gameinfo
 brazilian
-brj
 broken pipe
 broken promise
-bsj
 buckets
 buffer error
 buffer too small
@@ -8019,9 +8006,8 @@ bulgarian
 button_info
 bwj
 bytes
-b~j
-cT\n
-cU@
+cGP
+c[7
 calcdelta
 calcdelta with no changes
 can't find client frame for world snapshot %d (%d) on server tick %d
@@ -9571,10 +9557,11 @@ cyclevar
 cyclevar: cvar "%s" not found\n
 cyclevar: no varname specified\n
 czech
+d9j
+d[j
 da_DK
 danish
 data error
-dcj
 dddd, MMMM dd, yyyy
 de_DE
 debug_draw_enable
@@ -9637,7 +9624,7 @@ dev
 developer
 device id,
 device or resource busy
-dfj
+di\f
 different names for subpatterns of the same number are not allowed
 digit
 digit expected after (?+
@@ -9650,7 +9637,6 @@ discarded_ticks
 disconnect
 disconnect demo reached end tick\n
 disconnect demo snapshot frame reached\n
-dkj
 dll
 dod
 dominant_nearend_detection_enr_exit_threshold
@@ -9663,20 +9649,23 @@ dota
 double
 driver,
 dropped backfill
+dsj
 dst_capacity >= dst_channels() * dst_frames()
 dst_channels == src_channels || dst_channels == 1 || src_channels == 1
 dump the text currently in the console to condumpXX.log
 dumpstringtable
 dumpstringtable 
 dutch
-dvj
 dxlevel,
-d{G
+e)C
 e+000
 e.g.:  startmovie testmovie jpg wav jpeg_qality 75 framerate 30\n
 e.g.: playdemo replays/foo jpg wav framerate 30\n
 e.g.: playdemo replays/foo start=2m end=+120s timescale=4\n
 eE"
+eR 
+eV\r
+e]1
 echo
 echoln
 edem
@@ -9690,7 +9679,6 @@ ehandle
 el_GR
 empty
 empty distance tree with lengths
-enC
 en_US
 enable
 enable_limiter() failed.
@@ -9749,9 +9737,9 @@ es-419
 es_419
 es_ES
 escape
+ev1
 evidence
 evw
-ewB
 exception thrown building console history!!!\n
 exception thrown building console/convar history!!!\n
 excl ms   excl %%   incl ms   group\n
@@ -9773,9 +9761,11 @@ expr
 extend .$0 {\n
 extern "C" 
 f5J5J5J5J5J5J5J5J5J5J5J5J5J5J5J5Jx
+f8=
+f:j
+fDj
 fE/
-fTj
-fZj
+fF1
 f`j
 fabs
 failed
@@ -9787,7 +9777,6 @@ fake_test_config
 false
 fast path %d at %d\n
 fd$
-fdj
 fi_FI
 field_flags
 field_type
@@ -9819,9 +9808,7 @@ float
 float32
 float64
 floor
-fmj
 fmod
-fnj
 fog_enable
 fog_override_color
 fog_override_enable
@@ -9868,7 +9855,6 @@ fullpath
 function not supported
 future
 future already retrieved
-f{j
 g_BitBuf_BitWriteMasks
 g_Mathlib_GammaToLinearByteTable
 g_VProfCurrentProfile
@@ -9907,7 +9893,6 @@ generic-type-
 generic_node_category
 genericprecache
 german
-gj (demangled)
 globalsymbol
 gocastauth
 google.protobuf.
@@ -9953,78 +9938,80 @@ group %u not async loaded
 group%d
 grp:%si
 gwu
-h b
-h"l
+h d
+h!l
 h#Q
-h$d
-h%b
-h%c
-h&b
 h&c
-h&d
-h(c
-h)c
-h)j
-h*b
-h+c
-h,c
-h,d
-h-j
-h/d
-h2d
+h(j
+h)b
+h)d
+h*d
+h.b
+h/c
+h3b
 h3c
-h6b
+h5b
+h5d
+h6j
 h8c
-h;b
-h=b
+h8d
+h8l
+h9b
+h:l
+h<d
+h<j
 h=c
-h=j
+h?b
+h?l
+h@b
+hAd
 hBc
-hBl
-hCd
-hCj
+hCb
+hCl
 hDc
+hEb
+hEd
 hGc
-hHP
 hJc
 hKd
-hLl
+hMb
 hMc
 hMd
-hQb
-hQd
+hNb
 hRc
-hRd
+hSb
 hTarget
+hTb
+hTd
+hTj
+hTl
 hWc
-hWd
-hYb
-hZ7
-hZb
-h\d
-h\fd
-h\nc
-h]d
+h[b
+h\b
+h\c
+h\nd
+h\rc
 h^b
 h^d
-h`b
-h`c
-h`d
+h_d
+hab
+hac
+had
 has_observable_context
-hdc
-hdl
+hbb
+hbj
+hdh
 header crc mismatch
 header_icon
 heartbeat\n
 height
 height,
-hfb
 hfc
-hfd
-hfl
 hgb
 hgc
+hhd
 hibernating
+hic
 hid
 hidden
 hidden_in_tool
@@ -10033,12 +10020,9 @@ high
 highest
 histo 1 by offset
 history
-hjd
-hkb
 hkh
 hl1mp
 hl2mp
-hlj
 hltv
 hltv memory statistics. Use with "ent 10" (dump entity 10 memory usage) or "top 8" (dump top 8 memory users) or "class" CWorld (dump CWorld class)
 hltv1
@@ -10049,7 +10033,6 @@ hltv_proxies
 hltv_slots
 hltv_spectate
 hltv_update_stats
-hoh
 host
 host unreachable
 host_force_frametime_to_equal_tick_interval
@@ -10067,36 +10050,33 @@ hostname
 hostname : %s\n
 hostname_in_client_status
 hostport
-hpc
-hpd
-hrc
+hqd
 hscript
 hscript_lightbinding
-htb
-htd
-hth
+hsl
 htj
+htl
 http Send %.3f ms ave, %.3f ms max\n
 http://localhost:8080
 hu_HU
 hud
 hungarian
-hwd
-hxd
+hxc
 hxh
-hyc
-h{d
-h}b
+hyb
+h{c
 h~b
 h~h
+i"D
+i:1
 iController
+iN\r
 id&
 id_ID
 identifier removed
 idle
 idle_sleep
 if set, adds a maximum range to PVS/PAS checks
-ij (demangled)
 illegal byte sequence
 impossible
 inappropriate io control operation
@@ -10212,15 +10192,17 @@ isgame
 ispc_texcomp.dll
 it_IT
 italian
+izB
 j'Vlk
-j/j
-j:j
 j?PUu?
-jIC
-jKj
+jLj
+jMj
+jX\v
+j\j
 ja\v
 ja_JP
 japanese
+jgj
 joinsession
 joy_axisr_deadzone
 joy_axisr_relative
@@ -10246,10 +10228,10 @@ js_raw_args
 js_value
 json_name = "
 jstype is only allowed on int64, uint64, sint64, fixed64 or sfixed64 fields.
-j|j
+j{j
+k#B
 k#c
 k;J;J;J;J;J;J;J;J;J;J;J;J;J;J;J;Jx
-kTB
 k_EUniverseBeta
 k_EUniverseDev
 k_EUniverseInternal
@@ -10270,10 +10252,12 @@ kickid_hltv
 ko_KR
 koreana
 kv 0x%p Release refcount == %d\n
-l#j
-lGj
-lT"
-lYj
+l)j
+l4j
+l5j
+l7=
+lEP
+lZj
 lambda
 landmarkname
 last_cmd_number_executed going in reverse from server!  (Out of order delivery?)  %d -> %d
@@ -10283,6 +10267,7 @@ latest=%.2f   Excess:%6.2f(%6.2f)   Margin:%.2f...%.2f   Actual:%.2f..%.2f   Dea
 launch_url
 launchoptions
 layout.xsd
+lcj
 ldexp
 leave
 left4dead2
@@ -10333,7 +10318,9 @@ low_violence
 lower
 lowest
 lua_is_currently_executing
-lzj
+lvj
+lxj
+mK\v
 m_Args
 m_Attributes
 m_BaseFlow_OnAfterCancel
@@ -10522,16 +10509,15 @@ mp_disable_autokick %d\n
 multvar
 multvar: cvar "%s" not found\n
 multvar: no varname specified!\n
-n*j
-n9j
+n%j
 nBits != 32
-nIj
+nF1
 nMax
 nMin
+nN\r
 nReadHandle != UINT64_MAX
-nS1
+nT0
 nTries < 10000000
-nXj
 name
 nan
 nan(ind)
@@ -10547,7 +10533,6 @@ nearend_tuning_mask_lf_enr_transparent
 nearend_tuning_max_dec_factor_lf
 nearend_tuning_max_inc_factor
 need dictionary
-nej
 net_array
 net_async_clientconnect
 net_stats_json
@@ -10630,6 +10615,8 @@ number is too big
 number too big in {} quantifier
 numbers out of order in {} quantifier
 numframes,
+n|j
+n}j
 objectid
 objects
 octal value is greater than \377 (not in UTF-8 mode)
@@ -10708,87 +10695,91 @@ oversubscribed dynamic bit lengths tree
 oversubscribed literal/length tree
 overwatch
 owner dead
-p d
-p l
-p!b
-p!l
+p b
+p!c
 p"b
 p#Q
 p$b
-p%d
-p%j
-p'b
-p'd
+p%b
+p%c
+p'c
 p'l
 p(b
+p(c
+p)l
 p*l
-p-b
+p,c
+p,d
 p-d
-p0l
+p.c
+p/d
+p/j
 p1?
-p1c
+p1b
 p1d
+p1l
+p2c
+p2l
 p2p_listpeers
 p2p_ping "%s"
-p3b
 p3d
-p3l
 p4edit
-p5b
 p5c
-p5l
-p8l
-p9b
-p9d
+p7b
+p7l
+p9l
 p:c
-p:l
-p;P
-p<d
-p?b
+p;d
+p<b
+p<l
+p=d
+p>b
 p?c
-p@b
+p@P
 p@d
+p@l
 pAj
 pClass
 pClass->m_ClassID(%i) >= %i\n
 pClient
 pEc
-pEl
-pFd
 pFx
-pGd
+pHP
 pHc
+pHj
 pJ&
 pJd
-pKb
+pKc
 pLb
+pLd
 pMessage
-pNb
-pNd
 pNewSet->m_readPipe.OpenPipe_Named( false, szReadPipeParam, true )
 pNewSet->m_readPipe.OpenPipe_OSFILEHANDLE( false, (OSFILEHANDLE)nReadHandle, nPipeSourcePID )
 pNewSet->m_writePipe.OpenPipe_Named( true, szWritePipeParam, true )
 pNewSet->m_writePipe.OpenPipe_OSFILEHANDLE( true, (OSFILEHANDLE)nWriteHandle, nPipeSourcePID )
+pNj
+pNl
 pOC
 pOc
-pOd
-pRb
-pRj
-pSb
-pSd
+pPj
+pQd
+pSB
 pServerClass
 pTc
-pYd
-pZ7
-p[b
-p\fc
-p\nl
-p\rd
+pUB
+pVb
+pVd
+pYb
+pZb
+p[c
+p\nB
 p\tc
-p\vl
-p]l
-p_d
-pac
+p\td
+p\vd
+p]c
+p]d
+p^c
+p_b
 panorama
 panorama/
 panoramauiclient
@@ -10805,12 +10796,13 @@ password
 path
 pause
 paused
-pbb
-pbd
+pbl
 pc64
 pcb
 pcd
+pcl
 pdb
+peb
 pending
 perforce.inf
 performance
@@ -10820,16 +10812,15 @@ permanent
 permanently
 permission denied
 pf\n
+pfd
+pfl
 phb
 phys_highlight_expensive_objects
 phys_highlight_expensive_objects_strength
-pic
-pil
+pih
 ping
 pitch_based_vad_.VoicingProbability( features_, &chunkwise_voice_probabilities_[0]) >= 0
-pjc
-pjh
-pkh
+pkc
 pl_PL
 playcast
 playcast: Packet tick %d size %u\n
@@ -10852,16 +10843,16 @@ playing %s from '%s'\n
 playsound
 playsound 
 playsound <soundname>
-plc
-pld
-pmc
-pmj
+pmd
+pnb
 png
 png 
 png_screenshot
+pob
+poc
 pod
 pointer, 
-pol
+poj
 polish
 polymorphic_dependent_arg
 pop_var_values
@@ -10871,11 +10862,11 @@ position
 postnetupdate
 pow
 powf
-pq8
+pp8
+ppd
 pq9
-pqd
-pqj
-pql
+pqc
+prd
 prerequisite
 prev
 previouslevel
@@ -10892,6 +10883,7 @@ private: void CThreadedJobWithDependencies::DoExecuteInternal(void) (demangled)
 private: void CUtlString::FreeMemoryBlock(void) (demangled)
 private: void CUtlStringList::SplitString(char const*, char const* const*, int) (demangled)
 private: void CVariableBitStringBase::FreeInts(void) (demangled)
+prj
 process_uptime
 profile
 progress_enable
@@ -10924,9 +10916,10 @@ proto3
 protocol
 protocol error
 protocol not supported
-psb
+psd
 pt_BR
 pt_PT
+ptb
 public
 public: 
 public: CCircularBuffer::CCircularBuffer(unsigned int) (demangled)
@@ -11207,8 +11200,6 @@ public: void* CUtlScratchMemoryPool::AllocAligned(int, int) (demangled)
 publiccontent
 publish_data
 publish_data.txt
-puh
-puj
 pulse_cursor_infinite_loop_detection_threshold
 pulse_feature_tag
 pulse_inflows
@@ -11223,17 +11214,16 @@ punct
 purecall
 push_var_values
 pvd
-pvh
-pxb
-pyb
 pyd
-pyh
-pzc
+pyj
+pzj
 p{b
-p{h
 p|b
-p}c
-p}d
+p|c
+p|d
+p|h
+p}b
+q:1
 qangle
 quality %d 
 quaternion
@@ -11241,11 +11231,13 @@ queuing %s for async execution\n
 quicksave
 quit
 quit\n
-r"j
-rFj
-rHP
-rPj
-rVB
+qv1
+r#j
+r;1
+rSj
+rYj
+r[j
+r]1
 r_always_render_all_windows
 r_aspectratio
 r_camerapos
@@ -11282,7 +11274,6 @@ r_translucent
 r_ui_update_parallel_with_server
 r_vconsole_foregroundforcerender
 r_viewport
-raj
 range check failure
 range out of order in character class
 rate
@@ -11387,6 +11378,7 @@ resume
 retail
 retval
 reuse
+ri$
 rnd_down
 rnd_up
 ro_RO
@@ -11396,10 +11388,9 @@ rtdelay
 ru_RU
 run_perftest
 russian
-r{j
-r}j
 s5J5J5J5J5J5J5J5J5J5J5J5J5J5J5J5Jx
-sN\r
+sGB
+sK!
 satisfied
 sav
 save
@@ -11499,6 +11490,7 @@ sinf
 sinh
 sint32
 sint64
+sj (demangled)
 skipping %s during demo playback because haven't gotten sentinel yet\n
 sleep
 slot
@@ -11750,6 +11742,7 @@ sv_voiceenable
 svc_PacketEntities delta from m_nFullFrameSplitAckTick %d at tick=%d\n
 svc_PacketEntities has pending_full_frame tick=%d\n
 swedish
+sy"
 syncResponse.nFragment: %d, tick: %d, syncResponse.nStartTick: %d, syncResponse.nMaxTick: %d\n
 syntax error in subpattern name (missing terminator)
 sys
@@ -11757,13 +11750,13 @@ sys_info
 sys_minidumpexpandedspew
 sys_minidumpspewlines
 system/network
-t(j
-t.j
+t!j
 t8j
+t<j
+tCP
 tCR;\HdY\
-tUj
-t[j
-t\j
+tQj
+t_1
 table
 table %32.32s  %5i\n
 tan
@@ -11813,7 +11806,7 @@ times_to_fire
 timescale
 timescale=<float> sets the replay speed, as demo_timescale does\n
 title_pw
-tjj
+tj (demangled)
 toggle
 toggle: Cannot parse value "%s" as boolean!\n
 toggle: Cannot parse value "%s" as float32!\n
@@ -11842,6 +11835,7 @@ tps
 tr_TR
 tried to sprint to a non-client\n
 true
+tuh
 turkish
 turn on sse4.2 optimizations in the engine
 tv_advertise_watchable
@@ -11936,15 +11930,12 @@ tv_transmitall
 tv_update_hibernation_enabled
 tv_window_size
 two named subpatterns have the same name
-txj
-tyj
 type
 type or int32_t).
 type.googleapis.com/
 type.googleprod.com/
 typesafe_float, 
 typesafe_int, 
-uU@
 uV<
 udp/ip   : %s:%i
 udp_port
@@ -12016,9 +12007,10 @@ userinfo
 users
 utl_vector, 
 utlstringtoken
-v;j
+v'j
+v1j
+v>j
 vWewe
-v_j
 value
 value too large
 value_is_key_name
@@ -12052,7 +12044,6 @@ ventr
 verbose
 version
 version  : %s/%d %d %s %s%s\n
-vfj
 vi_VN
 vidmem total: %0.3fMB\n
 vidmemstats.txt
@@ -12080,6 +12071,7 @@ vmat
 vmdl
 vmem_dump
 vng]VPKFA;5/(
+vnj
 voice_always_sample_mic
 voice_bypass_noise_gate
 voice_debugfeedbackfrom
@@ -12152,6 +12144,7 @@ vprof_remote_stop
 vprof_reset
 vprof_reset_peaks
 vprof_time_scale
+vqj
 vrgrp
 vrnmd
 vscript
@@ -12159,12 +12152,13 @@ vsnd_c
 vts
 vtune
 vtune "pause" | "resume" : Suspend or resume VTune's sampling.\n
-vvj
+vuj
 vxml
-v|j
 w8#
+wGP
+wHP
 wKVq
-wT"
+wX\v
 wait_time
 waiting
 waiting for IsServerRunning()
@@ -12182,7 +12176,7 @@ width
 width,
 wild scan
 with error
-wj (demangled)
+wk\n
 word
 worldrenderer
 worldwide
@@ -12195,108 +12189,115 @@ writing %d resources to %s\n
 wrong protocol type
 wrong submessage type
 wrote CSVCMsg_FlattenedSerializer_t to '%s'\n
-x c
-x!d
-x"d
+x!b
+x"l
+x#b
+x#c
 x#d
 x$c
-x'C
+x%d
+x&d
 x(d
-x)l
-x*b
 x+b
 x,b
+x,l
 x/b
-x/c
-x1b
-x2c
-x2j
-x6j
-x7b
+x4b
+x5d
+x6b
+x6d
 x7c
-x;d
-x<b
+x:b
+x:d
 x<c
-x>b
 x?d
+x@j
 xAb
 xAc
-xBd
+xBb
 xCb
-xDj
-xEb
-xEd
+xCd
+xCj
+xDb
 xFb
 xFc
 xGb
 xHb
-xHd
 xIb
 xIc
 xJb
+xKb
+xKj
 xLc
-xLd
-xOb
+xPb
 xQb
 xQc
-xQj
-xQl
-xTb
-xTd
+xRb
+xRl
+xSd
 xVc
-xVd
+xWj
 xXb
-xZ7
-x[c
-x[d
-x\l
-x\nd
-x^j
-x^l
-x_b
-x_c
+xYc
+xZd
+x\d
+x\fc
+x\nl
+x\rd
+x`d
+xab
 xbc
 xdigit
-xeb
+xec
+xeh
+xfb
+xhc
+xhh
 xib
+xih
+xj (demangled)
 xjb
 xkb
-xkc
-xlb
+xmj
 xml
-xnd
-xnh
-xoc
-xpb
-xqb
-xqc
+xpc
+xqh
 xrb
-xrh
-xrj
+xsb
 xsc
-xsj
-xtl
+xtc
+xub
 xuidReserve
-xxc
-xzb
-x{c
-yHP
-yN\r
+xvb
+xwc
+xwd
+xwh
+xwj
+xxb
+xzc
+xzh
+x}d
+x}h
+x~c
+x~d
+x~j
+x~l
 y[E
 yes
-yi=
 yields
-z-j
-z9j
-zLj
+z7j
+zGj
+zK\v
+zTj
+z]j
+z^j
+zej
 zero
+zfj
 zh_CN
 zh_TW
-zkj
-zpj
 zt?
-zwj
-z~j
+zv!
 { className = 'IsWaitNode IsControlFlowNode' item_factory = 'InflowWait' }
 { standard_yielding_flow = true }
 {%%%d.%ds} %%%d.%ds: %%-%d.%ds %%-%d.%ds: %%%d.%ds %%%d.%ds %%%d.%ds %%%d.%ds %%%d.%ds %%%d.%ds [%%-%d.%ds bits]\n
@@ -12305,21 +12306,20 @@ z~j
 {flat}
 {for 
 {print|<interval>} [summary|detail]  Print timing stats now, or set report interval
-|3j
-|4j
-|Vj
-|Wj
-|Zj
-|bj
-|nj
-|oj
-|sh
+|Bj
+|Lj
+|lh
+|tj
 } Dispatched EventAppShutdown_t\n
-}BP
-}HP
 }nR
+~3j
 ~3s
 ~CServerChangelevelState with non empty m_Clients, failed change level to %s!!!\n
 ~CSteam3ServerS1 is active at destruction - must be shut down properly in the main server shutdown sequence\n
-~Jj
+~G1
+~HP
+~Vj
+~bj
+~dj
+~vj
 ~wph_YSNHB<6/' 

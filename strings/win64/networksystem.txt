@@ -420,35 +420,35 @@ $0option $1;\n
 0 bit issue, spot 3
 0 bit issue, spot 4
 0,C
+00$
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
 01$
 0123456789abcdef
 0123456789abcdefghijklmnopqrstuvwxyz
-07$
-0D$
+03$
 0N$
-0P$
+0S$
 0X.
-0i$
-0j&
+0k$
 0kE
-0v&
-0w&
 0wG
 1#IND
 1#INF
 1#QNAN
 1#SNAN
-4V$
-7F\r
-83$
+1C\v
+5h\v
+6z&
+84$
 86$
-89$
-8A$
-8C$
-8J$
+87$
+88$
+8H$
 8M$
-8i$
+8Q$
+8T$
+8k$
+8o&
 : Tried to copy from a message with a different type. to: 
 : failed to parse contents
 ::Storage_t
@@ -484,7 +484,6 @@ AddOrUpdateFieldMetadata:  adding/updating %s with invalid array count %d!
 AddString
 AddUInt32
 AddUInt64
-Ag\v
 AlignedByteArray not properly aligned\n
 Allowing IP connections without auth\n
 Already saw decimal point or exponent; can't have another one.
@@ -523,6 +522,7 @@ BakedLODBuilderMgr001
 BenchmarkService001
 BetaUniverse
 BinaryProperties_GetValue
+Bogus unreliable sequence number %d, last was %d
 Boolean default must be true or false.
 BufType
 Buffer overflow
@@ -1032,6 +1032,7 @@ GameUIService_001
 GatherAllFieldOffsets_R:  local offset of %s::%s %u is too large (%u max)\n
 GatherSendProxyResults
 GatherSendProxyResults only walks struct and array fields, skipping scalar fields.
+Gd$
 Generic
 Get or set SteamNetworkingSockets options such as fake packet lag and loss
 GetACP
@@ -1099,28 +1100,34 @@ Got ISteamNetworkingSockets user interfaces from standalone lib\n
 Got ISteamNetworkingSockets user interfaces from steam client\n
 Got message on poll group for socket %s, but cannot find connection in table?
 Groups are not supported in proto3 syntax.
-H0$
-H4$
+H1$
 H9$
-HH$
+HB$
+HF$
 HH:mm:ss
+HK$
 HMaterialStrong
 HModelStrong
 HNmGraphDefinitionStrong
+HP$
 HParticleSystemDefinitionStrong
 HPostProcessingStrong
+HR$
 HRenderTextureStrong
-HT$
+HU$
+HV$
 HVDataResourceStrong
 HammerMapLoader001
 HasField
+Hd$
 HelpSystem_001
 Hex and octal numbers must be integers.
 History: %s\n
 Hltv Replay
 Host game server ip
 HostStateMgr001
-Ht&
+Hv&
+Hy&
 IND)ind)"
 INF
 INFO
@@ -1423,27 +1430,23 @@ Option must have a name.
 Option must not use reserved name "uninterpreted_option".
 Order,'From','To',Bits\n
 Other Players
-Ou\v
 OutSeqNum
 OutSeqNumAck
 Overrides IP for multihomed hosts
-P3$
-P5$
+P0$
+P6$
 PACKET_STATUS_DROPPED
 PACKET_STATUS_INVALID
 PACKET_STATUS_NORMAL
 PACKET_STATUS_OUT_OF_ORDER
-PC$
+PD$
 PDT
-PE$
-PG$
 PIO
 PLACEHOLDER_VALUE
+PM$
 PO_
-PQ$
-PS$
 PST
-PU$
+PT$
 Package name is too long
 PanoramaTextServices001
 PanoramaUIClient001
@@ -1451,7 +1454,6 @@ PanoramaUIEngine001
 ParticleSystemMgr003
 Peer To Peer
 PhysicsBuilderMgr001
-Pi$
 Plat_CPUTickFrequency
 Plat_EventRegister
 Plat_EventUnregister
@@ -1519,9 +1521,10 @@ PushTwoLeftDeltaZero
 PushTwoPack5LeftDeltaN
 PushTwoPack5LeftDeltaOne
 PushTwoPack5LeftDeltaZero
-Pv&
 Pw&
+Pz&
 QAngle
+Qg\v
 Quaternion
 QuaternionStorage
 QueryPerformanceCounter
@@ -1637,7 +1640,6 @@ Show messages for large packets only: <size>
 Shows current network status
 Shows net channel info
 Signon
-Sk\v
 SleepConditionVariableSRW
 SmartPropsSystem_001
 Socket '%s' bound to '%s' [%s]:\n
@@ -1940,14 +1942,15 @@ WriteFields
 WriteFile
 WriteToBuffer Message %s is not initialized! Probably missing required fields!\n
 Writing %d bits for path %s of serializer %s entity %d, this will fail to parse\n
-X0$
 X2$
-X7$
-XB$
-XD$
-XF$
-XN$
-XP$
+X3$
+X5$
+XA$
+XI$
+XL$
+XO$
+XR$
+XS$
 [ Net Message Info: %s ]\n
 [ T-%.1fms  %d msgs  %.1fms ]
 [%s] DISCONNECTING. ProcessMessages has exhausted its CPU time budget.  %dms to process %d messages this call.  (Current message type: '%s')\n
@@ -1979,6 +1982,7 @@ XP$
 [ent %d] Decode path %s names field %d of %s, which has %d fields.  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s repeats array of structs %s::%s [%d].  Rejecting the rest of the entity.\n
 [ent %d] Field %s::%s [%d] is a pointer to a primitive, which is not a supported combination of features.  Rejecting the rest of the entity.\n
+[ent %d] Networked CUtlVector %s::%s has count %d, valid range is 0..%d.  Rejecting.\n
 [g:%u:%u]
 [i:%u:%u]
 [lazy = true] can only be specified for submessage fields.
@@ -2135,6 +2139,7 @@ chained via %s
 change
 char
 char const* V_stristr_fast(char const*, char const*) (demangled)
+ck\v
 class CBaseAppSystem<INetworkSystem> (demangled)
 class CBaseVModuleMetadataProvider (demangled)
 class CBidirMsg_PredictionEvent (demangled)
@@ -2525,7 +2530,6 @@ digit
 directory not empty
 disabled
 double
-dp\v
 drop
 dropped
 dti_%02d%02d%02d-%02d%02d%02d_%s.csv
@@ -2580,8 +2584,6 @@ framerate
 frexp
 fs_spew_readfieldlist
 function not supported
-g6\f
-gY\f
 g_BitBuf_BitWriteMasks
 g_pMemAlloc
 g_pSteamGameServerNetworkingSockets
@@ -2622,22 +2624,19 @@ graph
 group
 groupindex
 groupnames
-h1$
-h5$
-h7$
-h8$
-hI$
-hL$
-hR$
-hS$
+hC$
+hE$
+hG$
+hJ$
+hM$
 has_network_encoding_data
 high
 highest
 host unreachable
 hostip
-hu&
 huge
-hy&
+hv&
+hw&
 id&
 identified %d entity related c++ field shadowing issues:\n
 identifier removed
@@ -2682,6 +2681,7 @@ ja\v
 json_name = "
 jstype is only allowed on int64, uint64, sint64, fixed64 or sfixed64 fields.
 k#c
+ku\v
 latency_seconds
 ldexp
 listen
@@ -2850,22 +2850,22 @@ outgoing_data_bytespersecond
 outgoing_sequence
 outgoing_sequence_start
 owner dead
-p2$
-p4$
-p9$
+p1$
+p5$
+pB$
+pF$
 pFx
-pH$
-pN$
+pI$
+pO$
 pOC
 pR$
-pT$
+pU$
 packet_status
 parallel
 parse
 parsing
 path
 paths
-pd$
 pending data
 permission denied
 pmInfoDest.m_pFlattenedSerializer
@@ -2877,7 +2877,6 @@ polymorphic
 polymorphic [forced]
 polymorphic_id
 pow
-pp\v
 prediction_errors
 previous only
 pri(%s%+d=%u)
@@ -3008,6 +3007,8 @@ public: void* CUtlMemoryPoolBase::Alloc(void) (demangled)
 public: void* CUtlScratchMemoryPool::AllocAligned(int, int) (demangled)
 punct
 purecall
+py&
+py\v
 qangle
 qangle_pitch_yaw
 qangle_precise
@@ -3046,7 +3047,6 @@ restrict(
 result out of range
 rnd_down
 rnd_up
-sY\f
 s_bCanStillRegisterCallbackPriorities
 sdr
 sendnode
@@ -3068,7 +3068,6 @@ sint32
 sint64
 skip
 snan)
-so\v
 source2_steam_stats.proto
 source_file
 source_line
@@ -3117,6 +3116,7 @@ too many files open
 too many files open in system
 too many links
 too many symbolic link levels
+tp\v
 true
 type
 type or int32_t).
@@ -3159,19 +3159,20 @@ void Assert_ConditionFailed_Fatal(_AssertCompileTimeConstantStruct_t const&) (de
 void Assert_ConditionFailed_Fatal(_AssertCompileTimeConstantStruct_t const&, char const*, ...) (demangled)
 void DevMsg(char const*, ...) (demangled)
 void ThreadAtomicNotifyOne(unsigned int const*) (demangled)
-wZ\f
+vz&
+w6\f
+wY\f
 writing (in %s)
 wrong protocol type
 wrong submessage type
-x3$
-x8$
-xE$
-xG$
-xJ$
-xL$
-xO$
-xU$
+x0$
+x6$
+x9$
+xH$
+xN$
+xV$
 xdigit
+xt&
 xx&
 zero
 {0x%x}

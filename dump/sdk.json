@@ -84144,12 +84144,32 @@
                     "type": "int32"
                 },
                 {
+                    "alignment": 1,
+                    "kind": "ref",
+                    "name": "m_speedScaleMode",
+                    "name_hash": 7255141480066469257,
+                    "networked": false,
+                    "offset": 176,
+                    "size": 1,
+                    "type": "CNmClipDocument::SpeedScale_t"
+                },
+                {
                     "alignment": 4,
                     "kind": "ref",
                     "name": "m_flDurationOverrideSeconds",
                     "name_hash": 7255141480828996408,
                     "networked": false,
-                    "offset": 176,
+                    "offset": 180,
+                    "size": 4,
+                    "type": "float32"
+                },
+                {
+                    "alignment": 4,
+                    "kind": "ref",
+                    "name": "m_flSpeedScale",
+                    "name_hash": 7255141479060176768,
+                    "networked": false,
+                    "offset": 184,
                     "size": 4,
                     "type": "float32"
                 },
@@ -84159,7 +84179,7 @@
                     "name": "m_additiveType",
                     "name_hash": 7255141480113881837,
                     "networked": false,
-                    "offset": 180,
+                    "offset": 188,
                     "size": 1,
                     "type": "CNmClipDocument::AdditiveType_t"
                 },
@@ -84169,7 +84189,7 @@
                     "name": "m_additiveBaseFilename",
                     "name_hash": 7255141481519308621,
                     "networked": false,
-                    "offset": 184,
+                    "offset": 192,
                     "size": 8,
                     "templated": "CUtlString",
                     "type": "CUtlString"
@@ -84180,7 +84200,7 @@
                     "name": "m_additiveBaseFrame",
                     "name_hash": 7255141480021616613,
                     "networked": false,
-                    "offset": 192,
+                    "offset": 200,
                     "size": 1,
                     "type": "CNmClipDocument::AdditiveBaseFrame_t"
                 },
@@ -84190,7 +84210,7 @@
                     "name": "m_nAdditiveBaseFrameIdx",
                     "name_hash": 7255141477638529524,
                     "networked": false,
-                    "offset": 196,
+                    "offset": 204,
                     "size": 4,
                     "type": "int32"
                 },
@@ -84200,7 +84220,7 @@
                     "name": "m_bUseReferencePoseForSecondaryAnimAdditives",
                     "name_hash": 7255141480735079075,
                     "networked": false,
-                    "offset": 200,
+                    "offset": 208,
                     "size": 1,
                     "type": "bool"
                 },
@@ -84210,7 +84230,7 @@
                     "name": "m_bonesToSampleInModelSpace",
                     "name_hash": 7255141479821490481,
                     "networked": false,
-                    "offset": 208,
+                    "offset": 216,
                     "size": 24,
                     "template": [
                         "CUtlString"
@@ -84219,13 +84239,13 @@
                     "type": "CUtlVector"
                 }
             ],
-            "fields_count": 13,
+            "fields_count": 15,
             "has_chainer": false,
             "is_struct": false,
             "name": "CNmClipDocument",
             "name_hash": 1689219260,
             "project": "animdoclib",
-            "size": 248
+            "size": 256
         },
         {
             "alignment": 8,
@@ -324972,6 +324992,27 @@
             "name": "ParticleOrientationChoiceList_t",
             "project": "particles",
             "size": 4
+        },
+        {
+            "alignment": 1,
+            "fields": [
+                {
+                    "name": "None",
+                    "value": 0
+                },
+                {
+                    "name": "DurationOverride",
+                    "value": 1
+                },
+                {
+                    "name": "SpeedScale",
+                    "value": 2
+                }
+            ],
+            "fields_count": 3,
+            "name": "CNmClipDocument::SpeedScale_t",
+            "project": "animdoclib",
+            "size": 1
         },
         {
             "alignment": 4,
