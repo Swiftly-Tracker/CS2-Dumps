@@ -60,6 +60,7 @@
  : syntax error...\n
  : syntax not recognized...\n
  : unexpected input...\n  expected one of : 
+ A8
  All %d static combos set to zero
  All zero
  Its expression depends on a static combo, which the preprocessor bakes separately into each combo's build. Using %u.\n
@@ -101,6 +102,7 @@
 #if defined(__cplusplus)
 #include
 #line
+$Element
 $ORIGIN
 $TT
 %*s
@@ -184,13 +186,13 @@ $TT
 *** Error! Multiple dynamic combos are putting the same texure (%s) in different descriptor set slots. This won't work correctly.\n
 *** Problem remapping texture reference!\n
 *** UNKNOWN ***
-*** vfx_common.cpp(1209): Error opening file "%s"!\n\n
-*** vfx_common.cpp(1217): Error opening file "%s"!\n\n
-*** vfx_common.cpp(1369): Source cache incomplete, file "%s" missing!\n\n
-*** vfx_common.cpp(1381): Error masking unused parts for "%s"!\n\n
-*** vfx_common.cpp(188): Don't call VfxInit() more than once!
-*** vfx_common.cpp(196): g_pFullFileSystem must be set up before calling VfxInit!\n
-*** vfx_common.cpp(7445): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
+*** vfx_common.cpp(1210): Error opening file "%s"!\n\n
+*** vfx_common.cpp(1218): Error opening file "%s"!\n\n
+*** vfx_common.cpp(1370): Source cache incomplete, file "%s" missing!\n\n
+*** vfx_common.cpp(1382): Error masking unused parts for "%s"!\n\n
+*** vfx_common.cpp(189): Don't call VfxInit() more than once!
+*** vfx_common.cpp(197): g_pFullFileSystem must be set up before calling VfxInit!\n
+*** vfx_common.cpp(7556): Programmer Error! The order of VfxVariableSourceType_t does not match s_shaderVariableSource!\n
 , GetFont used
 , LoadFont used
 , at offset %d
@@ -236,17 +238,20 @@ $TT
 0 0 0 255
 0123456789
 0123456789)"
-0A\r
 0P]
-0b\f
+0h\r
+1Z\t
+1\fC=1\fC=1\fC=
+333?
 333?+
 33s?+
 3B+
-3a\f
-3c\f
-4v\f
+4c\r
+4d\r
+4w\r
+5C\t
+5N\t
 8N'
-8c\v
 : lexer error %d :\n\t%s at offset %d, 
 <<unknown_mod>>\
 <DOWN>
@@ -270,6 +275,7 @@ $TT
 <unknown>
 =\t ();,\n\r<>
 ?18ITextureDictionary
+A%mB
 A%mB,
 ABGR8888
 ALL
@@ -282,6 +288,7 @@ ATI2N
 Actually dude, we didn't seem to be expecting anything here, or at least\n
 AddMultipleToTail
 AddPage
+Af\r
 AlignedByteArray not properly aligned\n
 All Bad! Talk to Brian and Alex. g_pRenderHardwareConfig is NULL which means we won't load this material correctly: %s\n
 All static combo permutations currently loaded:\n
@@ -424,6 +431,7 @@ CNullShaderCreateCallbacks (demangled)
 COLOR
 COMMENT
 COMMON
+CO\t
 CParallelProcessLauncher::CParallelLambdaJob<VfxDynamicShaderCompile(CUtlVector<VfxDynamicShaderCompileTask_t, int, CUtlVectorMemory_Growable<VfxDynamicShaderCompileTask_t, int, (unsigned long)0> >&, IVfx*, IRuntimeShaderCreateCallbacks*, void (*)(int, bool, int))::{lambda(int)#1}> (demangled)
 CPlatformFont (demangled)
 CPostConnectCallback (demangled)
@@ -559,7 +567,6 @@ CUtlVector
 CVfxShaderBuffer (demangled)
 Cannot allocate abstract class
 Cast of %s loses value information (returning %s)\n
-Cd\v
 CharacterSetBuild
 ChildOf
 ChildOf( 
@@ -596,13 +603,15 @@ D24X8
 D24X8_SHADOW
 D32
 D32FS8
+DM\t
 DXT1
 DXT1_ONEBITALPHA
 DXT3
 DXT5
 DXT5_NM
 D_FADE_COLOR
-De\v
+Dc\r
+Dd\r
 Debug font name
 Decompress
 Default
@@ -615,9 +624,9 @@ DemoUpconverterVersion001
 Description
 Dev Shader
 DevShader
-Dg\v
 DoNotCastShadows
 Double-save to Member '%s'
+Dw\r
 Dynamic )\n
 Dynamic combos:\n
 Dynamic shader compile disabled when launched from Steam.\n
@@ -653,6 +662,7 @@ Error! Cannot find GAME\%s file in current search paths! If this is a new shader
 ExternalDescSet
 ExtractModuleMetadata
 Extraneous token
+F2 
 FATAL ERROR: attempting to render with error material.  The following material(s) failed to load: \n
 FEATURES
 FT_Done_Face
@@ -731,6 +741,7 @@ Geometry Shader
 GetCPUInformation
 GetDefaultMiniDumpTypeFlags
 GetGameInfoBool(char const*, bool) (demangled)
+GetGameInfoInt(char const*, int) (demangled)
 GetResourceManifestCount
 GetResourceManifests
 GetThreadLocalStackAllocator
@@ -739,18 +750,17 @@ GraphicsMisc
 GrowCount
 HEADER
 HEX_DIGIT
+HL\t
 HORIZ_JUSTIFICATION_CENTER
 HORIZ_JUSTIFICATION_LEFT
 HORIZ_JUSTIFICATION_NONE
 HORIZ_JUSTIFICATION_RIGHT
 HammerMapLoader001
-Hc\v
 HelpSystem_001
-Hi\v
 HorizJustification_e
 HostStateMgr001
-Hy\v
 I could not work out what I was expecting, like so many of us these days!\n
+I@1
 IA88
 IAppSystem (demangled)
 IAsyncProcessedDataResult (demangled)
@@ -782,6 +792,8 @@ IQueuedRenderable (demangled)
 IRenderShaderByteCode (demangled)
 IResourceTypeManager (demangled)
 IRuntimeShaderCreateCallbacks (demangled)
+ISGN4
+ISGN<
 IS_DIRECTX
 IS_PC
 IS_SM_
@@ -820,6 +832,9 @@ KeyValues::complete object destructor() (demangled)
 KeyValues::delete(void*) (demangled)
 KeyValues::new(unsigned long) (demangled)
 KeyValuesSystem
+L=2
+L=8
+L>8
 LAYOUTPOSITIONTYPE_FRACTIONAL
 LAYOUTPOSITIONTYPE_NONE
 LAYOUTPOSITIONTYPE_VIEWPORT_RELATIVE
@@ -827,7 +842,6 @@ LINEAR_D24S8
 LOG_CONSOLE
 LOG_GENERAL
 LayoutPositionType_e
-Lb\f
 Lexer encountered %i errors parsing compile targets expression "%s"\n
 Liberation Sans
 LightSim_DiffuseAlbedoTexture
@@ -917,6 +931,7 @@ More than 8 active color correction lookup textures!\n
 MotionVectorsMaxDistance
 Msg
 Must run with -shaderstats to use mat_shading_complexity!\n
+NA+
 NORMAL
 NOTE: Each static combo creates multiple shader programs based on the dynamic combos available.\n\n
 NULL shader pointer!\n
@@ -935,19 +950,24 @@ No valid vcs file found for shader %s\n
 NoZPrepass
 Not safe to 'new' this class due to alignment requirements
 OCTAL_ESC
+OI\t
 OSGN
+OSGN,
 PC SM 5.0 (D3D11)
 PC SM 5.0 (VULKAN)
 PC SM 6.0 (VULKAN)
 PC_SM_5_0
 PC_SM_5_0_VULKAN
 PC_SM_6_0_VULKAN
+PF\t
 PLAT_
 POSITION
+PQ\t
 PROGRAM
 PS_RENDER_STATE
 PS_RS
 PS_RTX
+PackedInstanceData_t
 PanoramaTextServices001
 PanoramaUIClient001
 PanoramaUIEngine001
@@ -956,7 +976,6 @@ Parser encountered %i errors parsing compile targets expression "%s"\n
 ParticleSystemMgr003
 PerViewConstantBufferVR_t
 PerViewConstantBuffer_t
-Ph\v
 PhysicsBuilderMgr001
 Pixel Shader
 Pixel Shader Render State
@@ -1081,12 +1100,16 @@ Root
 SB+
 SHADER_SOURCE
 SHADER_SOURCE_ROOT
+SHEX Q
+SHEXTe
 SHEXt[
+SPV_KHR_physical_storage_buffer
 SPV_KHR_storage_buffer_storage_class
 SSE and SSE2 are required.
 SUPPORTS_CS
 SUPPORTS_GS
 SV_ClipDistance
+SV_IsFrontFace
 SV_Position
 SV_Target
 S_EXECUTION_REORDERING
@@ -1184,7 +1207,6 @@ TEXCOORD
 TLS init function for 
 TLS wrapper function for 
 Tag: %s \n
-Td\f
 TestScriptMgr001
 TextLayout_001
 Texture %s doesn't exist in %s!\n
@@ -1216,6 +1238,7 @@ Total Combos Before Rules: %15s ( %s Static, %s Dynamic )\n
 Trebuchet MS
 Tried to load resource reference '%s' from a value without a resource reference specific type.
 TypeManager
+UG\t
 UI_Font_New_Face_Override
 UNICODE_ESC
 UNKNOWN
@@ -1237,6 +1260,7 @@ UtlVectorMemory_Alloc
 UtlVectorMemory_CalcNewAllocationCount
 UtlVectorMemory_FailedAllocation
 Uv scale variable %s referenced by texture %s doesn't evaluate to a constant value at material load time (%s).\n
+V7\t
 VApplication001
 VAsyncFileSystem2_001
 VAvi001
@@ -1378,6 +1402,19 @@ V_strtoui64
 V_tanf
 V_towupper32
 V_vsnprintf
+V_z3_cctx_ref_cdict
+V_z3_cctx_set_parameter
+V_z3_compress2
+V_z3_compress_bound
+V_z3_create_cctx
+V_z3_create_cdict
+V_z3_create_ddict
+V_z3_decompress_using_ddict
+V_z3_free_cctx
+V_z3_get_dict_id
+V_z3_get_dict_id_from_frame
+V_z3_get_frame_content_size
+V_z3_get_thread_dctx
 Vector
 Vector2D
 Vector4D
@@ -1403,11 +1440,9 @@ WARNING: Failed to convert introspected block for file: %s\n
 WARNING: Invalid resource version (%d): %s\n
 WARNING: Resource name "%s" has the incorrect extension "%s" for the specified resource type (expected "%s")!\n
 WARNING: Trying to create a CRenderContextPtr without a valid context.\n
+WV\t
 Warning
 WorldRendererMgr001
-Xf\v
-Xy\v
-Zb\f
 [ mat_print_material_info ] Error! Cannot find material '%s'!\n
 [Dynamic shader compile] Reloading %d material(s)\n
 [Dynamic shader compile] Warning: %d material(s) are not reloaded because they have outstanding file I/O requests\n
@@ -1486,15 +1521,15 @@ Zb\f
 \n*** Unknown rule "%s" in %s!\n\n
 \n*** Unknown text found in FEATURES section in %s: "%s"\n\n
 \n*** material2.cpp(1600): Error! Trying to load material "%s" without any params!\n
-\n*** vfx_common.cpp(1484): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(1561): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(6249): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(6399): Error opening include file in features list"%s"!\n\n
-\n*** vfx_common.cpp(6441): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(6755): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(6801): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(6840): Error opening file "%s"!\n\n
-\n*** vfx_common.cpp(6952): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(1485): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(1562): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(6360): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(6510): Error opening include file in features list"%s"!\n\n
+\n*** vfx_common.cpp(6552): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(6866): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(6912): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(6951): Error opening file "%s"!\n\n
+\n*** vfx_common.cpp(7063): Error opening file "%s"!\n\n
 \n//-----------------------------------\n
 \nCS
 \nGS
@@ -1507,8 +1542,10 @@ Zb\f
 \nVCS file format is invalid for %s\n
 \nVCS file version is %d instead of %d for %s\n
 \nVS
+\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \n\t%02i%% (%i/%i)
 \n\t\tDynamic:
+\n\v\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \nmaterial2.cpp(119): ERROR! Can't load vfx_dx dll, dynamic shader compile unavailable!\n
 \nmaterial2.cpp(1595): Error! Material "%s" is already loaded!\n
 \nmaterial2.cpp(1626): Cannot find shader entry in material "%s"! Using error.vfx!\n
@@ -1521,11 +1558,23 @@ Zb\f
 \nmaterial2.cpp(1763): Error creating static combos for shader %s and error.vfx instead!\n
 \nmaterial2.cpp(3375): All bad! The error material failed in dynamic shader compile!\n
 \nmaterial2.cpp(4283): Find a graphics programmer! Trying to bind a "%s" shader that doesn't exist! for %s\n
-\nvfx_common.cpp(8902): Dynamic shader compile failed for %s in "%s"!\n
+\nvfx_common.cpp(9013): Dynamic shader compile failed for %s in "%s"!\n
 \src\shaders\
 \t The lexer was matching from line %d, offset %d, which\n\t 
 \t%.*s\n
+\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \t\tStatic:
+\t\t\n\v\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\t\t\n\n\v\v\v\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\t\t\t\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 ^^^ Attribute-based texture warning is now disabled after outputting 50 warnings.\n
 ^^^ Constant buffer warning is now disabled after outputting 50 warnings.\n
 _Float
@@ -1800,12 +1849,11 @@ _txnal_logic_error_get_msg(void*) (demangled)
 _txnal_runtime_error_get_msg(void*) (demangled)
 _txnal_sso_string_c_str(void const*) (demangled)
 _vs
-ab\f
+aR\t
 abort
 abs
 alignof 
 allocator
-aoX
 appendstructuredbuffer
 array
 auto
@@ -1954,7 +2002,6 @@ cos
 covariant return thunk to 
 cs_5_0
 cs_6_0
-db\f
 debug_font_name
 debug_font_size
 decimal128
@@ -1988,7 +2035,6 @@ dot4
 dota_trajan
 dota_trajan.uifont
 double
-dx\v
 dynamic_cast
 environmentmapped
 error.vfx
@@ -1999,10 +2045,14 @@ exp2
 expected an integer or the name of a #define
 expected an integer, got "%.*s" ( #define names can be used in combo declarations and rules, but not in FEATURES )
 externaldescriptorset
+fP\t
 false
 family
 features
+fff
+fff?
 fff?+
+fff?8 
 file
 filesystem_stdio
 firstrenderstatelement < 0 : i = %d, frse = %d\n
@@ -2026,17 +2076,29 @@ frac
 free
 fwrite
 g_bFogTypeEnabled
+g_bIsToolsView
+g_bOtherEnabled3
 g_bOtherFxEnabled
 g_bRoughnessParams
+g_bShaderPerfTest
 g_bStereoEnabled
 g_bTexCoordScaleByModel
 g_bUseSecondaryUvForDetailTexture
 g_bWrinkleOverride
+g_flAoProxyDownres
+g_flBeginMixingRoughness
+g_flCablePixelRadiusScale
 g_flDetailNormalStrength
 g_flDetailTexCoordRotation
 g_flDirectionalLightmapMinZ
 g_flDirectionalLightmapStrength
+g_flEnvMapPositionBias
 g_flEnvMapScalar
+g_flEnvPuddleRippleDirection
+g_flEnvPuddleRippleStrength
+g_flEnvRainStrength
+g_flEnvWetnessCoverage
+g_flEnvWetnessDryingAmount
 g_flFadeExponent
 g_flFarPlane
 g_flFogBlendToBackground
@@ -2047,16 +2109,31 @@ g_flHenyeyGreensteinCoeff
 g_flInvFogRange
 g_flLightBinnerFarPlane
 g_flLightMapScalar
+g_flMBOIT_Bias
+g_flMBOIT_LogFar
+g_flMBOIT_LogNear
+g_flMBOIT_Overestimation
+g_flMBOIT_Scale
+g_flMixedResolutionViewportScale
 g_flMod2xIdentity
 g_flModelTintAmount
 g_flNearPlane
 g_flNegFogStartOverFogRange
 g_flPad2
+g_flProbeClampPlaneDistance
+g_flRealTime
+g_flScopeMagnification
+g_flShaderFeatureTestValue
 g_flStereoCameraIndex
 g_flTValues0To1Inclusive<float> (demangled)
 g_flTime
 g_flToneMapScalarGamma
 g_flToneMapScalarLinear
+g_flToolsVisCubemapReflectionRoughness
+g_flUnusedAfterAo
+g_flUnusedEnvironmentEffect1
+g_flUnusedEnvironmentEffect2
+g_flUnusedEnvironmentEffect3
 g_flViewportMaxZ
 g_flViewportMinZ
 g_flWindAnimationAmplitudeX
@@ -2066,6 +2143,7 @@ g_flWindAnimationRate
 g_flWindAnimationVarianceInSpace
 g_flWrinkleOverride
 g_mVolFogFromWorld
+g_matPrimaryViewWorldToProjection
 g_matProjectionToWorld
 g_matViewToProjection
 g_matWorldToProjection
@@ -2080,8 +2158,32 @@ g_nSequentialIndices<int> (demangled)
 g_pMemAlloc
 g_pThreadPool
 g_sTransformTexture
+g_tBRDFLookupTextureIndex
+g_tBlueNoiseTextureIndex
+g_tCubemapFogTextureIndex
+g_tDynamicAmbientOcclusionDepthIndex
+g_tDynamicAmbientOcclusionTextureIndex
+g_tExtra_MomentIndex
+g_tLowShaderQualityFallbackCubemap
+g_tMomentsIndex
+g_tParticleShadowBufferIndex
+g_tRainRipplesTextureIndex
+g_tSSAOIndex
+g_tSnowSparkleTextureIndex
 g_tTransformTexture
+g_tUnused0
+g_tUnused1
+g_tUnused2
+g_tUnusedTextureIndex1
+g_tUnusedTextureIndex2
+g_tUnusedTextureIndex3
+g_tWetnessDropletsTextureIndex
+g_tWetnessFlowingTextureIndex
+g_tWetnessWavesTextureIndex
+g_tZeroth_MomentIndex
+g_vAoProxyDepthInvTextureSize
 g_vAoProxyDownres
+g_vBlueNoiseMask
 g_vCameraAngles
 g_vCameraDirWs
 g_vCameraPositionWs
@@ -2090,6 +2192,8 @@ g_vCameraUpDirWs
 g_vClipPlane0
 g_vColorTint
 g_vCubeFogCullingParams
+g_vCubeFogCullingParams_MaxOpacity
+g_vCubeFog_ExposureBias
 g_vCubeFog_Height_Offset_Scale_Exponent_Log2Mip
 g_vCubeFog_Offset_Scale_Bias_Exponent
 g_vDepthPsToVsConversion
@@ -2117,6 +2221,7 @@ g_vPerViewConstantExtraData0
 g_vPerViewConstantExtraData1
 g_vPerViewConstantExtraData2
 g_vPerViewConstantExtraData3
+g_vPlayerVisibilityParams
 g_vPositionKeyFramesInvDim
 g_vRenderTargetSize
 g_vSphericalVignetteBiasAndScale
@@ -2155,9 +2260,9 @@ gs_6_0
 guard variable for 
 half
 hardware
-hh\v
 hidden alias for 
-hy\f
+hx\r
+iEJA
 iEJA+
 initializer for module 
 int
@@ -2172,14 +2277,12 @@ ioctl
 is also the end of the line, so you must check your lexer rules\n
 java Class for 
 java resource 
-ke\v
-lb\f
 ld-linux-x86-64.so.2
-ld\f
+ld\r
 length
 lerp
 lexer->mTokens(): Error: No lexer rules were added to the lexer yet!\n
-lg\v
+lf\r
 lib_6_4
 libc.so.6
 libfontconfig.so.1
@@ -2515,6 +2618,7 @@ memcmp
 memcpy
 memmove
 memset
+mg\r
 min
 modes
 mold 2.36.0 (compatible with GNU ld)
@@ -2522,6 +2626,10 @@ ms_6_5
 mt19937
 nBatchIndices <= 16384
 nBatchIndices <= nMaxIndexCountPerPass
+nPrevFrameTransformIndex
+nSrgbColor
+nTransformIndex
+nVertexCacheOffset
 name
 near '%c' :\n
 near char(%#02X) :\n
@@ -2544,6 +2652,7 @@ normal
 normalize
 normalize_safe
 null
+oX\t
 obj_count
 obj_size
 open
@@ -2551,11 +2660,9 @@ operator
 operator 
 operator"" 
 pA,
+pM\t
 panorama/fonts
 panorama_text_pango
-pc\v
-pd\v
-pf\v
 position
 postprocessingsystem.cpp
 pow
@@ -2569,6 +2676,8 @@ pthread_mutex_lock
 pthread_mutex_unlock
 pthread_once
 qangle
+r?o
+rV\t
 radians
 random
 random_device could not be read
@@ -3195,7 +3304,6 @@ time
 tools
 transaction clone for 
 true
-tx\v
 typeinfo fn for 
 typeinfo for 
 typeinfo for IFormatOutputStream (demangled)
@@ -3260,6 +3368,7 @@ typeinfo name for std::system_error (demangled)
 typeinfo name for std::type_info (demangled)
 typeinfo name for std::underflow_error (demangled)
 typename
+uY\t
 uint
 uint16
 uint32
@@ -3321,16 +3430,17 @@ unsigned long&(unsigned long) std::__cxx11::basic_string<char, std::char_traits<
 unsigned short
 utils/materialsystem2utils.cpp
 utlstreambuffer.cpp
+v8>2
 vector2
 vector3
 vector4
 vectorws
 vfx_common.cpp
-vfx_common.cpp(8164): Error opening file %s\n
-vfx_common.cpp(8197): VCS3 %s Load Failure: %s\n
-vfx_common.cpp(8210): VCS3 %s Load Failure: %s\n
-vfx_common.cpp(8239): VCS %s Unserialize hit EOF\n
-vfx_common.cpp:8821
+vfx_common.cpp(8275): Error opening file %s\n
+vfx_common.cpp(8308): VCS3 %s Load Failure: %s\n
+vfx_common.cpp(8321): VCS3 %s Load Failure: %s\n
+vfx_common.cpp(8350): VCS %s Unserialize hit EOF\n
+vfx_common.cpp:8932
 vfx_compile_helpers.cpp(16): Cannot use absolute paths for shader includes. Found %s\n
 vfx_compile_helpers.cpp(77): Cannot read file "%s"\n
 vfx_compile_helpers.cpp(85): Cannot find include file %s\n
@@ -3453,6 +3563,7 @@ vtable for std::type_info (demangled)
 vtable for std::underflow_error (demangled)
 wchar_t
 weight
+xb\r
 z50
 {0x%x}
 {default arg#

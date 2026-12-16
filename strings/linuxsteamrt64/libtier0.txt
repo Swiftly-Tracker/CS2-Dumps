@@ -15,10 +15,15 @@
  %%%d.%ds 
  %%-%d.%ds 
  %02u:%02u:%02u
+ ( (*)( const*, **, ...), char const*, const, unsigned long*, ) __gnu_cxx::__stoa<float, float, char, >( (*)( const*, **, ...), char const*, const, unsigned long*, ) (demangled)
+ ( (*)( const*, **, ...), char const*, const, unsigned long*, ) __gnu_cxx::__stoa<long, int, char, int>( (*)( const*, **, ...), char const*, const, unsigned long*, ) (demangled)
+ ( (*)( const*, **, ...), char const*, const, unsigned long*, ) __gnu_cxx::__stoa<unsigned long long, unsigned long long, char, int>( (*)( const*, **, ...), char const*, const, unsigned long*, ) (demangled)
+ ( (*)( const*, **, ...), char const*, const, unsigned long*, ) __gnu_cxx::__stoa<unsigned long, unsigned long, char, int>( (*)( const*, **, ...), char const*, const, unsigned long*, ) (demangled)
  ( const&, ) std::__niter_wrap<std::Catalog_info**( const&, )> (demangled)
  (%i core%s
  () std::__miter_base<std::Catalog_info**()> (demangled)
  () std::__niter_base<std::Catalog_info**()> (demangled)
+ () std::lower_bound<unsigned long const*(), unsigned long> (demangled)
  (, , ) std::__copy_move_a1<(bool)0, std::Catalog_info**(, , ), std::Catalog_info**> (demangled)
  (, , ) std::__copy_move_a2<(bool)0, std::Catalog_info**(, , ), std::Catalog_info**> (demangled)
  (, , ) std::__copy_move_a<(bool)0, std::Catalog_info**(, , ), std::Catalog_info**> (demangled)
@@ -28,6 +33,7 @@
  (, , , std::allocator<>&) std::__uninitialized_copy_a<std::Catalog_info**(, , , std::allocator<>&), std::Catalog_info**, std::Catalog_info*> (demangled)
  (, , __gnu_cxx::__normal_iterator<std::Catalog_info**, std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >) std::__copy_move_a<(bool)0, __gnu_cxx::__normal_iterator<std::Catalog_info**(, , __gnu_cxx::__normal_iterator<std::Catalog_info**, std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >), std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >, __gnu_cxx::__normal_iterator<std::Catalog_info**, std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > > > (demangled)
  (, , __gnu_cxx::__normal_iterator<std::Catalog_info**, std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >) std::copy<__gnu_cxx::__normal_iterator<std::Catalog_info**(, , __gnu_cxx::__normal_iterator<std::Catalog_info**, std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >), std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >, __gnu_cxx::__normal_iterator<std::Catalog_info**, std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > > > (demangled)
+ (, , const&, ) std::__lower_bound<unsigned long const*(, , const&, ), unsigned long, __gnu_cxx::__ops::_Iter_less_val> (demangled)
  (, , std::__uninitialized_copy<(bool)1>::__uninit_copy<std::Catalog_info**, std::Catalog_info**>) std::__uninitialized_copy<(bool)1>::__uninit_copy<std::Catalog_info**(, , std::__uninitialized_copy<(bool)1>::__uninit_copy<std::Catalog_info**, std::Catalog_info**>), std::Catalog_info**> (demangled)
  (, std::allocator<char> const&) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::base object constructor<char const*(, std::allocator<char> const&), void> (demangled)
  (, std::allocator<char> const&) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::complete object constructor<char const*(, std::allocator<char> const&), void> (demangled)
@@ -69,13 +75,13 @@
  + mem init
  + stackstats
  - %uP/%uE
+ 0E
  0x%llx
  File
  GB
  HUF_buildCTable error \n
  KB
  MB
- UM
  [%llu]
  [clone 
  _Complex
@@ -90,6 +96,11 @@
  const&( const&, const&) std::min<int>( const&, const&) (demangled)
  const&( const&, const&) std::min<long>( const&, const&) (demangled)
  const&( const&, const&) std::min<unsigned long>( const&, const&) (demangled)
+ const&() std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >::base object constructor<long, void>() (demangled)
+ const&() std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >::complete object constructor<long, void>() (demangled)
+ const&() std::chrono::duration<long, std::ratio<(long)1, (long)1> >::base object constructor<long, void>() (demangled)
+ const&() std::chrono::duration<long, std::ratio<(long)1, (long)1> >::complete object constructor<long, void>() (demangled)
+ const&(std::_Tuple_impl<, std::default_delete<std::thread::_State>, ...> const&) std::__get_helper<(unsigned long)0, std::thread::_State*(std::_Tuple_impl<, std::default_delete<std::thread::_State>, ...> const&), std::default_delete<std::thread::_State> > (demangled)
  const&(std::locale const&) std::use_facet<std::__cxx11::collate<char>(std::locale const&)> (demangled)
  const&(std::locale const&) std::use_facet<std::__cxx11::collate<wchar_t>(std::locale const&)> (demangled)
  const&(std::locale const&) std::use_facet<std::__cxx11::messages<char>(std::locale const&)> (demangled)
@@ -178,17 +189,26 @@
  const*(std::locale const&) std::__try_use_facet<std::time_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&) (demangled)
  const*(std::locale const&) std::__try_use_facet<std::time_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > > >(std::locale const&) (demangled)
  const*(std::locale const&) std::__try_use_facet<std::time_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&) (demangled)
+ dU
  delete
  delete[]
+ eU
+ fU
  failed to dlopen "%s" error=%s\n
  failed to dlopen %s error=%s\n
  for 
+ gU
+ hU
+ kU
+ lU
  max. %s
  min. %s
  new
  noexcept
+ qU
  requires 
  restrict
+ sU
  throw
  transaction_safe
  volatile
@@ -200,6 +220,7 @@
 !  note : calculated dictionary significantly larger than requested (%u > %u) \n
 !  note : larger dictionaries are not necessarily better, test its efficiency on samples \n
 !  warning : selected content significantly smaller than requested (%u < %u) \n
+!15
 !V_isempty( pSecretKey )
 "0x%llX"
 "[ARRAY]"
@@ -216,6 +237,8 @@
 #int#
 $%d
 $%s
+$4E
+$HD
 $ORIGIN
 $TT
 $cs
@@ -237,6 +260,7 @@ $fs.base
 $fsw
 $gs
 $gs.base
+$k0
 $ldtr
 $mm0
 $mm1
@@ -281,6 +305,8 @@ $unused2
 $unused3
 $unused4
 $unused5
+$wD
+$xM
 $xmm0
 $xmm1
 $xmm10
@@ -333,9 +359,12 @@ $xmm9
 %14.3f %12.2f
 %14s %10s
 %2u :%7u \n
+%36
 %3d
 %3u:%3u bytes at pos %8u, savings %7u bytes |
 %6.3f: ThreadPoolTest: Testing with %d jobs! Sleep %d, interleave %d, prioritized %d \n
+%6B
+%76
 %8.4f / %9.2f:  %s\n
 %8.4f / %9.2f:  Writing profile data to '%s'\n
 %8.8x-%4.4x-%4.4x-%2.2x%2.2x-%2.2x%2.2x%2.2x%2.2x%2.2x%2.2x
@@ -349,7 +378,6 @@ $xmm9
 %d frames sampled for %.2f seconds\n
 %d.
 %d.%d.%d.%d:%d
-%e\v
 %f %f
 %f %f %f
 %f %f %f %f
@@ -454,10 +482,13 @@ $xmm9
 %s: member count overflow (%u)\n
 %s: no space for allocation of %u\n
 %s: out of memory, falling back to regular allocators\n
+%s: per byte: DP positions %.2f, literal relax %.2f, rep relax %.1f, new relax %.1f\n
 %s: requested conversion of %d chars\n
 %s: string format requested %d chars\n
 %s: string length overflows (is %d, adding %d)\n
 %s: string length overflows (is %d, need %d unused)\n
+%s: suffix finder tsc/B: read %.0f stamp %.0f post %.0f\n
+%s: tree searches %.2f/B, visits %.1f per search\n
 %s: unable to find %s in '%s'\n
 %s: unable to grow count by %u (currently %u)\n
 %s: unable to load '%s', error %d\n
@@ -471,14 +502,23 @@ $xmm9
 %uh:%02u:%02u
 %um:%02u
 %us
+&&(&&) std::pair<bool, unsigned long>::base object constructor<bool, int, (bool)1>(&&) (demangled)
+&&(&&) std::pair<bool, unsigned long>::base object constructor<bool, unsigned long, (bool)1>(&&) (demangled)
+&&(&&) std::pair<bool, unsigned long>::complete object constructor<bool, int, (bool)1>(&&) (demangled)
+&&(&&) std::pair<bool, unsigned long>::complete object constructor<bool, unsigned long, (bool)1>(&&) (demangled)
 &&(&&) std::pair<std::basic_string_view<char, std::char_traits<char> >, int>::base object constructor<char const (&(&&)) [10], int&, (bool)1> (demangled)
 &&(&&) std::pair<std::basic_string_view<char, std::char_traits<char> >, int>::base object constructor<char const (&(&&)) [9], int, (bool)1> (demangled)
 &&(&&) std::pair<std::basic_string_view<char, std::char_traits<char> >, int>::complete object constructor<char const (&(&&)) [10], int&, (bool)1> (demangled)
 &&(&&) std::pair<std::basic_string_view<char, std::char_traits<char> >, int>::complete object constructor<char const (&(&&)) [9], int, (bool)1> (demangled)
 &&(std::remove_reference<&&&>::type) std::forward<char const (&(std::remove_reference<&&&>::type)) [10]> (demangled)
 &&(std::remove_reference<&&&>::type) std::forward<char const (&(std::remove_reference<&&&>::type)) [9]> (demangled)
+&&(std::remove_reference<>::type&) std::forward<bool>(std::remove_reference<>::type&) (demangled)
 &&(std::remove_reference<>::type&) std::forward<int&(std::remove_reference<>::type&)> (demangled)
 &&(std::remove_reference<>::type&) std::forward<int>(std::remove_reference<>::type&) (demangled)
+&&(std::remove_reference<>::type&) std::forward<unsigned long>(std::remove_reference<>::type&) (demangled)
+&(std::_Tuple_impl<, std::default_delete<std::thread::_State&>, ...>) std::__get_helper<(unsigned long)1, std::default_delete<std::thread::_State(std::_Tuple_impl<, std::default_delete<std::thread::_State&>, ...>)>, > (demangled)
+&(std::_Tuple_impl<, std::default_delete<std::thread::_State>, ...>&) std::__get_helper<(unsigned long)0, std::thread::_State*(std::_Tuple_impl<, std::default_delete<std::thread::_State>, ...>&), std::default_delete<std::thread::_State> > (demangled)
+&6C
 &AElig;
 &Aacute;
 &Acirc;
@@ -587,6 +627,7 @@ $xmm9
 &yen;
 &yuml;
 '%s' %s
+'7B
 ':' not expected inside an array.  ('[]' used when '{}' was intended?)
 'false'
 'null'
@@ -594,9 +635,11 @@ $xmm9
 ( %s ) * %f
 (%d,%d)
 (-AVX512) 
+(8B
 (Missing)
 (None)
 (Unaccounted)
+(W0
 (anonymous namespace)
 (deleted)
 (main)
@@ -608,6 +651,7 @@ $xmm9
 (unknown)
 ) : AssertMsg Failed in function 
 ) : Assertion Failed in function 
+)0E
 *(&) std::__addressof<char>(&) (demangled)
 *(&) std::__addressof<wchar_t>(&) (demangled)
 *(&) std::addressof<char>(&) (demangled)
@@ -629,7 +673,6 @@ $xmm9
 ******** BEGIN VPROF REPORT ********\n
 ******** END VPROF REPORT ********\n
 *nullptr*
-+32
 +inf
 ,  Features: 
 , %uP/%uE cores
@@ -639,7 +682,10 @@ $xmm9
 , max frequency %.01f %s
 , peak commit: 
 ,%03d
-,o0
+,7C
+,k0
+,uD
+,vE
 -+xX0123456789abcdef0123456789ABCDEF
 -+xX0123456789abcdefABCDEF
 -- Background Threads --\n
@@ -660,15 +706,26 @@ $xmm9
 --hint
 -. +0123456789.
 -0123456789
+-5E
+-H -l 0.6 -w 24 -F 0 -e 5 -d 1 -h 20 -n 64 -p 0 -u 384 -f
+-H -l 0.6 -w 24 -F 1 -e 4 -r 4 -d 16 -h 18 -n 256 -p 0 -u 384 -f
+-H -l 0.6 -w 24 -F 2 -e 4 -r 5 -d 32 -h 18 -n 256 -p 0 -3 -g 20 -u 384 -f
+-H -l 0.6 -w 24 -k 1 -p 1 -L 4 -m row -r 5 -d 32 -e 4 -3 -g 20 -n 256 -W 1 -q 0.5 -2
+-H -l 0.6 -w 24 -k 2 -A 4 -p 1 -L 4 -m bt -d 16 -n 256 -C 32 -W 1 -q 0.5 -2 -K 1 -Z 1024
+-H -l 0.6 -w 24 -k 4 -A 4 -p 1 -L 4 -m bt -d 32 -n 256 -C 32 -W 1 -q 0.5 -2 -Z 1024
+-H -l 0.6 -w 27 -d 16 -n 999 -k 4 -K 1 -p 1 -L 64 -A 8 -E 4 -G 4 -C 32 -W 1 -q 0.5 -2
+-H -l 0.6 -w 27 -d 32 -n 999 -k 5 -K 2 -p 2 -L 64 -A 8 -E 4 -G 4 -W 2 -q 0.5 -2 -j 2
+-P (command position context) is not supported by the table relax
 -RestartSelfFromAlternateLocation_RelaunchTime
 -abandoned
 -attachtodebugger
+-b: 1..256 KB
 -breakimmediately
 -cached
 -extended
 -inf
--n5
 -noautoargs
+-r: 4, 5 or 6
 -retire
 -rollback
 -testscript
@@ -711,7 +768,7 @@ $xmm9
 .so.zip
 .sym
 .txt
-.u7
+/7E
 /content/
 /debuginfo
 /dev/null
@@ -720,7 +777,6 @@ $xmm9
 /e%s%s
 /executable
 /game/
-/m5
 /mnt/
 /mnt/symbols_
 /proc/%u/maps
@@ -743,60 +799,63 @@ $xmm9
 0 0 0
 0 0 0 0
 0 0 0 255
+0+8
+0.9.0
 00000000-0000-0000-0000-000000000000
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
-001
 0123456789
 0123456789ABCDEF
 0123456789abcdef
-070
-0R\v
-0d\v
-0g\v
-0n?
-0o?
-0o\f
-0s?
+03C
+0^1
+0dU
+0eU
+0fU
+0hU
+0iU
+0j0
+0kU
+0mU
+0rU
+0s@
 0x%016llX
 0x%08X    
 0x%p
+0yG
 1.2.11
 1.5.7
 1.8.2
 127.0.0.1
 1DBlend
+20E
 2500
-2w(
-3L9
+2d@
+2x-
+30.
 4'Q
-4/0
-4/1
-40#
-4@0
+49C
+4Q-
 4Vx
 4^K\fOI
-4n\f
-4p0
-4v7
-5\n2
-5f\v
-5r5
+4k0
+4yD
+5*E
+56E
+5h\f
 64-bit DWARF format is not supported\n
-699
-7t7
-8.1
-840
-8c\v
-8i\v
+6A,
+8v@
+9#K
+9II
 : proc group %u:%u, physical ID %d, core ID %d
 ::string literal
 ::{ default arg#
-:y7
 <!-- kv3 encoding:%s:version{%s} format:%s:version{%s} -->\n
 </link>
 </script>
 << NULL >>\n
 <EOF>
+<HD
 <NULL>
 <No caller file>
 <No name>
@@ -804,8 +863,9 @@ $xmm9
 <binary blob: %u bytes>
 <built-in>
 <img src="
+<j0
+<k0
 <link cmd="%s">
-<m0
 <null>
 <number>
 <parse error>
@@ -819,9 +879,23 @@ $xmm9
 <undefined>
 <unknown KV3 basic type '%s' (%d)>
 <unknown>
-?89
-@70
-A=9
+<vD
+<wM
+>9E
+?333333
+?ffffff
+@333333
+@I0
+@J0
+@dU
+@eU
+@fc
+@ffffff
+@kU
+@pU
+@qU
+@wG
+@zM
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
 AE_ACTION_SET_TURN_RATE_SCALE
 AE_BODYGROUP_SET_VALUE
@@ -882,8 +956,6 @@ Acceleration_Sideways
 AddLayer
 AddPage
 Address range refers to non-existent CU at 0x%llx\n
-Af\v
-Ai(
 Align
 AlignedByteArray not properly aligned\n
 AllProjects_FatalWriteMiniDump
@@ -974,8 +1046,6 @@ Authenticate
 AutoLayer
 Available flags to search for: \n
 Average %.2f fps, %.2f ms per frame\n
-B6\f
-BH*
 BOOL
 BREAKPAD CFI UNWIND: unwind frame to IP 0x%llx, FP 0x%llx, SP 0x%llx\n
 BREAKPAD WIN FPO UNWIND: general use of base pointer not supported\n
@@ -1008,6 +1078,7 @@ BREAKPAD_SYMBOL_PATH
 Background Thread
 Background Threads
 Bad Shortcut
+Bad empty binary block\n
 Bad exponent in floating point number
 Bad expression operator: '%c%c', expected C style boolean expression operator.
 Bad expression token: %c in expression "%s"
@@ -1062,6 +1133,8 @@ Build ID too large, %d bytes\n
 Build ID too large\n
 Building dictionary\n
 BuiltDebug
+C%.*Lf
+C05
 CAddAnimNode
 CAimMatrixAnimNode
 CAndCondition
@@ -1728,6 +1801,7 @@ CGroupAnimNode
 CGroupInputAnimNode
 CGroupOutputAnimNode
 CHEAT
+CH\f
 CHandle<*>::Get
 CHandle<*>::{ctor}
 CHitReactAnimNode
@@ -1812,6 +1886,7 @@ CLZSS::GetActualSize(unsigned char*) (demangled)
 CLZSS::IsCompressed(unsigned char*) (demangled)
 CLZSS::SafeUncompress(unsigned char*, CLZSS::SafeUncompress, unsigned int) (demangled)
 CLZSS::Uncompress(unsigned char*, CLZSS::Uncompress) (demangled)
+CLcx
 CLeanMatrixAnimNode
 CLoadKV3FromText (demangled)
 CLoggingSystem::AllocTag overflowed!\n
@@ -1941,6 +2016,7 @@ CPUInformation::GetDescription(CBufferString*, unsigned int) const (demangled)
 CPUInformation::GetIAFamilyModelStepping(unsigned int*, CPUInformation::GetIAFamilyModelStepping, CPUInformation::GetIAFamilyModelStepping) (demangled)
 CPUInformation::GetWinLevelRevision(unsigned short*, CPUInformation::GetWinLevelRevision) (demangled)
 CPU_MHZ
+CParallelProcessLauncher::CParallelLambdaJob<CCompressZ3::CompressFrame(void const*, unsigned long, CUtlBuffer&)::{lambda(int)#1}> (demangled)
 CParallelProcessLauncher::CParallelLambdaJob<ParallelForSharedCode::{lambda(int)#1}> (demangled)
 CParallelProcessorAbstract<CParallelProcessor<int, CMemberFuncJobItemProcessor<int, CCallQueue, CCallQueue>, 1> > (demangled)
 CParallelProcessorAbstract_Base (demangled)
@@ -3024,6 +3100,7 @@ ClothShapeCapsule
 ClothShapeList
 ClothShapeSphere
 CmpJob
+Cn?
 Color
 Color has extra '%s' after values\n
 Color(r=%d, g=%d, b=%d)
@@ -3115,6 +3192,7 @@ Coroutine_Launch_ASM
 Coroutine_YieldToMain
 Could not execute the command:\n   %s\nOS error message:\n   "%s"\n
 Could not read from pipe associated with command %s\nOS error message:\n   "%s"\n
+Couldn't create a z3 decoder
 Couldn't window icon! %s\n
 Cover must have at least one input file\n
 Cover parameters incorrect\n
@@ -3128,12 +3206,14 @@ CreateSimpleThread
 CreateUniqueId
 Cycle or diamond double-reference to '%s'
 CycleOverride
+D+0
+D,6
+D0.
 DAMAGEORDEATH_INTERRUPTABILITY
 DEATH_INTERRUPTABILITY
 DEBUG_EXITPROCESS
 DEMO
 DEVELOPMENTONLY
-DG*
 DISCARD
 DONTRECORD
 DWARF
@@ -3188,7 +3268,7 @@ DWARF: unable to find matching separate debug info for %s, check the primary fil
 DWARF: virtual extent too large (0x%llx), not supported\n
 DWARF_LOCAL_TRANSLATE
 DWARF_SYMBOL_PATH
-D\v1
+DW\f
 Data corruption detected
 Debug server download process failed with exit code %d
 Debug server download running more than %u seconds, aborted
@@ -3219,22 +3299,22 @@ DevWarning(char const*, ...) (demangled)
 Developer
 DeveloperConsole
 DeveloperVerbose
-Di\v
 Dictionary is corrupted
 Dictionary mismatch
 Diff
 Discard data buffer mismatch\n
-Dl\v
+Dj0
+Dk0
 DoAssertDialog
 DoAssertDialog: invalid Assert response returned from dialog/vxconsole - breaking to debugger
 Double-register of KV3 conversion (from '%s' to '%s')
 Download process succeeded but didn't write a local file
-Dp5
+DuD
 Dumps information about all logging channels.
 Duplicate abbrev code 0x%x at 0x%x\n
-Dw\n
 DynamicConfigList
-E4\f
+E#3
+E55
 EET
 ELF DWARF symbols
 ELF fallback symbols
@@ -3248,11 +3328,12 @@ ERROR: DWARF breakpad CFI is incomplete, breakpad symbols are incomplete\n
 EST
 EXECUTE_PER_TICK
 EXPORTSYSTEM_INTERFACE_VERSION_001
+EZ\v
 EarlyInit_Tier0
 EconItemToolModel_001
-Ed\v
 EditorDynamicConfig
 EmptyAnim
+Enable multithreading to use std::thread
 Enabling flag '%s' on channel '%s'.\n
 Encoder alias '%s': field %s declares bits %d flags %d range [%f->%f] but field %s already declared bits %d flags %d range [%f->%f]; keeping the first definition.\n
 Encoder alias '%s': ignoring unusable definition bits %d flags %d range [%f->%f]\n
@@ -3309,6 +3390,7 @@ Expected {
 Expected }
 External sequences are not valid
 F/M/S %u/%u/%u 
+F15
 FAIL: !IsEmpty()\n
 FAIL: !Validate()\n
 FAIL: Not all items popped\n
@@ -3343,7 +3425,7 @@ FSE_writeNCount error with litlengthNCount \n
 FSE_writeNCount error with matchLengthNCount \n
 FSE_writeNCount error with offcodeNCount \n
 FUNC
-F\n2
+F\vI
 FaceTo
 Facing_Heading
 Failed during call to CDirWatcher::SetDirToWatch for directory '%s'\n
@@ -3362,7 +3444,6 @@ Failed to write
 Fatal Error
 Feb
 February
-Fh6
 Fiber Job
 Fiber Pool Default Worker
 FiberPoolDefaultWorker(void*)::CFiberPoolDefaultWorker (demangled)
@@ -3510,6 +3591,7 @@ GameBlackboard
 GameResourceServiceClientV001
 GameResourceServiceServerV001
 GameUIService_001
+Gd@
 General
 GenerateDefaultRandomSeed
 GenerateHashFromUniqueId
@@ -3561,13 +3643,15 @@ Goal_Distance
 Group
 GrowByChunks
 GrowCount
-H40
-HD9
+H(3
+H:5
+H;E
 HEAP WARNING: memory block at %p appears to be corrupt\n
 HEAP WARNING: memory block at %p is unexpectedly allocated\n
 HEAP WARNING: memory block at %p is unexpectedly free\n
 HEAP WARNING: memory block at %p is unexpectedly unrecognized\n
 HEAP WARNING: memory pointer %p is invalid\n
+HH0
 HH:MM:SS.z
 HIGHDPI
 HOME
@@ -3585,7 +3669,8 @@ Hit end of input before closing quote (%c)
 Hit end of line before closing quote (%c)
 Hits/Min
 HostStateMgr001
-I0\n
+HuE
+IA,
 IAnimAction
 IAnimClipData
 IAnimClipDataManager
@@ -3715,6 +3800,7 @@ IFormatOutputStream::RemainingCapacity() const (demangled)
 IFormatOutputStream::SetAnchor() (demangled)
 IFormatOutputStream::SetTargetLine(int) (demangled)
 IFormatOutputStream::Terminate() (demangled)
+IGI
 IGlobalSymbolMap (demangled)
 IGraphMotionItem
 IJumpHelperAnimNode
@@ -3790,6 +3876,7 @@ ITALIAN
 ITestScriptMgr (demangled)
 IThreadPool (demangled)
 IUtlStringTokenSystem (demangled)
+I\tI
 Ignore
 Ignore All Asserts
 Ignore For 24 Hours
@@ -3803,6 +3890,7 @@ Illegal wchar_t string format specifier '%c' (%d) in '%s'
 Import_GetICVarFactory
 InDefault
 Incomplete binary block: blob %i/%i, ret=%zx, input %u/%u\n
+Incomplete binary block: output %u/%u bytes, input %u/%u bytes, %s\n
 Incomplete binary block: output %u/%u bytes, input %u/%u bytes\n
 Incorrect accel\n
 Incorrect k\n
@@ -3909,8 +3997,10 @@ IsRunningFromAlternateLocation
 IsUniqueIdEqual
 IsUniqueIdValid
 IterateCapturedStackAnnotations
+Iw\f
 JAPANESE
 JArray
+JQ-
 JSON error, unterminated element: 
 JST
 Jan
@@ -3923,9 +4013,7 @@ Jul
 July
 Jun
 June
-Jw(
-K(6
-K>0
+K36
 KOREAN
 KV Conditional Evaluation Error
 KV Conditional: Unknown symbol %s\n
@@ -4063,6 +4151,9 @@ KeyValuesJSONParser::complete object destructor() (demangled)
 KeyValuesSystem
 KeyValuesToJSON
 KiB
+L4\r
+L6.
+L7B
 LC_ADDRESS
 LC_COLLATE
 LC_CTYPE
@@ -4077,6 +4168,7 @@ LC_TELEPHONE
 LC_TIME
 LINKED_CONCOMMAND
 LINUX
+LJ\f
 LOADING
 LODGroup
 LOG_ASSERT
@@ -4088,7 +4180,6 @@ LOG_GENERAL
 LOG_SYMBOLS
 LOG_VPROF
 LOWVIOLENCE
-L\t1
 Last %u output lines:\n
 Last %u stderr lines:\n
 Launch Debugger
@@ -4096,7 +4187,6 @@ Leaked KeyValues blocks: %d\n
 LengthOfMatchingPaths
 LerpCPs
 LerpTransforms
-Li(
 Lightweight memory verifier is ON (allocation sizes %s, %uMiB reserved, %s, %s)\n
 Line %d at "%s": 
 Line %d at "%s": %s
@@ -4120,7 +4210,7 @@ Linux 4.0
 Linux 4.18
 Linux 4.5
 Linux 5.0
-Lj\v
+Lj0
 LoadBitString
 LoadFromBuffer: expected '{', found '%s'
 LoadKV3(CKV3Arena*, CUtlString*, CUtlBuffer*, KV3ID_t const&, char const*, unsigned int) (demangled)
@@ -4224,8 +4314,8 @@ LooksLikeOldSchemaText(void const*, int, KV3ID_t*) (demangled)
 Low PC attr without addr value\n
 Low-level allocator: mimalloc\n
 Lowest-level allocator stats:\n
-Ls,
-L{7
+Lu@
+LzD
 MATCHFRAMEWORK_001
 MD5Final
 MD5Init
@@ -4240,7 +4330,6 @@ MMX
 MODEL_PROCESSING_SERVICES_INTERFACE_001
 MODULE
 MST
-M\r7
 Mac OS
 MacOS 10.10
 MacOS 10.11
@@ -4279,7 +4368,6 @@ March
 MatchTargetOrientation
 MaterialUtils_001
 May
-Mc\v
 MemAlloc_AllocAlignedFunc
 MemAlloc_AllocFunc
 MemAlloc_CallocFunc
@@ -4394,7 +4482,7 @@ Nov
 November
 Number contains invalid character 0x%02x
 Number contains invalid character 0x%02x ('%c')
-O1\n
+O@B
 OFF
 OS type: %s (%d)\n
 OS: %s\n
@@ -4405,7 +4493,6 @@ Oct
 October
 Offset
 Offset Code Frequencies : \n
-Oh\v
 OnCanceled
 OnFailedToPerform
 OnFinished
@@ -4413,7 +4500,6 @@ Operation made no progress over multiple calls, due to input being empty
 Operation made no progress over multiple calls, due to output buffer being full
 Operation not authorized at current processing stage
 Operation on NULL destination buffer
-Os,
 Other Threads
 Out of keyvalue string space
 Out of logging channels.\n
@@ -4430,6 +4516,8 @@ Outflow_NPCScriptedMoveTo
 Outflow_NPCUseScriptedAbility
 Outflow_Simultaneous
 OverrideQuantizedFloatEncoderAlias
+P2C
+P3C
 PARTICLE_DEPTH_FEATHERING_OFF
 PARTICLE_DEPTH_FEATHERING_ON_OPTIONAL
 PARTICLE_DIR_NOISE_CURL
@@ -4468,7 +4556,6 @@ PARTICLE_VRHAND_RIGHT
 PASSED
 PCLMULQDQ 
 PER_USER
-PF9
 PFTest
 PF_BIAS_TYPE_EXPONENTIAL
 PF_BIAS_TYPE_STANDARD
@@ -4522,7 +4609,7 @@ PVEC_TYPE_LITERAL_COLOR
 PVEC_TYPE_PARTICLE_VECTOR
 PVEC_TYPE_RANDOM_UNIFORM
 PVEC_TYPE_RANDOM_UNIFORM_OFFSET
-Pa\v
+P^1
 PanoramaPanel
 PanoramaTextServices001
 PanoramaUIClient001
@@ -4537,12 +4624,16 @@ ParticleSystemMgr003
 PathStatus_GoalHasChanged
 PathStatus_HasPath
 PathStatus_WaypointIsGoal
+PdU
+Pe?
+PeU
 Peak %.2f ms frame\n
 Peak resident virtual bytes: %s\n
 Peak total virtual bytes: %s\n
 Peak working set: %s\n
 PerFrameTest_Basic
 PerFrameTest_OnlyPerFrameExecuted
+PgU
 PhysicsBodyMarkup
 PhysicsBoneMarkup
 PhysicsBuilderMgr001
@@ -4804,15 +4895,12 @@ Plat_gmtime64
 Plat_localtime64
 Plat_mktime64
 Plat_timegm64
-Pn?
+PmU
 PointerAndPayloadBase_t::GetVoidPointer
 PointerAndPayload_t<*>::GetPointer
 PopCoroutineStack
 PopThread
 PostProcessingSystem_001
-Pp?
-Pq?
-Pr?
 Prediction
 PreviewAttachmentModel
 PreviewBoneAttachedModel
@@ -4822,22 +4910,25 @@ PreviewPresetList
 Print the current number of FDs reported by getrlimit
 Program launched from bad shortcut. Please delete this shortcut or unpin from the taskbar.
 PropertyEditorSystem_001
+PsU
 PulseEntFireMode_t::HANDLE
 Push
 PushPopThread
 PushThread
-Pv?
-Pz?
-Q 7
-QG*
+Px@
+P{M
+P~M
+Q+A
+QPI
 Qt_GetCustomAllocators
+R0.
 RAISE_ON_ASSERT
 RDTSC 
 RDTSCP 
 RELEASE
 REPLICATED
 RUSSIAN
-R\v0
+R\rJ
 RaiseException
 RandomFloat
 RandomFloatExp
@@ -4962,8 +5053,7 @@ RunThreadPoolPerFrameTests
 RunThreadPoolTests
 RunWithAlternateStack
 Running %s...\n
-S'7
-S?9
+S@ffffff,@
 SCAN UNWIND: found reasonable frame pointer 0x%llx below retaddr, using\n
 SCAN UNWIND: found reasonable return address 0x%llx on the stack at 0x%llx\n
 SCHINESE
@@ -5278,7 +5368,6 @@ Slope_Angle
 Slope_Angle_Forward
 Slope_Angle_Sideways
 Slope_Heading
-Sm6
 SmartPropsSystem_001
 SmoothLoop
 SortCheck_Failure
@@ -5334,6 +5423,7 @@ St10moneypunctIcLb0EE
 St10moneypunctIcLb1EE
 St10moneypunctIwLb0EE
 St10moneypunctIwLb1EE
+St11_Mutex_baseILN9__gnu_cxx12_Lock_policyE2EE
 St11__timepunctIcE
 St11__timepunctIwE
 St11logic_error
@@ -5353,6 +5443,7 @@ St14codecvt_bynameIwc11__mbstate_tE
 St14collate_bynameIcE
 St14collate_bynameIwE
 St14overflow_error
+St15_Sp_counted_ptrIPN2z38isa_avx25codec9ChunkPrepELN9__gnu_cxx12_Lock_policyE2EE
 St15basic_streambufIcSt11char_traitsIcEE
 St15basic_streambufIwSt11char_traitsIwEE
 St15messages_bynameIcE
@@ -5364,6 +5455,7 @@ St15time_get_bynameIwSt19istreambuf_iteratorIwSt11char_traitsIwEEE
 St15time_put_bynameIcSt19ostreambuf_iteratorIcSt11char_traitsIcEEE
 St15time_put_bynameIwSt19ostreambuf_iteratorIwSt11char_traitsIwEEE
 St15underflow_error
+St16_Sp_counted_baseILN9__gnu_cxx12_Lock_policyE2EE
 St16__numpunct_cacheIcE
 St16__numpunct_cacheIwE
 St16invalid_argument
@@ -5378,6 +5470,7 @@ St18__moneypunct_cacheIcLb0EE
 St18__moneypunct_cacheIcLb1EE
 St18__moneypunct_cacheIwLb0EE
 St18__moneypunct_cacheIwLb1EE
+St19_Sp_make_shared_tag
 St19__codecvt_utf8_baseIDiE
 St19__codecvt_utf8_baseIDsE
 St19__codecvt_utf8_baseIwE
@@ -5387,6 +5480,12 @@ St20__codecvt_utf16_baseIwE
 St20bad_array_new_length
 St21__ctype_abstract_baseIcE
 St21__ctype_abstract_baseIwE
+St23_Sp_counted_ptr_inplaceIN2z38isa_avx25codec4DictESaIvELN9__gnu_cxx12_Lock_policyE2EE
+St23_Sp_counted_ptr_inplaceIN2z38isa_avx25parse10BinaryTree5StateESaIvELN9__gnu_cxx12_Lock_policyE2EE
+St23_Sp_counted_ptr_inplaceIN2z38isa_avx25parse10FastFinder5StateESaIvELN9__gnu_cxx12_Lock_policyE2EE
+St23_Sp_counted_ptr_inplaceIN2z38isa_avx25parse10SuffixTreeESaIvELN9__gnu_cxx12_Lock_policyE2EE
+St23_Sp_counted_ptr_inplaceIN2z38isa_avx25parse11PrefixCacheESaIvELN9__gnu_cxx12_Lock_policyE2EE
+St23_Sp_counted_ptr_inplaceISt6vectorIN2z38isa_avx25parse10SuffixTree5Node3ESaIS5_EESaIvELN9__gnu_cxx12_Lock_policyE2EE
 St23__codecvt_abstract_baseIDiDu11__mbstate_tE
 St23__codecvt_abstract_baseIDic11__mbstate_tE
 St23__codecvt_abstract_baseIDsDu11__mbstate_tE
@@ -5484,7 +5583,7 @@ Symbol name index invalid (%lld)\n
 Symbol name index too large\n
 Symbol nesting too deep\n
 Symbols
-T/1
+T5.
 TCHINESE
 TEMP
 TESTSCRIPT: CheckPoint -> '%s'.\n
@@ -5499,7 +5598,6 @@ TSListTests::CListOps (demangled)
 TSListTests::CQueueOps (demangled)
 TSListTests::CTestOps (demangled)
 TSPointerList Nodes
-T\n1
 Table has potentially invalid member names and cannot be persisted
 Tags
 TargetStateBlendWeight
@@ -5629,7 +5727,7 @@ TimestampedEvent
 TimestampedEventMsg
 TimestampedEventMsgV
 TimestampedEvent_RegisterListenerAndFlushBuffer
-Tn\f
+Tj0
 ToLowerFast
 ToUpperFast
 Too few compact unwind index entries (0x%x)\n
@@ -5666,6 +5764,7 @@ Truncated data
 TryCullParticleSystemDisabledBlocks(KeyValues3*) (demangled)
 Trying %u different sets of parameters\n
 Tst
+TtD
 Tue
 Tuesday
 Two Bone
@@ -5799,6 +5898,8 @@ UtlVectorMemory_Alloc
 UtlVectorMemory_AllocAligned
 UtlVectorMemory_CalcNewAllocationCount
 UtlVectorMemory_FailedAllocation
+V66
+V8E
 VALVE_CLOCK_SPEED_CALCULATION
 VALVE_TESTMODE
 VApplication001
@@ -5826,6 +5927,7 @@ VGAME
 VMAP
 VMaterialSystem2_001
 VMediaFoundation001
+VO%
 VP4003
 VPLATFORM
 VPROJECT
@@ -6325,6 +6427,52 @@ V_wcsnicmp_cch
 V_wcstod
 V_wcstoi64
 V_wcstoui64
+V_z3_cctx_ref_cdict
+V_z3_cctx_reset
+V_z3_cctx_reset_session
+V_z3_cctx_set_parameter
+V_z3_cctx_set_pledged_src_size
+V_z3_cjob_help
+V_z3_cjob_wait
+V_z3_compress
+V_z3_compress2
+V_z3_compress_bound
+V_z3_compress_stream2
+V_z3_compress_stream2_simple_args
+V_z3_compress_using_cdict
+V_z3_cpu_level
+V_z3_create_cctx
+V_z3_create_cdict
+V_z3_create_cjob
+V_z3_create_dctx
+V_z3_create_ddict
+V_z3_dctx_ref_ddict
+V_z3_dctx_reset_session
+V_z3_dctx_set_parameter
+V_z3_decompress
+V_z3_decompress_dctx
+V_z3_decompress_stream
+V_z3_decompress_stream_simple_args
+V_z3_decompress_using_ddict
+V_z3_estimate_dctx_size
+V_z3_estimate_ddict_size
+V_z3_estimate_dstream_size
+V_z3_estimate_dstream_size_from_frame
+V_z3_free_cctx
+V_z3_free_cdict
+V_z3_free_cjob
+V_z3_free_dctx
+V_z3_free_ddict
+V_z3_get_dict_id
+V_z3_get_dict_id_from_frame
+V_z3_get_error_code
+V_z3_get_error_name
+V_z3_get_frame_content_size
+V_z3_get_thread_dctx
+V_z3_is_error
+V_z3_train_dictionary
+V_z3_version_number
+V_z3_version_string
 ValidateStringFormatSpecifiers
 ValueInitializeConstruct
 Value_Generic
@@ -6340,9 +6488,9 @@ Virtual memory regions sorted by size:\n
 Virtual reservation exceeded limit /+/ %llu > %llu
 VisBuilder_001
 VisibilityInputs
+VnE
 VoidFnPtrLookup_Tier0
 Vrad3_001
-Vw(
 W4vC
 WARNING
 WARNING: %s Denied a request to load '%s'\n
@@ -6382,11 +6530,9 @@ Warning: Skipping command %s\n
 WatchDog! Server took too long to process (probably infinite loop)
 Waypoint_Distance
 Waypoint_Heading
-Wd6
 Wed
 Wednesday
 WeightList
-Wi(
 Windows
 Windows 10
 Windows 11
@@ -6409,6 +6555,7 @@ Windows ME
 Windows NT
 Windows Vista
 Windows XP
+Wn?
 Working set: %s\n
 WorldRendererMgr001
 Worldsize_ClearSessionMaxCoord
@@ -6416,23 +6563,18 @@ Worldsize_GetGameInfoMaxCoordFloat
 Worldsize_Init
 Worldsize_SetSessionMaxCoord
 Wrote
-X.1
 X360GUEST
 X360HIDEF
 X360LODEF
 X360SPLITSCREEN
 X360WIDE
-X3\f
-X40
-XH*
 XML
+XV0
 XXXXXX: found leading plus sign while parsing string '%s' as float64, ignoring it\n
-Xc\v
-Xo\f
-Y1\n
+X|M
 YES
-Yf\v
-Ys,
+Yr)
+Z.E
 ZDICT_addEntropyTablesFromBuffer
 ZDICT_finalizeDictionary
 ZDICT_getDictHeaderSize
@@ -6641,7 +6783,6 @@ ZSTD_writeSkippableFrame
 [T:%u:%u]
 [U:%u:%u:%u]
 [U:%u:%u]
-[a6
 [a:%u:%u]
 [abi:
 [c:%u:%u]
@@ -6653,29 +6794,54 @@ ZSTD_writeSkippableFrame
 [list]
 [url=http://
 [url=https://
-\22
-\fo5
+\KD
+\fk0
+\j0
 \n %u segments found, of total size %u \n
 \n%.3f: Testing %d threads:\n
 \n%d total counted strings.
-\n0
 \nAbortMessage({
-\nC9
 \nConsole History (reversed)\n\n
 \nLightweight verifier:\n
 \nOS malloc info:\n
 \nOS memory stats:\n
 \nThreadPoolTest: ===== RunThreadPoolPerFrame Tests =====\n
 \n\nCMiniDumpComment encountered an error while generating the comment
+\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\t\t\t\n\n\n
+\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\t\t\t\t\n\n\n\n
+\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \r%4.2f %% \r
 \r%70s\r
 \r%79s\r
 \r%u%%       
+\t46
+\t\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\n\v\v\v\v\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\t\n\v\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\t\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \t\t\t\n\n\n\n\v\v\v\f\f\f\r\r\r\r
+\t\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\t\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 \u must be followed by exactly 4 hex digits
 \u00
-\vb6
-\w5
+\v\v\v\v\v\v\v\n\n\n\n\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\n\n\n\n\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\n\n\n\n\v\n\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\n\n\v\n\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\n\n\n\n\n\n\n\n\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
+\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v\v
 _%d_%02d%02d_%02d%02d%02d_%d
 _%llx_%x
 _-report-_
@@ -6701,6 +6867,7 @@ _ITM_memcpyRtWn
 _ITM_registerTMCloneTable
 _MakeGlobalSymbol
 _MakeGlobalSymbolCaseSensitive
+_U0
 _V_AppendSlash
 _V_ComposeFileName
 _V_DefaultExtension
@@ -7043,6 +7210,17 @@ _ZNSbIwSt11char_traitsIwESaIwEEpLEPKw
 _ZNSbIwSt11char_traitsIwESaIwEEpLERKS2_
 _ZNSbIwSt11char_traitsIwESaIwEEpLESt16initializer_listIwE
 _ZNSbIwSt11char_traitsIwESaIwEEpLEw
+_ZNSt10_HashtableIjSt4pairIKjjESaIS2_ENSt8__detail10_Select1stESt8equal_toIjESt4hashIjENS4_18_Mod_range_hashingENS4_20_Default_ranged_hashENS4_20_Prime_rehash_policyENS4_17_Hashtable_traitsILb0ELb0ELb1EEEE21_M_insert_unique_nodeEmmPNS4_10_Hash_nodeIS2_Lb0EEEm
+_ZNSt10_HashtableIjSt4pairIKjjESaIS2_ENSt8__detail10_Select1stESt8equal_toIjESt4hashIjENS4_18_Mod_range_hashingENS4_20_Default_ranged_hashENS4_20_Prime_rehash_policyENS4_17_Hashtable_traitsILb0ELb0ELb1EEEE5eraseENS4_20_Node_const_iteratorIS2_Lb0ELb0EEE
+_ZNSt11_Tuple_implILm0EIPNSt6thread6_StateESt14default_deleteIS1_EEE7_M_headERKS5_
+_ZNSt11_Tuple_implILm0EIPNSt6thread6_StateESt14default_deleteIS1_EEE7_M_headERS5_
+_ZNSt11_Tuple_implILm0EIPNSt6thread6_StateESt14default_deleteIS1_EEEC1Ev
+_ZNSt11_Tuple_implILm0EIPNSt6thread6_StateESt14default_deleteIS1_EEEC2Ev
+_ZNSt11_Tuple_implILm1EISt14default_deleteINSt6thread6_StateEEEE7_M_headERS4_
+_ZNSt11_Tuple_implILm1EISt14default_deleteINSt6thread6_StateEEEEC1Ev
+_ZNSt11_Tuple_implILm1EISt14default_deleteINSt6thread6_StateEEEEC2Ev
+_ZNSt15__uniq_ptr_dataINSt6thread6_StateESt14default_deleteIS1_ELb1ELb1EECI1St15__uniq_ptr_implIS1_S3_EEPS1_
+_ZNSt15__uniq_ptr_dataINSt6thread6_StateESt14default_deleteIS1_ELb1ELb1EECI2St15__uniq_ptr_implIS1_S3_EEPS1_
 _ZNSt23__codecvt_abstract_baseIDiDu11__mbstate_tEC1Em
 _ZNSt23__codecvt_abstract_baseIDiDu11__mbstate_tEC2Em
 _ZNSt23__codecvt_abstract_baseIDiDu11__mbstate_tED0Ev
@@ -7053,6 +7231,8 @@ _ZNSt23__codecvt_abstract_baseIDsDu11__mbstate_tEC2Em
 _ZNSt23__codecvt_abstract_baseIDsDu11__mbstate_tED0Ev
 _ZNSt23__codecvt_abstract_baseIDsDu11__mbstate_tED1Ev
 _ZNSt23__codecvt_abstract_baseIDsDu11__mbstate_tED2Ev
+_ZNSt5tupleIIPNSt6thread6_StateESt14default_deleteIS1_EEEC1ILb1ELb1EEEv
+_ZNSt5tupleIIPNSt6thread6_StateESt14default_deleteIS1_EEEC2ILb1ELb1EEEv
 _ZNSt6locale5_Impl13_M_init_facetISt7codecvtIDiDu11__mbstate_tEEEvPT_
 _ZNSt6locale5_Impl13_M_init_facetISt7codecvtIDsDu11__mbstate_tEEEvPT_
 _ZNSt7codecvtIDiDu11__mbstate_tE2idE
@@ -7149,6 +7329,11 @@ __freelocale
 __fxstat64
 __gcclibcxx_demangle_callback
 __gmon_start__
+__gnu_cxx::_Lock_policy&&() std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::= (demangled)
+__gnu_cxx::_Lock_policy&&() std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::base object constructor (demangled)
+__gnu_cxx::_Lock_policy&&() std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::complete object constructor (demangled)
+__gnu_cxx::_Lock_policy&() std::__shared_count<(__gnu_cxx::_Lock_policy())2>::_M_swap (demangled)
+__gnu_cxx::_Lock_policy&() std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::swap (demangled)
 __gnu_cxx::__concat_size_t(char*, unsigned long, unsigned long) (demangled)
 __gnu_cxx::__concurrence_lock_error
 __gnu_cxx::__concurrence_lock_error (demangled)
@@ -7256,6 +7441,7 @@ __gnu_cxx::__normal_iterator<wchar_t*(wchar_t*, wchar_t const*, __gnu_cxx::__nor
 __gnu_cxx::__normal_iterator<wchar_t*(wchar_t*, wchar_t const*, unsigned long), std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > > std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::replace(wchar_t*, wchar_t const*, unsigned long) (demangled)
 __gnu_cxx::__normal_iterator<wchar_t*(wchar_t*, wchar_t*, wchar_t*), std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > > std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::replace(wchar_t*, wchar_t*, wchar_t*) (demangled)
 __gnu_cxx::__ops::_Iter_comp_val<>(__gnu_cxx::__ops::_Iter_comp_val) __gnu_cxx::__ops::__iter_comp_val<std::_CatalogIdComp>(__gnu_cxx::__ops::_Iter_comp_val) (demangled)
+__gnu_cxx::__ops::__iter_less_val() (demangled)
 __gnu_cxx::__scoped_lock::base object constructor(__gnu_cxx::__mutex&) (demangled)
 __gnu_cxx::__scoped_lock::base object destructor() (demangled)
 __gnu_cxx::__scoped_lock::complete object constructor(__gnu_cxx::__mutex&) (demangled)
@@ -7403,6 +7589,7 @@ __mbstate_t&(wchar_t const*, wchar_t const*, wchar_t const*&, char*, char*, char
 __newlocale
 __nl_langinfo_l
 __oldschema_object_name
+__once_proxy
 __pthread_key_create
 __report_gsfailure
 __restrict
@@ -7443,8 +7630,16 @@ _txnal_cow_string_c_str(void const*) (demangled)
 _txnal_logic_error_get_msg(void*) (demangled)
 _txnal_runtime_error_get_msg(void*) (demangled)
 _txnal_sso_string_c_str(void const*) (demangled)
-aB9
-aI9
+`dU
+`fU
+`gU
+`jU
+`lU
+`oc
+`qU
+`rU
+`tU
+a!A
 abandoned_page_purge
 abandoned_page_reset
 abandoned_reclaim_on_free
@@ -7452,7 +7647,6 @@ abort
 acos
 acosf
 active
-ae\v
 after alignment, the size of the arena becomes too small (memory at %p with size %zu)\n
 ai_model_info
 alarm
@@ -7538,11 +7732,15 @@ auto
 auto:
 auto_unragdoll_duration
 autoargs
+avx2
+b(3
+b:5
 bForceLookAtPath
 bKill
 bReacquireAfterBreak
 bUpdate
 backtrace
+bad value for 
 bad_function_call
 base64_decode
 base64_decode(CUtlBuffer&, CUtlBuffer const&) (demangled)
@@ -7570,12 +7768,12 @@ basic_string::replace
 basic_string::resize
 basic_string::substr
 basic_string_view::substr
-bi(
 bin
 bin/linuxsteamrt64/libtier0.so
 binary_auto
 binary_blob
 binary_lz4
+binary_z3
 binary_zstd
 bind_textdomain_codeset
 bindtextdomain
@@ -7608,6 +7806,7 @@ bool (*) __gnu_cxx::__is_null_pointer<wchar_t const>(*) (demangled)
 bool (*) __gnu_cxx::__is_null_pointer<wchar_t>(*) (demangled)
 bool (, &) __gnu_cxx::__ops::_Iter_comp_val<std::_CatalogIdComp>::()<__gnu_cxx::__normal_iterator<std::Catalog_info* const*(, &), std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >, int const> (demangled)
 bool (, &) __gnu_cxx::__ops::_Iter_comp_val<std::_CatalogIdComp>::()<__gnu_cxx::__normal_iterator<std::Catalog_info**(, &), std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >, int const> (demangled)
+bool (, &) __gnu_cxx::__ops::_Iter_less_val::()<unsigned long const*(, &), unsigned long const*> const (demangled)
 bool (__gnu_cxx::__normal_iterator<, > const&) __gnu_cxx::==<char const*(__gnu_cxx::__normal_iterator<, > const&), char*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > (demangled)
 bool (__gnu_cxx::__normal_iterator<, > const&) __gnu_cxx::==<wchar_t const*(__gnu_cxx::__normal_iterator<, > const&), wchar_t*, std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > > (demangled)
 bool (__gnu_cxx::__normal_iterator<, > const&, __gnu_cxx::__normal_iterator<, > const) __gnu_cxx::==<char const*(__gnu_cxx::__normal_iterator<, > const&, __gnu_cxx::__normal_iterator<, > const), std::string> (demangled)
@@ -7687,13 +7886,15 @@ btowc
 buildid/
 burst_randomize
 burst_scale
-bw(
+bxG
 byte
+c@B
 cable
 cache*
 calloc
 cannot commit OS memory (error: %d (0x%x), address: %p, size: 0x%zx bytes)\n
 cannot create shim for unknown locale::facet
+cannot create std::vector larger than max_size()
 cannot decommit OS memory (error: %d (0x%x), address: %p, size: 0x%zx bytes)\n
 cannot reset OS memory (error: %d (0x%x), address: %p, size: 0x%zx bytes)\n
 cannot reuse OS memory (error: %d (0x%x), address: %p, size: 0x%zx bytes)\n
@@ -7702,6 +7903,7 @@ cannot switch from manual to automatic argument indexing
 cantdie
 carry_type
 center
+chain
 channels
 char
 char () std::__ctype_abstract_base<wchar_t>::widen() const (demangled)
@@ -7982,10 +8184,12 @@ const_cast
 constrainedEventID
 construction virtual table for derived 
 construction vtable for 
+content checksum mismatch
 control_point
 core id
 coroutine.cpp
 coroutine.m_pStackHigh <= coroutinePrev.m_pStackHigh
+corrupt or not a z3 frame
 corrupted meta-data in thread-free list\n
 corrupted thread-free list (possibly due to a cross-thread double free)\n
 cos
@@ -7998,7 +8202,6 @@ covariant virtual thunk to
 cpsr
 crash
 create_particle
-cs,
 ctime_r
 curl --connect-timeout 5 --no-progress-meter --max-time %u -s -o "%s" %s
 current   
@@ -8006,11 +8209,16 @@ curve
 cvar list\n--------------\n
 cvarlist
 cvarlist: [ partial ]\n
+cz@
+c~M
+d"A
+d9.
 d=%u\n
-d@0
+dID
 damage
 darwin
 darwin/
+dd\r
 debris
 debug level : %d\n
 debug_abbrev
@@ -8040,6 +8248,7 @@ delete
 delete 
 delete(void*) (demangled)
 delete(void*, std::align_val_t) (demangled)
+delete(void*, std::nothrow_t const&) (demangled)
 delete(void*, unsigned long) (demangled)
 delete(void*, unsigned long, std::align_val_t) (demangled)
 delete(void*, void*) (demangled)
@@ -8054,12 +8263,14 @@ demo
 deprecated_page_reset
 deprecated_segment_cache
 deprecated_segment_reset
+destination buffer too small
 destroy_on_exit
 detailed
 developer
 devonly
 dgettext
 dictBufferCapacity must be at least %u\n
+dictionary corrupt
 diff buff needs increase
 diff buffer overrun
 differences
@@ -8072,6 +8283,7 @@ disallow_arena_alloc
 disallow_os_alloc
 diuoxXfFeEgGaAcsp?
 dixXu
+dj0
 dl_iterate_phdr
 dladdr1
 dlclose
@@ -8082,24 +8294,22 @@ dmg.bullets
 dmg.club
 dmg.explosive
 dmg.fire
-do0
-do\f
 does not use
 domain_value
 done\n
 donotecho
 double
-dp0
 dup
 dup2
 duration
 dxX
 dxXu
+dyM
 dynamic_cast
 dynamic_interaction
 dynstr
 dynsym
-e(5
+e&A
 eCombat
 eDamageOrDeath
 eDeath
@@ -8123,7 +8333,6 @@ entity_name
 environ
 environment option "mimalloc_%s" is deprecated -- use "mimalloc_%s" instead.\n
 environment option mimalloc_%s has an invalid value.\n
-eo\f
 epoll_create1
 epoll_ctl
 epoll_wait
@@ -8155,13 +8364,20 @@ extractbuildid -multi %u -getsrcmapopt - "%s"
 extractbuildid -multi %u -setdbg "%s" "%s"
 extractbuildid -multi %u -setsrcmap "%s" "%s"
 eye
-f\n6
 face
 faceMergeAngle
 failed to bind huge (1GiB) pages to numa node %d (error: %ld (0x%lx))\n
 failed to reserve %zu GiB huge pages\n
 failed to reserve %zu KiB memory\n
 false
+fast
+fast1
+fast2
+fast3
+fast4
+fast5
+fast6
+fast7
 fchmod
 fclose
 fcntl(%d) for %s failed\n
@@ -8216,6 +8432,9 @@ fps
 fputc
 fputs
 frame
+frame needs a dictionary
+frame needs another dictionary
+frame window larger than the decoder may keep
 frame_end
 fread
 free
@@ -8230,7 +8449,7 @@ ftello64
 ftruncate64
 fullbody
 fwrite
-g/5
+g,E
 g_BitBuf_BitWriteMasks
 g_BitBuf_ExtraMasks
 g_BitStringEndMasks
@@ -8260,6 +8479,7 @@ game_class
 game_keys
 generic
 generic_collect
+get_nprocs
 getcwd
 getdtablesize
 getentropy
@@ -8278,7 +8498,6 @@ getsockname
 gettimeofday
 getuid
 gfFeEaAG
-gh\v
 glibcxx.eh_pool
 global constructors keyed to 
 global destructors keyed to 
@@ -8338,6 +8557,7 @@ guarded_min
 guarded_precise
 guarded_sample_rate
 guarded_sample_seed
+h+E
 hEntity
 hEntityNPC
 hEntityTarget
@@ -8354,23 +8574,21 @@ heap stats
 help
 help text
 help:  no cvar or command named %s\n
-hg\v
 hidden alias for 
+high
 hljztL
-hm\f
 holdevent
 huge OS page allocation timed out (after allocating %zu page(s))\n
 hurt_me
 hurt_them
 hypot
 hypotf
+i05
 iOS
 iconv
 iconv_close
 iconv_open
-ig6
 ignored_assertions.txt
-ih\v
 ikdata
 iklockleftarm
 iklockrightarm
@@ -8383,6 +8601,9 @@ incremental_shapes
 inf
 inherit_owner_joints
 initializer for module 
+input size differs from the pledged size
+input too large
+input too large for the suffix finder
 int
 int () CUniformRandomStreamImpl<CAtomicMutex>::SetSeed() (demangled)
 int () CUniformRandomStreamImpl<CAtomicMutex>::SetSeed_Locked() (demangled)
@@ -8442,9 +8663,12 @@ int32
 int64
 int8
 int:transient:1
+internal error: bad match at 
+internal error: block overrun
 internal error: failed to visit all abandoned segments due to failure to acquire the OS visitor lock
 internal error: failed to visit all abandoned segments due to failure to acquire the visitor lock
 internal error: lock cannot be acquired (err %i)\n
+internal error: the parse does not reproduce the source
 invalid
 invalid bit length repeat
 invalid block type
@@ -8482,18 +8706,26 @@ iswspace
 iswupper
 isz
 item_definition_index_t::{ctor}
+j15
 java Class for 
 java resource 
 jointWeightWeight
+jtE
 k=%u\n
-kG*
+kHI
 k\fC
+keyvalues3_binarywriter.cpp:1203
 keyvalues3_kv1textwriter.cpp
 keyvalues3_textreader.cpp
 keyvaluessystem.cpp
 kill
 kv3
 kv3format_manager.cpp
+l6.
+l8.
+lHD
+lK\f
+lZ@
 large_os_pages
 ld-
 ld-linux-x86-64.so.2
@@ -8501,14 +8733,13 @@ ldexp
 ldexpf
 length
 lerp_curve
-lf5
-lf6
 lib
 libSDL3.so.0
 libc.so.6
 libdl.so.2
 libm.so.6
 libpthread.so.0
+libsais failed
 libtier0.so
 libuuid.so.1
 limit_os_alloc
@@ -8519,7 +8750,8 @@ linux/
 list %u best segments \n
 literal
 live process inspection, process 
-lm0
+lj0
+ln?
 locale::_Impl::_M_replace_facet
 locale::_S_normalize_category category not found
 locale::facet::_S_create_c_locale name not valid
@@ -8575,14 +8807,13 @@ loop_in_action
 loopback
 looping
 lower
+lround
 lrucache_flush
 lrucache_reset_stats
 lrucache_set_size
 lrucache_stats
-ls,
 lseek64
-m\n2
-m\v2
+m/5
 m_AllowedSurfaceProperties
 m_Arg0
 m_Arg0Name
@@ -9184,7 +9415,6 @@ mesh_name
 mesh_references
 meshes
 message
-mi(
 mimalloc: 
 mimalloc: error: 
 mimalloc: warning: 
@@ -9194,6 +9424,7 @@ min %s
 min_angle
 minimum ratio : %u \n
 missing '}' in format string
+missing value for 
 mkdir
 mkostemps64
 mktime
@@ -9252,13 +9483,12 @@ moodycamel::details::ConcurrentQueueProducerTypelessBase (demangled)
 moredetailed
 moveto
 mprotect
-ms,
 mt19937
 mtx
 multiplayer_break
 munmap
+n-E
 nBits != 32
-nG9
 nInterruptability
 nMax
 nMin
@@ -9314,10 +9544,10 @@ new[](unsigned long, void*) (demangled)
 next_element_id
 nexttoken
 no 
+no error
 no guard
 no results\n
 no symbols
-no\v
 noexcept
 noicon
 nolog
@@ -9337,11 +9567,12 @@ numa node %i: reserved %zu GiB huge pages (of the %zu GiB requested)\n
 numa nodes
 number is too big
 numsegments
-o&7
+o*A
+o5E
+oA,
 obj_count
 obj_size
 off
-ok6
 once
 open
 open primary file
@@ -9357,7 +9588,13 @@ origin_max_delta
 origin_relative
 os_tag
 osx*
-p2!
+out of memory
+ox|
+p+8
+p3C
+p56
+p6C
+p7B
 pAbilityName
 pClass
 pFrameBottom > m_pStackHigh || pFrameTop < m_pStackLow
@@ -9369,7 +9606,7 @@ pStartEntity
 pSwitchValue
 pTarget
 pTraceString
-pa\v
+p^1
 page with tag %u cannot be reclaimed by a heap with the same tag (using heap tag %u instead)\n
 pages
 panorama
@@ -9378,23 +9615,28 @@ panorama::CPanel2D::SetHasClass
 panorama::CPanel2D::SetVisible
 param
 param2
+parameter out of bound
 parent_bone
 particle
 particles/
 pass\n
 pathconf
 pclose
+pdU
 peak   
 peak_frame
 peak_scale
 per_user
 persistent
+pfU
+pgU
 physgun_interactions
 physical id
 physics_joint_modification_mode
 physicsmode
 pipe
 pitch
+pjU
 place high
 place low
 placement_attach
@@ -9405,8 +9647,8 @@ play_endcap
 pledged buffer stability condition is not respected
 plt
 pltgot
-pm?
-po?
+pmU
+pnU
 point0
 point1
 pointer
@@ -9417,9 +9659,7 @@ pose_control_type
 posix_fadvise64
 pow
 powf
-pp?
-pq?
-pr?
+ppU
 prctl
 pre
 pread64
@@ -9434,7 +9674,6 @@ processor
 prop_data
 prop_physics
 prot
-ps?
 psz
 pthread_attr_destroy
 pthread_attr_init
@@ -9446,6 +9685,7 @@ pthread_cond_signal
 pthread_cond_timedwait
 pthread_cond_wait
 pthread_create
+pthread_detach
 pthread_getspecific
 pthread_join
 pthread_key_create
@@ -9468,7 +9708,6 @@ pthread_setname_np
 pthread_setspecific
 ptr( 0x%p )
 ptrace
-pu?
 punct
 purge_decommits
 purge_delay
@@ -9476,10 +9715,9 @@ purge_extend_delay
 purged
 purges
 puts
-pv?
 pwrite64
-q0#
-q22
+p{M
+q36
 qangle
 qemError
 qsort
@@ -9488,6 +9726,7 @@ quantizedfloatencoderregistry.cpp
 quaternion
 queue force advance\n
 queue max wait\n
+q}L
 r10
 r11
 r12
@@ -9542,8 +9781,6 @@ resumecondition
 retry_on_oom
 retval
 rewind
-rg5
-rh\v
 rmdir
 rootNode
 rotation
@@ -9551,6 +9788,7 @@ rotation_vector
 rotation_xyz
 round
 roundf
+row
 s10
 s11
 s12
@@ -9573,6 +9811,7 @@ s28
 s29
 s30
 s31
+sT\f
 sample set too large : reduced to %u MB ...\n
 scandir64
 sched_setaffinity
@@ -9596,7 +9835,6 @@ setenv
 setlocale
 setpriority
 setvbuf
-sh\v
 shapeType
 short
 show_errors
@@ -9638,6 +9876,7 @@ sprintf
 srv*
 srv*http:
 srv*https:
+sse4.2
 start_frame
 start_scale
 start_time
@@ -9647,8 +9886,10 @@ statvfs64
 std
 std (demangled)
 std::
+std::!=(std::thread::id, std::thread::id) (demangled)
 std::&(std::_Ios_Fmtflags, std::_Ios_Fmtflags) (demangled)
 std::==(std::error_condition const&, std::error_condition const&) (demangled)
+std::==(std::thread::id, std::thread::id) (demangled)
 std::Catalog_info* const&() std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::_M_realloc_append (demangled)
 std::Catalog_info* const&() std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::push_back (demangled)
 std::Catalog_info* const&()() std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::_M_realloc_append::_Guard::base object destructor (demangled)
@@ -9695,6 +9936,7 @@ std::_Rb_tree_node_base::_S_minimum(std::_Rb_tree_node_base*) (demangled)
 std::_Rb_tree_rebalance_for_erase(std::_Rb_tree_node_base*, std::_Rb_tree_node_base&) (demangled)
 std::_Rb_tree_rotate_left(std::_Rb_tree_node_base*, std::_Rb_tree_node_base*&) (demangled)
 std::_Rb_tree_rotate_right(std::_Rb_tree_node_base*, std::_Rb_tree_node_base*&) (demangled)
+std::_Sp_make_shared_tag::_S_ti()::__tag (demangled)
 std::_V2::error_category (demangled)
 std::_V2::error_category::==(std::_V2::error_category const&) const (demangled)
 std::_V2::error_category::_M_message(int) const (demangled)
@@ -9912,6 +10154,9 @@ std::__detail::_List_node_base::_M_reverse() (demangled)
 std::__detail::_List_node_base::_M_transfer(std::__detail::_List_node_base*, std::__detail::_List_node_base::_M_transfer) (demangled)
 std::__detail::_List_node_base::_M_unhook() (demangled)
 std::__detail::_List_node_base::swap(std::__detail::_List_node_base&, std::__detail::_List_node_base::swap) (demangled)
+std::__detail::_Prime_rehash_policy::_M_need_rehash(unsigned long, unsigned long, unsigned long) const (demangled)
+std::__detail::_Prime_rehash_policy::_M_next_bkt(unsigned long) const (demangled)
+std::__detail::__prime_list (demangled)
 std::__facet_shims::(anonymous namespace)::collate_shim<char> (demangled)
 std::__facet_shims::(anonymous namespace)::collate_shim<wchar_t> (demangled)
 std::__facet_shims::(anonymous namespace)::messages_shim<char> (demangled)
@@ -9966,6 +10211,8 @@ std::__numpunct_cache<wchar_t>*(unsigned long) std::__cxx11::numpunct<wchar_t>::
 std::__numpunct_cache<wchar_t>*(unsigned long) std::__cxx11::numpunct<wchar_t>::complete object constructor(unsigned long) (demangled)
 std::__numpunct_cache<wchar_t>*(unsigned long) std::numpunct<wchar_t>::base object constructor(unsigned long) (demangled)
 std::__numpunct_cache<wchar_t>*(unsigned long) std::numpunct<wchar_t>::complete object constructor(unsigned long) (demangled)
+std::__once_call (demangled)
+std::__once_callable (demangled)
 std::__sso_string::=(std::__sso_string const&) (demangled)
 std::__sso_string::=(std::__sso_string&&) (demangled)
 std::__sso_string::base object constructor() (demangled)
@@ -10089,6 +10336,14 @@ std::basic_string_view<char, std::char_traits<char> > () std::basic_string_view<
 std::bfloat16_t
 std::char_traits const&() __gnu_cxx::__normal_iterator<wchar_t const*(), std::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > >::base object constructor (demangled)
 std::char_traits const&() __gnu_cxx::__normal_iterator<wchar_t const*(), std::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > >::complete object constructor (demangled)
+std::chrono::+<long, std::ratio<(long)1, (long)1>, long, std::ratio<(long)1, (long)1000000000> > (demangled)
+std::chrono::_V2::steady_clock::is_steady (demangled)
+std::chrono::_V2::steady_clock::now() (demangled)
+std::chrono::_V2::system_clock::is_steady (demangled)
+std::chrono::_V2::system_clock::now() (demangled)
+std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> > () std::chrono::__duration_cast_impl<std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >(), std::ratio<(long)1000000000, (long)1>, long, (bool)0, (bool)1>::__cast<long, std::ratio<(long)1, (long)1> > (demangled)
+std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >::base object constructor<long, std::ratio<(long)1, (long)1>, void> (demangled)
+std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >::complete object constructor<long, std::ratio<(long)1, (long)1>, void> (demangled)
 std::codecvt<char, char, __mbstate_t>::id (demangled)
 std::codecvt<char16_t, char, __mbstate_t>::id (demangled)
 std::codecvt<char32_t, char, __mbstate_t>::id (demangled)
@@ -10117,6 +10372,10 @@ std::ctype_base::punct (demangled)
 std::ctype_base::space (demangled)
 std::ctype_base::upper (demangled)
 std::ctype_base::xdigit (demangled)
+std::default_delete<std::thread::_State&()> std::_Head_base<(unsigned long)1, std::default_delete<std::thread::_State()>, (bool)1>::_M_head (demangled)
+std::default_delete<std::thread::_State&()> std::_Tuple_impl<(unsigned long)1, std::default_delete<std::thread::_State()> >::_M_head (demangled)
+std::default_delete<std::thread::_State> const&() std::_Tuple_impl<(unsigned long)0, std::thread::_State*(), std::default_delete<std::thread::_State> >::_M_head (demangled)
+std::default_delete<std::thread::_State>&() std::_Tuple_impl<(unsigned long)0, std::thread::_State*(), std::default_delete<std::thread::_State> >::_M_head (demangled)
 std::domain_error::base object constructor(char const*) (demangled)
 std::domain_error::base object constructor(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) (demangled)
 std::domain_error::base object constructor(std::string const&) (demangled)
@@ -10126,6 +10385,7 @@ std::domain_error::complete object constructor(std::__cxx11::basic_string<char, 
 std::domain_error::complete object constructor(std::string const&) (demangled)
 std::domain_error::complete object destructor() (demangled)
 std::domain_error::deleting destructor() (demangled)
+std::enable_if<std::chrono::__is_duration<>value, std::enable_if>::type() std::chrono::duration_cast<std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >(), long, std::ratio<(long)1, (long)1> > (demangled)
 std::error_code::base object constructor(int, std::_V2::error_category const&) (demangled)
 std::error_code::category() const (demangled)
 std::error_code::complete object constructor(int, std::_V2::error_category const&) (demangled)
@@ -10495,6 +10755,7 @@ std::logic_error::complete object constructor(std::string const&) (demangled)
 std::logic_error::complete object destructor() (demangled)
 std::logic_error::deleting destructor() (demangled)
 std::logic_error::what() const (demangled)
+std::make_error_code(std::errc) (demangled)
 std::messages<char>::id (demangled)
 std::messages<wchar_t>::id (demangled)
 std::money_base::_S_atoms (demangled)
@@ -10518,6 +10779,7 @@ std::moneypunct_byname<wchar_t, (bool)0>::intl (demangled)
 std::moneypunct_byname<wchar_t, (bool)1>::intl (demangled)
 std::mutex::native_handle() (demangled)
 std::mutex::unlock() (demangled)
+std::nothrow (demangled)
 std::notify_all_at_thread_exit(std::condition_variable&, std::unique_lock<std::mutex>) (demangled)
 std::nullptr_t
 std::num_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::_M_find<char> const (demangled)
@@ -10528,6 +10790,9 @@ std::num_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >::id
 std::num_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::id (demangled)
 std::numpunct<char>::id (demangled)
 std::numpunct<wchar_t>::id (demangled)
+std::once_flag&&()() std::once_flag::_Prepare_execution::maybe in-charge constructor<void (std::once_flag&(), &&, &&...) std::call_once<z3::isa_avx2::codec::default_prepared(int)(std::once_flag&, &&, &&...)::{lambda()#0}, >::{lambda()#0}>::{lambda()#0}::_FUN (demangled)
+std::once_flag&&()() std::once_flag::_Prepare_execution::maybe in-charge constructor<void (std::once_flag&(), &&, &&...) std::call_once<z3::isa_avx2::parse::FarIndex::acquire(unsigned long)(std::once_flag&, &&, &&...)::{lambda()#0}, >::{lambda()#0}>::{lambda()#0}::_FUN (demangled)
+std::once_flag&&()() std::once_flag::_Prepare_execution::maybe in-charge constructor<void (std::once_flag&(), &&, &&...) std::call_once<z3::isa_sse42::codec::default_prepared(int)(std::once_flag&, &&, &&...)::{lambda()#0}, >::{lambda()#0}>::{lambda()#0}::_FUN (demangled)
 std::ostream
 std::ostreambuf_iterator<, std::char_traits<> > (std::ostreambuf_iterator<, std::char_traits<> >, const*, int) std::__write<char>(std::ostreambuf_iterator<, std::char_traits<> >, const*, int) (demangled)
 std::ostreambuf_iterator<, std::char_traits<> > (std::ostreambuf_iterator<, std::char_traits<> >, const*, int) std::__write<wchar_t>(std::ostreambuf_iterator<, std::char_traits<> >, const*, int) (demangled)
@@ -10646,15 +10911,23 @@ std::range_error::complete object constructor(std::__cxx11::basic_string<char, s
 std::range_error::complete object constructor(std::string const&) (demangled)
 std::range_error::complete object destructor() (demangled)
 std::range_error::deleting destructor() (demangled)
+std::ratio<(long)1, (long)1000000000> const&() std::chrono::time_point<std::chrono::_V2::steady_clock(), std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> > >::base object constructor (demangled)
+std::ratio<(long)1, (long)1000000000> const&() std::chrono::time_point<std::chrono::_V2::steady_clock(), std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> > >::complete object constructor (demangled)
+std::ratio<(long)1, (long)1000000000> const&() std::chrono::time_point<std::chrono::_V2::system_clock(), std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> > >::base object constructor (demangled)
+std::ratio<(long)1, (long)1000000000> const&() std::chrono::time_point<std::chrono::_V2::system_clock(), std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> > >::complete object constructor (demangled)
 std::remove_reference<>::type&&(&&) std::move<char*&(&&)> (demangled)
 std::remove_reference<>::type&&(&&) std::move<std::allocator<char>&(&&)> (demangled)
 std::remove_reference<>::type&&(&&) std::move<std::allocator<wchar_t>&(&&)> (demangled)
 std::remove_reference<>::type&&(&&) std::move<std::locale&(&&)> (demangled)
 std::remove_reference<>::type&&(&&) std::move<std::string&(&&)> (demangled)
 std::remove_reference<>::type&&(&&) std::move<wchar_t*&(&&)> (demangled)
+std::remove_reference<>::type&&(std::__shared_ptr<std::thread::_Impl_base&&&, (__gnu_cxx::_Lock_policy)2>) std::move<std::__shared_ptr<std::thread::_Impl_base&(std::__shared_ptr<std::thread::_Impl_base&&&, (__gnu_cxx::_Lock_policy)2>), (__gnu_cxx::_Lock_policy)2> > (demangled)
 std::remove_reference<>::type&&(std::remove_reference&&) std::move<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&(std::remove_reference&&)> (demangled)
 std::remove_reference<>::type&&(std::remove_reference&&) std::move<std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >&(std::remove_reference&&)> (demangled)
+std::remove_reference<>::type&&(std::remove_reference&&) std::move<std::shared_ptr<std::thread::_Impl_base&(std::remove_reference&&)> > (demangled)
 std::remove_reference<>::type&&(std::remove_reference&&) std::move<std::string::_Alloc_hider&(std::remove_reference&&)> (demangled)
+std::remove_reference<>::type&&(std::remove_reference&&) std::move<std::thread::_Impl_base*&(std::remove_reference&&)> (demangled)
+std::remove_reference<>::type&&(std::remove_reference&&) std::move<std::thread::_State*&(std::remove_reference&&)> (demangled)
 std::runtime_error::=(std::runtime_error const&) (demangled)
 std::runtime_error::=(std::runtime_error&&) (demangled)
 std::runtime_error::base object constructor(char const*) (demangled)
@@ -10671,6 +10944,7 @@ std::runtime_error::complete object constructor(std::string const&) (demangled)
 std::runtime_error::complete object destructor() (demangled)
 std::runtime_error::deleting destructor() (demangled)
 std::runtime_error::what() const (demangled)
+std::set_new_handler(void (*)()) (demangled)
 std::set_terminate(void (*)()) (demangled)
 std::set_unexpected(void (*)()) (demangled)
 std::shared_ptr<*>::{ctor}
@@ -10912,6 +11186,7 @@ std::string::substr(unsigned long, unsigned long) const (demangled)
 std::string::swap(std::string&) (demangled)
 std::swap<char*> (demangled)
 std::swap<std::locale> (demangled)
+std::swap<std::thread::_Impl_base*> (demangled)
 std::swap<wchar_t*> (demangled)
 std::system_error::base object constructor(int, std::_V2::error_category const&) (demangled)
 std::system_error::base object constructor(int, std::_V2::error_category const&, char const*) (demangled)
@@ -10923,6 +11198,32 @@ std::system_error::complete object constructor(std::error_code, char const*) (de
 std::system_error::complete object destructor() (demangled)
 std::system_error::deleting destructor() (demangled)
 std::terminate() (demangled)
+std::this_thread::__sleep_for(std::chrono::duration<long, std::ratio<(long)1, (long)1> >) (demangled)
+std::thread::_Impl_base&&() std::shared_ptr<std::thread::_Impl_base()>::= (demangled)
+std::thread::_Impl_base&&() std::shared_ptr<std::thread::_Impl_base()>::base object constructor (demangled)
+std::thread::_Impl_base&&() std::shared_ptr<std::thread::_Impl_base()>::complete object constructor (demangled)
+std::thread::_M_start_thread(std::shared_ptr<std::thread::_Impl_base>) (demangled)
+std::thread::_M_start_thread(std::shared_ptr<std::thread::_Impl_base>, void (*)()) (demangled)
+std::thread::_M_start_thread(std::unique_ptr<std::thread::_State, std::default_delete<std::unique_ptr> >, void (*)()) (demangled)
+std::thread::_M_thread_deps_never_run() (demangled)
+std::thread::_State (demangled)
+std::thread::_State* const&() std::_Head_base<(unsigned long)0, std::thread::_State*(), (bool)0>::_M_head (demangled)
+std::thread::_State*&() std::_Head_base<(unsigned long)0, std::thread::_State*(), (bool)0>::_M_head (demangled)
+std::thread::_State*() std::__uniq_ptr_impl<std::thread::_State(), std::default_delete<std::thread::_State> >::base object constructor (demangled)
+std::thread::_State*() std::__uniq_ptr_impl<std::thread::_State(), std::default_delete<std::thread::_State> >::complete object constructor (demangled)
+std::thread::_State*() std::default_delete<std::thread::_State()>::() const (demangled)
+std::thread::_State*() std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::base object constructor<std::default_delete, void> (demangled)
+std::thread::_State*() std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::complete object constructor<std::default_delete, void> (demangled)
+std::thread::_State::base object destructor() (demangled)
+std::thread::_State::complete object destructor() (demangled)
+std::thread::_State::deleting destructor() (demangled)
+std::thread::_State_impl<std::thread::_Invoker<std::tuple<z3::isa_avx2::parse::parse_buffer(unsigned char const*, unsigned long, unsigned char const*, unsigned long, z3::isa_avx2::parse::Params const&, z3::isa_avx2::SeqFile&, std::string const&, bool)::{lambda()#1}> > > (demangled)
+std::thread::_State_impl<std::thread::_Invoker<std::tuple<z3::isa_avx2::parse::parse_buffer(unsigned char const*, unsigned long, unsigned char const*, unsigned long, z3::isa_avx2::parse::Params const&, z3::isa_avx2::SeqFile&, std::string const&, bool)::{lambda()#2}> > > (demangled)
+std::thread::detach() (demangled)
+std::thread::hardware_concurrency() (demangled)
+std::thread::id::base object constructor() (demangled)
+std::thread::id::complete object constructor() (demangled)
+std::thread::join() (demangled)
 std::time_base::dateorder(std::integral_constant<bool, (bool)0>, std::locale::facet const*) std::__facet_shims::__time_get_dateorder<char>(std::integral_constant<bool, (bool)0>, std::locale::facet const*) (demangled)
 std::time_base::dateorder(std::integral_constant<bool, (bool)0>, std::locale::facet const*) std::__facet_shims::__time_get_dateorder<wchar_t>(std::integral_constant<bool, (bool)0>, std::locale::facet const*) (demangled)
 std::time_base::dateorder(std::integral_constant<bool, (bool)1>, std::locale::facet const*) std::__facet_shims::__time_get_dateorder<char>(std::integral_constant<bool, (bool)1>, std::locale::facet const*) (demangled)
@@ -10931,6 +11232,10 @@ std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::i
 std::time_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::id (demangled)
 std::time_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >::id (demangled)
 std::time_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::id (demangled)
+std::to_string(unsigned long) (demangled)
+std::tuple_element<, std::tuple<...> >::type const&(... const&) std::get<(unsigned long)0, std::thread::_State*(... const&), std::default_delete<std::thread::_State> > (demangled)
+std::tuple_element<, std::tuple<...> >::type&(...&) std::get<(unsigned long)0, std::thread::_State*(...&), std::default_delete<std::thread::_State> > (demangled)
+std::tuple_element<, std::tuple<...> >::type&(...&) std::get<(unsigned long)1, std::thread::_State*(...&), std::default_delete<std::thread::_State> > (demangled)
 std::type_info::==(std::type_info const&) const (demangled)
 std::type_info::__do_catch(std::type_info const*, void**, unsigned int) const (demangled)
 std::type_info::__do_upcast(__cxxabiv1::__class_type_info const*, void**) const (demangled)
@@ -10962,9 +11267,13 @@ stdout
 steam://openurl/
 steam://openurl_external/
 steamid64 %llu
+stof
+stoi
 stop_immediately
 stop_instantly
 stop_on_seq_change
+stoul
+stoull
 str
 strcasecmp
 strchr
@@ -11007,8 +11316,8 @@ syscall
 sysconf
 sysinfo
 system
-t/0
-t/1
+t3\r
+t9C
 table
 tableLog requires too much memory : unsupported
 tail_frame
@@ -11019,6 +11328,7 @@ tanhf
 targetError
 targetTrianglePercent
 target_segments_per_thread
+te?
 template
 template parameter object for 
 terminate called after throwing an instance of '
@@ -11028,8 +11338,10 @@ test_angles_relative
 testscript_debug
 text
 texturescale
+the CPU lacks the instructions this needs
 the arena size is too large (memory at %p with size %zu)\n
 the arena size is too small (memory at %p with size %zu)\n
+the segment group's suffix finder failed
 thin_element_threshold
 this
 this 
@@ -11041,7 +11353,7 @@ tier0_strtools.cpp
 time
 timegm
 timestamped.log
-tl\v
+tj0
 tmp
 tolower
 too many huge pages requested: %zu\n
@@ -11062,7 +11374,6 @@ trying to free an already freed arena block: %p, size %zu\n
 trying to free from an invalid arena block: %p, size %zu, memid: 0x%x\n
 trying to free from an invalid arena: %p, size %zu, memkind: 0x%x\n
 turn_rate
-ty5
 type
 type info for 
 type info name for 
@@ -11093,6 +11404,8 @@ typeinfo for __gnu_cxx::__concurrence_lock_error (demangled)
 typeinfo for __gnu_cxx::__concurrence_unlock_error (demangled)
 typeinfo for __gnu_cxx::recursive_init_error (demangled)
 typeinfo for std (demangled)
+typeinfo for std::_Mutex_base<(__gnu_cxx::_Lock_policy)2> (demangled)
+typeinfo for std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2> (demangled)
 typeinfo for std::_V2::error_category (demangled)
 typeinfo for std::__codecvt_abstract_base<char, char, __mbstate_t> (demangled)
 typeinfo for std::__codecvt_abstract_base<char16_t, char, __mbstate_t> (demangled)
@@ -11209,6 +11522,7 @@ typeinfo for std::overflow_error (demangled)
 typeinfo for std::range_error (demangled)
 typeinfo for std::runtime_error (demangled)
 typeinfo for std::system_error (demangled)
+typeinfo for std::thread::_State (demangled)
 typeinfo for std::time_base (demangled)
 typeinfo for std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > > (demangled)
 typeinfo for std::time_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > (demangled)
@@ -11246,6 +11560,9 @@ typeinfo name for __gnu_cxx::__concurrence_lock_error (demangled)
 typeinfo name for __gnu_cxx::__concurrence_unlock_error (demangled)
 typeinfo name for __gnu_cxx::recursive_init_error (demangled)
 typeinfo name for std (demangled)
+typeinfo name for std::_Mutex_base<(__gnu_cxx::_Lock_policy)2> (demangled)
+typeinfo name for std::_Sp_counted_base<(__gnu_cxx::_Lock_policy)2> (demangled)
+typeinfo name for std::_Sp_make_shared_tag (demangled)
 typeinfo name for std::_V2::error_category (demangled)
 typeinfo name for std::__codecvt_abstract_base<char, char, __mbstate_t> (demangled)
 typeinfo name for std::__codecvt_abstract_base<char16_t, char, __mbstate_t> (demangled)
@@ -11362,6 +11679,7 @@ typeinfo name for std::overflow_error (demangled)
 typeinfo name for std::range_error (demangled)
 typeinfo name for std::runtime_error (demangled)
 typeinfo name for std::system_error (demangled)
+typeinfo name for std::thread::_State (demangled)
 typeinfo name for std::time_base (demangled)
 typeinfo name for std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > > (demangled)
 typeinfo name for std::time_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > (demangled)
@@ -11375,10 +11693,9 @@ typeinfo name for std::type_info (demangled)
 typeinfo name for std::underflow_error (demangled)
 typename
 tzset
-u5\f
+u*j
 u64( %lld = 0x%llX )
 uchar32
-ue5
 ugc:
 uint
 uint16
@@ -11558,6 +11875,8 @@ unsigned long () std::time_put<char, std::ostreambuf_iterator<char, std::char_tr
 unsigned long () std::time_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > >::complete object constructor() (demangled)
 unsigned long () std::time_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::base object constructor() (demangled)
 unsigned long () std::time_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::complete object constructor() (demangled)
+unsigned long () std::vector<unsigned char, std::allocator<unsigned char> >::resize() (demangled)
+unsigned long () std::vector<unsigned int, std::allocator<unsigned int> >::resize() (demangled)
 unsigned long (char const*) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_check(char const*) const (demangled)
 unsigned long (char const*) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::insert(char const*) (demangled)
 unsigned long (char const*) std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::_M_check(char const*) const (demangled)
@@ -11574,6 +11893,7 @@ unsigned long (std::__cxx11::basic_string<char, std::char_traits<char>, std::all
 unsigned long (std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long, unsigned long) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::insert(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long, unsigned long) (demangled)
 unsigned long (std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > const&) std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::insert(std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > const&) (demangled)
 unsigned long (std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > const&, unsigned long, unsigned long) std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::insert(std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > const&, unsigned long, unsigned long) (demangled)
+unsigned long (unsigned int const&) std::vector<unsigned int, std::allocator<unsigned int> >::_M_fill_assign(unsigned int const&) (demangled)
 unsigned long (unsigned long) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_erase(unsigned long) (demangled)
 unsigned long (unsigned long) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_M_limit(unsigned long) const (demangled)
 unsigned long (unsigned long) std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >::_S_compare(unsigned long) (demangled)
@@ -11642,6 +11962,8 @@ unsigned short (wchar_t) std::ctype<wchar_t>::do_is(wchar_t) const (demangled)
 unsigned short const*(bool, unsigned long) std::ctype<char>::base object constructor(bool, unsigned long) (demangled)
 unsigned short const*(bool, unsigned long) std::ctype<char>::complete object constructor(bool, unsigned long) (demangled)
 unspecified
+unsupported level
+unsupported parameter
 unwind_info
 update
 upper
@@ -11657,7 +11979,7 @@ utlvectormemory.cpp
 uuid_generate
 uuids/
 uvWeight
-ux7
+uwG
 uxX
 v%i.%i.%i%s%s\n
 v10
@@ -11699,7 +12021,10 @@ vector2d
 vector3
 vector4
 vector4d
+vector::_M_default_append
+vector::_M_range_insert
 vector::_M_realloc_append
+vector::reserve
 vectorws
 verbose
 version
@@ -11719,6 +12044,7 @@ void (&, &) std::swap<std::_Rb_tree_color>(&, &) (demangled)
 void (&, ) std::swap<std::__detail::_List_node_base*(&, )> (demangled)
 void (&, , std::random_access_iterator_tag) std::__advance<__gnu_cxx::__normal_iterator<std::Catalog_info* const*(&, , std::random_access_iterator_tag), std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >, long> (demangled)
 void (&, , std::random_access_iterator_tag) std::__advance<__gnu_cxx::__normal_iterator<std::Catalog_info**(&, , std::random_access_iterator_tag), std::vector<std::Catalog_info*, std::allocator<std::Catalog_info*> > >, long> (demangled)
+void (&, , std::random_access_iterator_tag) std::__advance<unsigned long const*(&, , std::random_access_iterator_tag), long> (demangled)
 void () CUniformRandomStreamImpl<CAtomicMutex>::GenerateRandomNumber_Locked() (demangled)
 void () CUniformRandomStreamImpl<CAtomicMutex>::base object constructor() (demangled)
 void () CUniformRandomStreamImpl<CAtomicMutex>::complete object constructor() (demangled)
@@ -11742,6 +12068,17 @@ void () __gnu_cxx::__normal_iterator<wchar_t const*(), std::__cxx11::basic_strin
 void () __gnu_cxx::__normal_iterator<wchar_t const*(), std::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > >::base const (demangled)
 void () __gnu_cxx::__normal_iterator<wchar_t*(), std::__cxx11::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > >::base const (demangled)
 void () __gnu_cxx::__normal_iterator<wchar_t*(), std::basic_string<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> > >::base const (demangled)
+void () std::_Head_base<(unsigned long)0, std::thread::_State*(), (bool)0>::base object constructor (demangled)
+void () std::_Head_base<(unsigned long)0, std::thread::_State*(), (bool)0>::complete object constructor (demangled)
+void () std::_Head_base<(unsigned long)1, std::default_delete<std::thread::_State()>, (bool)1>::base object constructor (demangled)
+void () std::_Head_base<(unsigned long)1, std::default_delete<std::thread::_State()>, (bool)1>::complete object constructor (demangled)
+void () std::_Sp_counted_base<(__gnu_cxx::_Lock_policy())2>::_M_release (demangled)
+void () std::_Sp_counted_base<(__gnu_cxx::_Lock_policy())2>::_M_release_last_use (demangled)
+void () std::_Sp_counted_base<(__gnu_cxx::_Lock_policy())2>::_M_release_last_use_cold (demangled)
+void () std::_Tuple_impl<(unsigned long)0, std::thread::_State*(), std::default_delete<std::thread::_State> >::base object constructor (demangled)
+void () std::_Tuple_impl<(unsigned long)0, std::thread::_State*(), std::default_delete<std::thread::_State> >::complete object constructor (demangled)
+void () std::_Tuple_impl<(unsigned long)1, std::default_delete<std::thread::_State()> >::base object constructor (demangled)
+void () std::_Tuple_impl<(unsigned long)1, std::default_delete<std::thread::_State()> >::complete object constructor (demangled)
 void () std::_Vector_base<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::_M_get_Tp_allocator (demangled)
 void () std::_Vector_base<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::_M_get_Tp_allocator const (demangled)
 void () std::_Vector_base<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::_Vector_impl::base object constructor (demangled)
@@ -12116,6 +12453,16 @@ void () std::__numpunct_cache<char>::deleting destructor() (demangled)
 void () std::__numpunct_cache<wchar_t>::base object destructor() (demangled)
 void () std::__numpunct_cache<wchar_t>::complete object destructor() (demangled)
 void () std::__numpunct_cache<wchar_t>::deleting destructor() (demangled)
+void () std::__shared_count<(__gnu_cxx::_Lock_policy())2>::base object constructor (demangled)
+void () std::__shared_count<(__gnu_cxx::_Lock_policy())2>::base object destructor (demangled)
+void () std::__shared_count<(__gnu_cxx::_Lock_policy())2>::complete object constructor (demangled)
+void () std::__shared_count<(__gnu_cxx::_Lock_policy())2>::complete object destructor (demangled)
+void () std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::base object constructor (demangled)
+void () std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::base object destructor (demangled)
+void () std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::complete object constructor (demangled)
+void () std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::complete object destructor (demangled)
+void () std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::get const (demangled)
+void () std::__shared_ptr<std::thread::_Impl_base(), (__gnu_cxx::_Lock_policy)2>::reset (demangled)
 void () std::__timepunct<char>::base object destructor() (demangled)
 void () std::__timepunct<char>::complete object destructor() (demangled)
 void () std::__timepunct<char>::deleting destructor() (demangled)
@@ -12128,6 +12475,10 @@ void () std::__timepunct_cache<char>::deleting destructor() (demangled)
 void () std::__timepunct_cache<wchar_t>::base object destructor() (demangled)
 void () std::__timepunct_cache<wchar_t>::complete object destructor() (demangled)
 void () std::__timepunct_cache<wchar_t>::deleting destructor() (demangled)
+void () std::__uniq_ptr_impl<std::thread::_State(), std::default_delete<std::thread::_State> >::_M_deleter (demangled)
+void () std::__uniq_ptr_impl<std::thread::_State(), std::default_delete<std::thread::_State> >::_M_ptr (demangled)
+void () std::__uniq_ptr_impl<std::thread::_State(), std::default_delete<std::thread::_State> >::_M_ptr const (demangled)
+void () std::__uniq_ptr_impl<std::thread::_State(), std::default_delete<std::thread::_State> >::release (demangled)
 void () std::auto_ptr<std::Catalog_info>::->() const (demangled)
 void () std::auto_ptr<std::Catalog_info>::base object destructor() (demangled)
 void () std::auto_ptr<std::Catalog_info>::complete object destructor() (demangled)
@@ -12182,6 +12533,8 @@ void () std::basic_streambuf<wchar_t, std::char_traits<wchar_t> >::underflow() (
 void () std::basic_string_view<char, std::char_traits<char> >::size() const (demangled)
 void () std::char_traits<char>::eof() (demangled)
 void () std::char_traits<wchar_t>::eof() (demangled)
+void () std::chrono::duration<long, std::ratio<(long)1, (long)1000000000> >::count() const (demangled)
+void () std::chrono::duration<long, std::ratio<(long)1, (long)1> >::count() const (demangled)
 void () std::codecvt<char, char, __mbstate_t>::base object destructor() (demangled)
 void () std::codecvt<char, char, __mbstate_t>::complete object destructor() (demangled)
 void () std::codecvt<char, char, __mbstate_t>::deleting destructor() (demangled)
@@ -12430,6 +12783,8 @@ void () std::ostreambuf_iterator<char, std::char_traits<char> >::*() (demangled)
 void () std::ostreambuf_iterator<char, std::char_traits<char> >::++() (demangled)
 void () std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> >::*() (demangled)
 void () std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> >::++() (demangled)
+void () std::shared_ptr<std::thread::_Impl_base()>::base object destructor (demangled)
+void () std::shared_ptr<std::thread::_Impl_base()>::complete object destructor (demangled)
 void () std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::base object destructor() (demangled)
 void () std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::complete object destructor() (demangled)
 void () std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > >::date_order() const (demangled)
@@ -12458,8 +12813,17 @@ void () std::time_put_byname<char, std::ostreambuf_iterator<char, std::char_trai
 void () std::time_put_byname<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::base object destructor() (demangled)
 void () std::time_put_byname<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::complete object destructor() (demangled)
 void () std::time_put_byname<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > >::deleting destructor() (demangled)
+void () std::tuple<std::thread::_State*(), std::default_delete<std::thread::_State> >::base object constructor<(bool)1, (bool)1> (demangled)
+void () std::tuple<std::thread::_State*(), std::default_delete<std::thread::_State> >::complete object constructor<(bool)1, (bool)1> (demangled)
 void () std::unique_lock<std::mutex>::mutex() const (demangled)
 void () std::unique_lock<std::mutex>::release() (demangled)
+void () std::unique_lock<std::mutex>::unlock() (demangled)
+void () std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::-> const (demangled)
+void () std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::base object destructor (demangled)
+void () std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::complete object destructor (demangled)
+void () std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::get const (demangled)
+void () std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::get_deleter (demangled)
+void () std::unique_ptr<std::thread::_State(), std::default_delete<std::thread::_State> >::release (demangled)
 void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::base object constructor (demangled)
 void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::base object destructor (demangled)
 void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::begin (demangled)
@@ -12470,6 +12834,8 @@ void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::
 void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::end const (demangled)
 void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::max_size const (demangled)
 void () std::vector<std::Catalog_info*(), std::allocator<std::Catalog_info*> >::size const (demangled)
+void () std::vector<std::thread, std::allocator<std::thread> >::base object destructor() (demangled)
+void () std::vector<std::thread, std::allocator<std::thread> >::complete object destructor() (demangled)
 void (*) std::locale::_Impl::_M_init_facet<std::__cxx11::collate<char>(*)> (demangled)
 void (*) std::locale::_Impl::_M_init_facet<std::__cxx11::collate<wchar_t>(*)> (demangled)
 void (*) std::locale::_Impl::_M_init_facet<std::__cxx11::messages<char>(*)> (demangled)
@@ -12825,6 +13191,7 @@ vtable for std::overflow_error (demangled)
 vtable for std::range_error (demangled)
 vtable for std::runtime_error (demangled)
 vtable for std::system_error (demangled)
+vtable for std::thread::_State (demangled)
 vtable for std::time_get<char, std::istreambuf_iterator<char, std::char_traits<char> > > (demangled)
 vtable for std::time_get<wchar_t, std::istreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > (demangled)
 vtable for std::time_get_byname<char, std::istreambuf_iterator<char, std::char_traits<char> > > (demangled)
@@ -12837,6 +13204,8 @@ vtable for std::type_info (demangled)
 vtable for std::underflow_error (demangled)
 vtest
 vtune
+v~M
+w@B
 wait
 waitpid
 wakeup job
@@ -12975,6 +13344,7 @@ wcstoull
 wctob
 weldPositionTolerance
 weldVertices
+wgE
 width
 width/precision is not integer
 width/precision is out of range
@@ -12987,7 +13357,6 @@ wmemmove
 wmemset
 workSpace buffer is not large enough
 write
-ws,
 x10
 x11
 x12
@@ -13011,16 +13380,16 @@ x29
 x30
 x86
 x86_64
-xG*
+x9E
 xdigit
-xi(
-xj5
-xm\f
+yT\f
 yaw
 yaw_end
 yaw_start
-ye\v
 yes
+z3 compression on a KV3 binary older than v5
+z3: parse size
+z3: section size
 { lambda
 { parm#
 {default arg#
@@ -13028,10 +13397,12 @@ yes
 {parm#
 {unnamed type
 {unnamed type#
+{vB
 {}0.{:0>{}s}{}
 {}[]()=&, \t\n'"*;
 {}[]=, \t\n'":|;
 {}{}{:0<{}s}.0
-|50
+|6C
+|j0
 ~DSTRCT
-~i6
+~GI

@@ -91,11 +91,11 @@
  BackUp() can only be called after Next().
  Can't back up over more bytes than were returned by the last call to Next().
  Outdent() without matching Indent().
- P0
  Parameter to BackUp() can't be negative.
- Q0
  Tokenizer::ParseFloat() passed text that could not have been tokenized as a float: 
  Tokenizer::ParseStringAppend() passed text that could not have been tokenized as a string: 
+ V0
+ W0
  [+add recip %d]
  [COMPLEX]
  [SENTINEL]
@@ -114,6 +114,7 @@
  bytes
  bytes).  To increase the limit (or to disable these warnings), see CodedInputStream::SetTotalBytesLimit() in third_party/protobuf/io/coded_stream.h.
  bytes.
+ c0
  cannot be required.
  class
  conflicts with an existing enum type.
@@ -228,6 +229,7 @@
  const*(std::locale const&) std::__try_use_facet<std::time_put<char, std::ostreambuf_iterator<char, std::char_traits<char> > > >(std::locale const&) (demangled)
  const*(std::locale const&) std::__try_use_facet<std::time_put<wchar_t, std::ostreambuf_iterator<wchar_t, std::char_traits<wchar_t> > > >(std::locale const&) (demangled)
  contains invalid UTF-8 data when 
+ d0
  definition file imports the proto which defines the option.
  details: 
  encoder(%s)
@@ -389,6 +391,7 @@ $TT
 %d.%d.%d
 %d:  %s %s [ptr 0x%p] 0x%p (%s) (%s *) %s '%s'
 %d:  %s (%s) [ptr 0x%p] %s%s '%s'
+%e1
 %g,
 %gms
 %lld
@@ -636,36 +639,41 @@ $TT
 0 bit issue, spot 1
 0 bit issue, spot 2
 0 bit issue, spot 4
-0#2
+0%0
+0)2
 00010203040506070809101112131415161718192021222324252627282930313233343536373839404142434445464748495051525354555657585960616263646566676869707172737475767778798081828384858687888990919293949596979899
 0123456789
 0123456789abcdef
-0I*
-0P0
-0R0
-0S,
-0S-
-0S0
-0T0
-0V*
+0K,
+0V0
 0X0
-0Y*
-0Y\v
-0\0
-0_0
+0Y,
+0Y0
+0Z*
+0Z-
+0Z0
+0^0
+0b0
+0c,
+0e0
 0x%p assigned %d to '%s'\n
 0x%p marked culled '%s'\n
-1J$
-1N%
-1t+
-46'
-4H#
-4n(
-5\v1
-70'
-7D/
-8I%
-9Y\v
+1C'
+1P$
+1T%
+1z+
+42#
+4A)
+4N#
+4t(
+76'
+7B'
+7J/
+8A/
+8O%
+8W\v
+8X\v
+8f+
 : Tried to copy from a message with a different type. to: 
 : failed to parse contents
 ::Storage_t
@@ -680,15 +688,16 @@ $TT
 =%u
 ?33s?
 ???\f???????\n???\r?\t?\v
-@O0
-@P0
-@R0
-@S0
-@T0
+@%%
+@U0
 @V0
+@X0
+@Y0
+@Z0
+@a0
 A file with this name is already in the pool.
 A protocol message was rejected because it was too big (more than 
-A3'
+A9'
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
 ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_
 ABORTED
@@ -1427,7 +1436,7 @@ CUtlVectorEmbeddedNetworkVar
 CVProfile::FindBudgetGroupName(char const*) (demangled)
 CVariableBitStringBase::FreeInts() (demangled)
 CVariableBitStringBase::Resize(int) (demangled)
-CY\v
+C\n1
 C_NetworkUtlVectorBase
 C_UtlVectorEmbeddedNetworkVar
 CacheableConnectionExpired
@@ -1463,6 +1472,7 @@ Capture active, %s samples written\nnet_captureculldata stop to stop the capture
 Captures low-level data to replay path culling algorithm behavior in controlled unit test environment
 Cast of %s loses value information (returning %s)\n
 Cbasic_ios::clear
+Cc%
 ChangeAccessorFieldPathIndex_t
 CharacterSetBuild
 Check declared engine message size limit, and either warn or reject.  Note that this is ignored in -tools mode.  0=ignore, 1=warn/log, 2=warn/assert, 3=reject
@@ -1542,11 +1552,11 @@ Disassociating NetChan %s (%s) from Steam Net Connection handle #%u (userdata %d
 Disconnecting netchan because of excessive CPU usage /+/ %dms, %d, current message type: '%s'
 Display info about a message (by classname or id)
 Division or mod by zero: dividend.hi=
-Dk#
 Don't bother compressing packets below this size.
 Don't lookup extension types if they aren't present (1). 
 Don't lookup extension types if they aren't present (2). 
 Double-save to Member '%s'
+Dq#
 Drop a client if processing their messages consumes more than N ms of CPU time *PER SECOND*, sustained (token bucket fill rate)
 Drop a client if processing their messages consumes more than N ms of CPU time in a burst (token bucket capacity)
 Dump UDP packets summary to console
@@ -1646,7 +1656,7 @@ FAKE pointer
 FALSE
 FATAL
 FLT_MAX
-FR%
+FX%
 Failed to create poll group for socket '%s'?\n
 Failed to install message handler for message %s in channel %s!\n
 Failed to open P2P network socket '%s'\n
@@ -1717,7 +1727,6 @@ FindPolymorphicFieldInfoByCodegenBinding
 First argument to Swap() (of type "
 First argument to SwapFields() (of type "
 FlattenedSerializersVersion001
-Fn(
 FontManager_001
 For servers behind NAT/DHCP meant to be exposed to the public internet, this is the public facing ip address string: ("x.x.x.x" )
 FormatArgumentsToBuffer(IFormatOutputStream*, char const*, CTypeErasedFormattingWrapper const*, int) (demangled)
@@ -1728,6 +1737,7 @@ Found invalid proto option data for:
 Frame too large (%d bytes uncompressed), limit is %s=%d
 Fri
 Friday
+Ft(
 GAME
 GCC: (SteamRT 14.2.0-19~steamrt3.1+bsrt3.1) 14.2.0
 GCC: (SteamRT 5.4.0-7.really.6+steamrt1.2+srt2) 5.4.1 20160803
@@ -1786,16 +1796,15 @@ Got ISteamNetworkingSockets user interfaces from standalone lib\n
 Got ISteamNetworkingSockets user interfaces from steam client\n
 Got message on poll group for socket %s, but cannot find connection in table?
 Groups are not supported in proto3 syntax.
-HM$
 HMaterialStrong
 HModelStrong
 HNmGraphDefinitionStrong
 HParticleSystemDefinitionStrong
 HPostProcessingStrong
 HRenderTextureStrong
+HS$
 HST
 HVDataResourceStrong
-H\n2
 HammerMapLoader001
 HasField
 HelpSystem_001
@@ -1899,8 +1908,8 @@ Invalid wire type for CPPTYPE_UINT32:
 Invalid wire type for CPPTYPE_UINT64: 
 InvokeMiniDumpHandler
 IsEqualSerializer
-JA'
 JArray
+JG'
 JST
 Jan
 January
@@ -1909,8 +1918,8 @@ Jul
 July
 Jun
 June
-Jv$
-K2%
+K8%
+KD/
 Key in map fields cannot be enum types.
 Key in map fields cannot be float/double, bytes or message types.
 KeyValueCache001
@@ -1935,7 +1944,8 @@ KeyValues::SetString(char const*, char const*) (demangled)
 KeyValues::SetUint64(char const*, unsigned long long) (demangled)
 KeyValues::complete object constructor(char const*, IKeyValuesSystem*, bool) (demangled)
 KeyValues::new(unsigned long) (demangled)
-Km,
+Ks,
+LA)
 LC_ADDRESS
 LC_COLLATE
 LC_CTYPE
@@ -1951,12 +1961,11 @@ LC_TIME
 LOG_CONSOLE
 LOG_GENERAL
 Latency. . . . . . . . : %7dms%7dms%7dms   net_fakelag\n
-Lb1
 Lead byte(s) encode invalid size %d.  (%d bytes remaining)
 Leaked channel %s remote %s\n
+Lh1
 Like net_showmsg, but only spew reliable messages
 List all registered net messages
-Lo$
 LoadKV3(KeyValues3*, CUtlString*, CUtlBuffer*, KV3ID_t const&, char const*, unsigned int) (demangled)
 Local Player
 LocalServerClientAccess001
@@ -1971,7 +1980,11 @@ LoggingSystem_Log(int, LoggingSeverity_t, LoggingRareOptions_t const&, char cons
 LoggingSystem_RegisterLoggingChannel
 Logic problem? szsrc = 
 Loss . . . . . . . . . : %8.2f%%%8.2f%%%9s   net_fakeloss\n
+Lu$
+M2#
+M2%
 MATCHFRAMEWORK_001
+MC/
 MNetworkBitCount
 MNetworkChangeCallback
 MNetworkChangeTag
@@ -2174,20 +2187,19 @@ Obtained direct RTT measurements to relays in %d POPs.  Closest %d are:\n
 Oct
 October
 Off
-Oj#
-On(
 Oneof must have at least one field.
 OneofOptions
+Op#
 Opened Steam Net Connection on socket '%s' to %s, connection %s\n
 Option "
 Option field "
 Option must have a name.
 Option must not use reserved name "uninterpreted_option".
 Order,'From','To',Bits\n
+Ot(
 Other Players
 Overrides IP for multihomed hosts
-P#2
-P9;
+P)2
 PACKET_STATUS_DROPPED
 PACKET_STATUS_INVALID
 PACKET_STATUS_NORMAL
@@ -2207,7 +2219,6 @@ PDn
 PDs
 PDu
 PERMISSION_DENIED
-PI*
 PKDF128_
 PKDF16_
 PKDF16b
@@ -2243,25 +2254,26 @@ PKw
 PKx
 PKy
 PLACEHOLDER_VALUE
-PO0
 POSIX
-PQ0
-PR0
-PS0
+PS*
 PST
-PT0
-PU*
 PU0
+PV*
 PW0
 PX0
 PY*
-PY;
+PY-
+PY0
+PZ0
+P[0
+P]0
 P^0
 Package name is too long
 PanoramaTextServices001
 PanoramaUIClient001
 PanoramaUIEngine001
 ParticleSystemMgr003
+Pd0
 Peer To Peer
 PhysicsBuilderMgr001
 Plat_CPUTickFrequency
@@ -2285,6 +2297,7 @@ PlusThree
 PlusTwo
 Pointers cannot be used as numeric values
 Polymorphic
+Polymorphic serializer %s version %d is missing from the source serializers\n
 PopAllButOnePlusN
 PopAllButOnePlusNPack3Bits
 PopAllButOnePlusNPack6Bits
@@ -2295,6 +2308,7 @@ PopNPlusOne
 PopOnePlusN
 PopOnePlusOne
 PostProcessingSystem_001
+Pq*
 Print current ping times to SDR points of presence, and selected route
 Print current simulated network condifions
 Print detailed network statistics for each network connection
@@ -2345,8 +2359,8 @@ QueueCallback( %s ) '%s' using value type (%s) on struct field, ignoring!\n
 QueueChange
 QueueReplayCompatFieldChange
 QueueReplayCompatFieldChange( %s ): can't place MNetworkReplayCompatField callback on a fully fake struct (e.g., a pointed to component or object), game code should move callback on entity %d to a C_BaseEntity derived class!\n
+R1%
 RESOURCE_EXHAUSTED
-RY%
 RadianEuler
 RandomFloat
 RandomInt
@@ -2390,17 +2404,16 @@ ResourceManifestRegistry001
 ResourceSystem013
 Reusing cacheable shared Steam Net Connection to '%s'\n
 RotationVector
-SB/
 SDR connect
 SDR ping location: %s\n
 SDR relay network status: %s (%d %d %d)\n
+SH/
 SOH
-SQ%
 SSE and SSE2 are required.
 STX
 SUB
+SW%
 SYN
-S\v1
 Sat
 Saturday
 SaveKV3(KV3ID_t const&, KV3ID_t const&, KeyValues3 const*, CUtlString*, CUtlBuffer*, unsigned int) (demangled)
@@ -2493,7 +2506,6 @@ Spew QoS interval data as we gather it
 Spew a warning if packet loss percentage is above this threshold
 Spew serializer counts, client only by default, specify server to spew server counts\n
 Spew serializer info\n
-Sq$
 St10bad_typeid
 St10ctype_base
 St10money_base
@@ -2679,17 +2691,17 @@ Suggested field numbers for
 Summary of connection [%s]:\n
 Sun
 Sunday
+Sw$
 Swap
 Symbol name "
 Synthetic oneofs must be after all other oneofs
 System
-T%%
 TCP/UDP Disabled.\n
-TG#
-TJ$
-TK$
 TLS init function for 
 TLS wrapper function for 
+TM#
+TP$
+TQ$
 TRUE
 TestScriptMgr001
 TextLayout_001
@@ -2732,6 +2744,8 @@ Tue
 Tuesday
 Type appears to be in generated pool but wasn't 
 Type is already registered: 
+U0#
+UA)
 UDP -> %s: sz=%5i seq=%5i ack=%5i rel=%1i tm=%8.3f\n
 UDP <- %s: sz=%5i seq=%5i ack=%5i rel=%1i tm=%8.3f\n
 UDP <- %s: sz=%i OOB (%d)\n
@@ -2741,7 +2755,6 @@ UNIMPLEMENTED
 UNKNOWN
 UNKNOWN_ENUM_VALUE_%s_%d
 UTF-8
-U\n2
 Unable to find polymorphic type for %s in %s\n
 Unable to get SDR ping location\n
 Unable to unambiguously match %s::%s (sendnode '%s') in %s, %d possible matches found\n
@@ -2906,11 +2919,11 @@ Vector4D
 VectorWS
 VisBuilder_001
 Voice
-Vp$
 Vrad3_001
-W!2
-WA#
+Vv$
+W'2
 WARNING
+WG#
 Warn if processing messages from a client consumes more than N ms of CPU time *PER SECOND*, sustained (token bucket fill rate)
 Warn if processing messages from a client consumes more than N ms of CPU time in a burst (token bucket capacity)
 Warning
@@ -2920,11 +2933,11 @@ Wednesday
 WorldRendererMgr001
 WriteFields
 WriteToBuffer Message %s is not initialized! Probably missing required fields!\n
-Xt'
-Yf,
-Yg1
+XD'
+Xz'
+Yl,
+Ym1
 Yr)
-ZY\v
 [ Net Message Info: %s ]\n
 [ T-%.1fms  %d msgs  %.1fms ]
 [%s] DISCONNECTING. ProcessMessages has exhausted its CPU time budget.  %dms to process %d messages this call.  (Current message type: '%s')\n
@@ -2949,6 +2962,7 @@ ZY\v
 [abi:
 [c:%u:%u]
 [context entity 0x%p]
+[ent %d] Decode path %s has negative array index %d for %s::%s.  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s has polymorphic type id %u for pointer %s::%s [%d], which has %d types.  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s is %d deep under array of primitives %s::%s [%d], expected exactly one level (the element index).  Rejecting the rest of the entity.\n
 [ent %d] Decode path %s is %d deep under primitive field %s::%s [%d], expected to end at the field.  Rejecting the rest of the entity.\n
@@ -2986,8 +3000,8 @@ ZY\v
 \tGroup ID                 = %u\n
 \tID                       = %s\n
 \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t
-\v%%
 \x%02x
+]d1
 ^$\.*+?()[]{}|
 _Float
 _GLOBAL_
@@ -3837,16 +3851,16 @@ _txnal_cow_string_c_str(void const*) (demangled)
 _txnal_logic_error_get_msg(void*) (demangled)
 _txnal_runtime_error_get_msg(void*) (demangled)
 _txnal_sso_string_c_str(void const*) (demangled)
-`O0
-`Q0
-`R0
-`S0
-`T0
+`U0
 `W0
+`X0
 `Y0
+`Z0
+`b0
+`c0
 a+b
-a0'
-a[1
+a6'
+aa1
 abort
 accessor_ == other.accessor_
 activated
@@ -3878,6 +3892,7 @@ avg_latency_peer
 avg_packet_in
 avg_packet_loss
 avg_packet_out
+bF/
 backing paths
 backslash
 backspace
@@ -4365,6 +4380,7 @@ dti_%02d%02d%02d-%02d%02d%02d_%s.csv
 dti_enabled
 due to MNetworkNoBase
 dynamic_cast
+eb%
 eight
 embedded field
 enable
@@ -4380,6 +4396,7 @@ exclude
 excluding
 extend .$0 {\n
 f == nullptr || dynamic_cast<To>(f) != nullptr
+f2#
 failed to construct fake field from metadata %s::%s (%s) in %s\n
 fake
 false
@@ -4430,7 +4447,7 @@ fs_spew_readfieldlist
 fseeko64
 ftello64
 fwrite
-fx$
+gA)
 g_BitBuf_BitWriteMasks
 g_BitBuf_ExtraMasks
 g_flTValues0To1Inclusive<float> (demangled)
@@ -4726,12 +4743,11 @@ hostip
 huge
 hyphen
 i < length_
-i2'
+i8'
 iconv
 iconv_close
 iconv_open
 identified %d entity related c++ field shadowing issues:\n
-im,
 import "$0";\n
 import public "$0";\n
 import weak "$0";\n
@@ -4819,16 +4835,18 @@ ios_base::_M_grow_words allocation failed
 ios_base::_M_grow_words is not valid
 iostream
 iostream error
+is,
 is_large()
-j1'
+j7'
 java Class for 
 java resource 
-jq$
 json_name = "
 jstype is only allowed on int64, uint64, sint64, fixed64 or sfixed64 fields.
+jw$
+k\f2
 key
-lM$
-lO%
+lS$
+lU%
 latency_seconds
 ld-linux-x86-64.so.2
 left-curly-bracket
@@ -4901,7 +4919,6 @@ low
 lower
 lowest
 lseek
-lz'
 m_Value
 m_nSharedChangeCallbackCount must be <= EncounteredSharedChangedCallbackBitVec_t::knFixedBitSize
 malloc
@@ -5059,20 +5076,20 @@ non-virtual thunk to
 none
 normal
 noscale
-np$
 null
 nullptr
 nullptr != pFieldOwnerStruct
 nullptr output boolean given.
 number-sign
-oG#
-oa1
+nv$
+oM#
 obj_count
 obj_size
 off
 oft_top
 oft_top_low
 often
+og1
 one
 open
 operator
@@ -5087,20 +5104,20 @@ outgoing_sequence
 outgoing_sequence_start
 output specified is nullptr
 ox|
-p3'
-pE,
-pI*
-pO0
-pP0
-pQ0
-pS0
-pT-
+p2%
+p9'
+pA)
+pQ*
+pU0
 pV0
 pW0
-pX0
-pZ0
-p[0
-p_0
+pY0
+pZ*
+p\0
+p]0
+p^0
+p`0
+pa0
 package $0;\n\n
 packet_status
 parallel
@@ -5108,6 +5125,7 @@ parse
 parsing
 path
 paths
+pe0
 pending data
 percent-sign
 period
@@ -5151,14 +5169,14 @@ pure virtual method called\n
 putc
 putwc
 p}?N8CNetChan13NetFlowBase_tE
-qY\v
+qA'
 qangle
 qangle_pitch_yaw
 qangle_precise
 question-mark
 quotation-mark
 r+b
-r`1
+r\r2
 random_device could not be read
 random_device: getentropy failed
 random_device: rdrand failed
@@ -5185,12 +5203,12 @@ repeated
 required
 resource_manifests
 resources
+rf1
 right-curly-bracket
 right-parenthesis
 right-square-bracket
 rnd_down
 rnd_up
-sZ+
 s_bCanStillRegisterCallbackPriorities
 sdr
 secure_getenv
@@ -7295,7 +7313,7 @@ symbols
 syntax = "$0";\n\n
 syscall
 system
-tS,
+tY,
 tab
 table
 tag='%s':%u
@@ -7876,8 +7894,7 @@ typeinfo name for wchar_t const* (demangled)
 typeinfo name for wchar_t* (demangled)
 typename
 u*j
-uK$
-ue1
+uQ$
 uint
 uint16
 uint32
@@ -7886,6 +7903,7 @@ uint64
 uint64_t google::protobuf::UnknownField::fixed64() const
 uint64_t google::protobuf::UnknownField::varint() const
 uint8
+uk1
 ull
 unable to match %s::%s (type %s) in %s, no likely matches found\n
 unable to register all schema data: %s\n
@@ -9734,17 +9752,17 @@ writev
 writing (in %s)
 wrong submessage type
 xE%
-xJ$
-xJ%
-xW\v
-xY%
-x\f2
+xK%
+xP$
+xP%
 x\n2
 xdigit
-yA#
+yA)
+yG#
 yes
-ym'
-zG/
+ys'
+zE'
+zM/
 zero
 {0x%x}
 {default arg#
@@ -9800,5 +9818,6 @@ zero
 {virtual override thunk({virtual offset(0, -24)}, void () std::basic_stringstream<char, std::char_traits<char>, std::allocator<char> >::deleting destructor())} (demangled)
 {virtual override thunk({virtual offset(0, -24)}, void () std::basic_stringstream<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::complete object destructor())} (demangled)
 {virtual override thunk({virtual offset(0, -24)}, void () std::basic_stringstream<wchar_t, std::char_traits<wchar_t>, std::allocator<wchar_t> >::deleting destructor())} (demangled)
+|%%
 |%s %s|%s
 |=v%d|%s
